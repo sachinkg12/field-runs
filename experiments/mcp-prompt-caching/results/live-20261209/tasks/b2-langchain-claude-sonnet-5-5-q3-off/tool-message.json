@@ -1,0 +1,32 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"docs\",\"tool\":\"docs_get_page\",\"project\":\"sample-lib\",\"record_id\":\"setup\",\"detail\":\"\",\"data\":{\"id\":\"setup\",\"title\":\"Library setup\",\"version\":\"2.0\",\"text\":\"Set RETRY_LIMIT to 7.\"},\"execution_id\":\"70c076605e5848779630698d6cfdc6dd\"}",
+      "id": "lc_d9cd0001-6063-42d8-a4c1-d8bde223d4b6"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "docs_r45e43dfab815_docs_get_page",
+  "id": "lc_410c9bca-4826-4e0c-9229-6a4191ca69b7",
+  "tool_call_id": "toolu_01AKjKvFtio2KoZxHhGb2wPB",
+  "artifact": {
+    "structured_content": {
+      "server": "docs",
+      "tool": "docs_get_page",
+      "project": "sample-lib",
+      "record_id": "setup",
+      "detail": "",
+      "data": {
+        "id": "setup",
+        "title": "Library setup",
+        "version": "2.0",
+        "text": "Set RETRY_LIMIT to 7."
+      },
+      "execution_id": "70c076605e5848779630698d6cfdc6dd"
+    }
+  },
+  "status": "success"
+}

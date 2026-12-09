@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-spring-ai-claude-fable-5-2-q3-on",
+    "case_id": "lib-build",
+    "arm": "on",
+    "block": 1,
+    "pair": 3,
+    "worker": 1,
+    "model": "claude-fable-5-2",
+    "namespace": "r177468cb50fb_"
+  },
+  "domain": "build",
+  "started": 1796827438.057421,
+  "ended": 1796827438.061898,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 4,
+    "params": {
+      "name": "r177468cb50fb_build_list_steps",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "build-104"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"lint\\\",\\\"name\\\":\\\"Check style\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run library tests\\\",\\\"status\\\":\\\"passed\\\"}],\\\"execution_id\\\":\\\"7f5a6f1e6d7f47ada772ac4207438b67\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-lib\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"lint\",\"name\":\"Check style\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run library tests\",\"status\":\"passed\"}],\"execution_id\":\"7f5a6f1e6d7f47ada772ac4207438b67\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

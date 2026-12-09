@@ -1,0 +1,41 @@
+{
+  "task_id": "b0-langchain-claude-sonnet-5-5-q1-off",
+  "case_id": "app-build",
+  "arm": "off",
+  "block": 0,
+  "pair": 1,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r9df7869c4c3c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25748,
+  "started": 1796827260.323921,
+  "discovery_ms": 7.408375036902726,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "build-104",
+    "data": [
+      {
+        "id": "checkout",
+        "name": "Check out source",
+        "status": "passed"
+      },
+      {
+        "id": "test",
+        "name": "Run tests",
+        "status": "failed"
+      },
+      {
+        "id": "package",
+        "name": "Build package",
+        "status": "skipped"
+      }
+    ]
+  },
+  "ended": 1796827262.388732,
+  "elapsed_ms": 2064.8088339949027
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "b2-langchain-claude-sonnet-5-5-q2-on",
+  "case_id": "lib-build",
+  "arm": "on",
+  "block": 2,
+  "pair": 2,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r45e43dfab815_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 26171,
+  "started": 1796827628.916872,
+  "discovery_ms": 12.249500025063753,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "build-104",
+    "data": [
+      {
+        "id": "lint",
+        "name": "Check style",
+        "status": "passed"
+      },
+      {
+        "id": "test",
+        "name": "Run library tests",
+        "status": "passed"
+      }
+    ]
+  },
+  "ended": 1796827630.81527,
+  "elapsed_ms": 1898.3960410114378
+}

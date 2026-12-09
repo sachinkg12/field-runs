@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-spring-ai-claude-sonnet-5-5-q5-off",
+    "case_id": "lib-build",
+    "arm": "off",
+    "block": 0,
+    "pair": 5,
+    "worker": 1,
+    "model": "claude-sonnet-5-5",
+    "namespace": "rce25aa9bbe64_"
+  },
+  "domain": "build",
+  "started": 1796827248.211317,
+  "ended": 1796827248.2149818,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 20,
+    "params": {
+      "name": "rce25aa9bbe64_build_list_steps",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "build-104"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":20,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"lint\\\",\\\"name\\\":\\\"Check style\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run library tests\\\",\\\"status\\\":\\\"passed\\\"}],\\\"execution_id\\\":\\\"cef79571475f494baf7d5609a551f2d3\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-lib\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"lint\",\"name\":\"Check style\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run library tests\",\"status\":\"passed\"}],\"execution_id\":\"cef79571475f494baf7d5609a551f2d3\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

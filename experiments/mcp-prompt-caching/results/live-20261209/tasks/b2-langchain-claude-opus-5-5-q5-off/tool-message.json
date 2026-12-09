@@ -1,0 +1,32 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"docs\",\"tool\":\"docs_get_page\",\"project\":\"sample-app\",\"record_id\":\"setup\",\"detail\":\"\",\"data\":{\"id\":\"setup\",\"title\":\"Application setup\",\"version\":\"1.4\",\"text\":\"Set RETRY_LIMIT to 3.\"},\"execution_id\":\"487bd46754284aa6a17d88befe87dfbc\"}",
+      "id": "lc_a18db437-b642-4858-b3bd-772ac8095339"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "docs_re030951bc8ad_docs_get_page",
+  "id": "lc_bb970040-3a71-4af6-834b-93e3dac6fdf6",
+  "tool_call_id": "toolu_01AutTrfEaH1VAho55LnfuEq",
+  "artifact": {
+    "structured_content": {
+      "server": "docs",
+      "tool": "docs_get_page",
+      "project": "sample-app",
+      "record_id": "setup",
+      "detail": "",
+      "data": {
+        "id": "setup",
+        "title": "Application setup",
+        "version": "1.4",
+        "text": "Set RETRY_LIMIT to 3."
+      },
+      "execution_id": "487bd46754284aa6a17d88befe87dfbc"
+    }
+  },
+  "status": "success"
+}

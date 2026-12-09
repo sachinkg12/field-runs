@@ -1,0 +1,57 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-langchain-claude-sonnet-5-5-q3-on",
+    "case_id": "lib-docs",
+    "arm": "on",
+    "block": 2,
+    "pair": 3,
+    "worker": 1,
+    "model": "claude-sonnet-5-5",
+    "namespace": "r45e43dfab815_"
+  },
+  "domain": "docs",
+  "started": 1796827638.939671,
+  "ended": 1796827638.9414558,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/logLevel": "debug",
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientInfo": {
+          "name": "fastmcp",
+          "version": "4.2.7"
+        },
+        "io.modelcontextprotocol/clientCapabilities": {
+          "sampling": {},
+          "elicitation": {
+            "form": {},
+            "url": {}
+          },
+          "roots": {
+            "listChanged": true
+          }
+        },
+        "progressToken": 3
+      },
+      "name": "r45e43dfab815_docs_get_page",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "setup"
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"docs\\\",\\\"tool\\\":\\\"docs_get_page\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"setup\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"setup\\\",\\\"title\\\":\\\"Library setup\\\",\\\"version\\\":\\\"2.0\\\",\\\"text\\\":\\\"Set RETRY_LIMIT to 7.\\\"},\\\"execution_id\\\":\\\"073a387dab134dc19f093ffa6a35e098\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"docs\",\"tool\":\"docs_get_page\",\"project\":\"sample-lib\",\"record_id\":\"setup\",\"detail\":\"\",\"data\":{\"id\":\"setup\",\"title\":\"Library setup\",\"version\":\"2.0\",\"text\":\"Set RETRY_LIMIT to 7.\"},\"execution_id\":\"073a387dab134dc19f093ffa6a35e098\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"docs\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "accept": "application/json, text/event-stream",
+    "content-type": "application/json",
+    "mcp-protocol-version": "2026-07-28"
+  }
+}

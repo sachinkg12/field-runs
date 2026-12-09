@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-app\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"checkout\",\"name\":\"Check out source\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run tests\",\"status\":\"failed\"},{\"id\":\"package\",\"name\":\"Build package\",\"status\":\"skipped\"}],\"execution_id\":\"bf159fec7c934f8ea2186d2f4ad845ac\"}",
+      "id": "lc_38cf0bd6-c75c-4396-bd8c-a38471a641d9"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "build_r93e766907c62_build_list_steps",
+  "id": "lc_473b7f50-fd71-4f7e-a2e3-bc0f87e8c121",
+  "tool_call_id": "toolu_01SrH9uZBKttDEveoK7XbTfA",
+  "artifact": {
+    "structured_content": {
+      "server": "build",
+      "tool": "build_list_steps",
+      "project": "sample-app",
+      "record_id": "build-104",
+      "detail": "",
+      "data": [
+        {
+          "id": "checkout",
+          "name": "Check out source",
+          "status": "passed"
+        },
+        {
+          "id": "test",
+          "name": "Run tests",
+          "status": "failed"
+        },
+        {
+          "id": "package",
+          "name": "Build package",
+          "status": "skipped"
+        }
+      ],
+      "execution_id": "bf159fec7c934f8ea2186d2f4ad845ac"
+    }
+  },
+  "status": "success"
+}

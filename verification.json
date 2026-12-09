@@ -1,0 +1,44 @@
+{
+  "verified_on": "2026-12-09",
+  "scope": "Full live prompt-caching measurement and complete provider-free software verification before publication",
+  "live_measurement": {
+    "path": "experiments/mcp-prompt-caching/results/live-20261209",
+    "tasks": 216,
+    "generation_requests": 432,
+    "actual_mcp_executions": 216,
+    "all_answers_checked": true,
+    "estimated_usage_charge_usd": "6.7405464",
+    "new_run_allowance_usd": "12",
+    "corrupted_evidence_copies_rejected": 14
+  },
+  "local_checks": {
+    "repository_unit_tests": 5,
+    "pre_push_steps": 7,
+    "pre_push_passed": true,
+    "spring_junit": {
+      "tests": 117,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "spring_python_tests": 4,
+    "spring_http_scenarios": 11
+  },
+  "environment": {
+    "python": "3.13.7",
+    "os": "Darwin",
+    "architecture": "arm64"
+  },
+  "github": {
+    "repository": "https://github.com/sachinkg12/field-runs",
+    "workflow": "https://github.com/sachinkg12/field-runs/actions/workflows/reproduce.yml",
+    "hosted_outcome": "See the workflow run linked above; this file records the local pre-push checks."
+  },
+  "sharing": {
+    "provider_credentials_in_workflows": false,
+    "private_runtime_state_excluded": true,
+    "raw_provider_bodies_rewritten": false,
+    "github_secret_scanning_enabled": true,
+    "github_push_protection_enabled": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-spring-ai-claude-sonnet-5-5-q4-off",
+    "case_id": "lib-docs",
+    "arm": "off",
+    "block": 2,
+    "pair": 4,
+    "worker": 1,
+    "model": "claude-sonnet-5-5",
+    "namespace": "r73decd6073fd_"
+  },
+  "domain": "docs",
+  "started": 1796827682.691113,
+  "ended": 1796827682.6949482,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 12,
+    "params": {
+      "name": "r73decd6073fd_docs_get_page",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "setup"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":12,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"docs\\\",\\\"tool\\\":\\\"docs_get_page\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"setup\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"setup\\\",\\\"title\\\":\\\"Library setup\\\",\\\"version\\\":\\\"2.0\\\",\\\"text\\\":\\\"Set RETRY_LIMIT to 7.\\\"},\\\"execution_id\\\":\\\"b73813c6f8324f83bdbafa7b6295606b\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"docs\",\"tool\":\"docs_get_page\",\"project\":\"sample-lib\",\"record_id\":\"setup\",\"detail\":\"\",\"data\":{\"id\":\"setup\",\"title\":\"Library setup\",\"version\":\"2.0\",\"text\":\"Set RETRY_LIMIT to 7.\"},\"execution_id\":\"b73813c6f8324f83bdbafa7b6295606b\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"docs\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

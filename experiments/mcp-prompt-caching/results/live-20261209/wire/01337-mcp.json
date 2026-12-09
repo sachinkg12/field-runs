@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-spring-ai-claude-opus-5-5-q4-on",
+    "case_id": "lib-deployment",
+    "arm": "on",
+    "block": 2,
+    "pair": 4,
+    "worker": 1,
+    "model": "claude-opus-5-5",
+    "namespace": "r48460a662ca8_"
+  },
+  "domain": "release",
+  "started": 1796827797.9519,
+  "ended": 1796827797.955035,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 16,
+    "params": {
+      "name": "r48460a662ca8_release_get_deployment",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "deploy-7"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":16,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"release\\\",\\\"tool\\\":\\\"release_get_deployment\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"deploy-7\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"deploy-7\\\",\\\"environment\\\":\\\"production\\\",\\\"release_version\\\":\\\"2.0.0\\\",\\\"status\\\":\\\"live\\\",\\\"failure_reason\\\":null},\\\"execution_id\\\":\\\"c49dbdbe60c94fbb89d2b8628cebe983\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-lib\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"production\",\"release_version\":\"2.0.0\",\"status\":\"live\",\"failure_reason\":null},\"execution_id\":\"c49dbdbe60c94fbb89d2b8628cebe983\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

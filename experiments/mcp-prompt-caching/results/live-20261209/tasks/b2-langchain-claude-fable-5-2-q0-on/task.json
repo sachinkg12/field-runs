@@ -1,0 +1,30 @@
+{
+  "task_id": "b2-langchain-claude-fable-5-2-q0-on",
+  "case_id": "lib-docs",
+  "arm": "on",
+  "block": 2,
+  "pair": 0,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "r2909de8c626e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 26120,
+  "started": 1796827546.581439,
+  "discovery_ms": 15.156042063608766,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "setup",
+    "data": {
+      "id": "setup",
+      "title": "Library setup",
+      "version": "2.0",
+      "text": "Set RETRY_LIMIT to 7."
+    }
+  },
+  "ended": 1796827549.247767,
+  "elapsed_ms": 2666.32883308921
+}

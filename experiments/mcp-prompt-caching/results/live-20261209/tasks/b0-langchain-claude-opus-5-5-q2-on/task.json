@@ -1,0 +1,36 @@
+{
+  "task_id": "b0-langchain-claude-opus-5-5-q2-on",
+  "case_id": "lib-build",
+  "arm": "on",
+  "block": 0,
+  "pair": 2,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-opus-5-5",
+  "phase": "paid-task",
+  "namespace": "rc9c004875f7c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25566,
+  "started": 1796827101.7025762,
+  "discovery_ms": 11.977457907050848,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "build-104",
+    "data": [
+      {
+        "id": "lint",
+        "name": "Check style",
+        "status": "passed"
+      },
+      {
+        "id": "test",
+        "name": "Run library tests",
+        "status": "passed"
+      }
+    ]
+  },
+  "ended": 1796827104.843724,
+  "elapsed_ms": 3141.1438330542296
+}

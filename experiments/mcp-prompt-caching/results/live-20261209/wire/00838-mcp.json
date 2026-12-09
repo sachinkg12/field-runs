@@ -1,0 +1,51 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-langchain-claude-opus-5-5-q1-on",
+    "case_id": "lib-deployment",
+    "arm": "on",
+    "block": 1,
+    "pair": 1,
+    "worker": 0,
+    "model": "claude-opus-5-5",
+    "namespace": "r93e766907c62_"
+  },
+  "domain": "docs",
+  "started": 1796827501.48118,
+  "ended": 1796827501.4838111,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "method": "tools/list",
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientInfo": {
+          "name": "fastmcp",
+          "version": "4.2.7"
+        },
+        "io.modelcontextprotocol/clientCapabilities": {
+          "sampling": {},
+          "elicitation": {
+            "form": {},
+            "url": {}
+          },
+          "roots": {
+            "listChanged": true
+          }
+        },
+        "io.modelcontextprotocol/logLevel": "debug"
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"cacheScope\":\"private\",\"resultType\":\"complete\",\"tools\":[{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one documentation code example. Supply project and example ID in record_id. Return the language, required package versions and code text. This tool returns the example without executing it.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_get_example\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs Get Example\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read a documentation page by project and page ID in record_id. Return the page ID, title, documented version and complete text. The same page ID can contain different text in different projects. Use docs_list_sections for its headings.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_get_page\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs Get Page\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"List the sections of a documentation page. Supply project and page ID in record_id. Return section IDs, headings and heading levels in document order. Unknown page IDs return an error.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_list_sections\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs List Sections\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"List the available documentation version labels for a project. Return the recorded version labels in their stored order. Use a returned version to restrict docs_search_pages when searching older documentation.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_list_versions\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs List Versions\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Look up a documented API symbol. Supply project and the qualified symbol name in detail. Return its signature, documented version and description. This reads documentation rather than inspecting an installed package.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_lookup_symbol\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs Lookup Symbol\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Search project documentation. Supply search text in detail, and optionally a documentation version in record_id. Return matching page IDs, titles, versions and text. Use docs_get_page when the page ID is already known.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r93e766907c62_docs_search_pages\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R93E766907C62 Docs Search Pages\"}],\"ttlMs\":0,\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"docs\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "accept": "application/json, text/event-stream",
+    "content-type": "application/json",
+    "mcp-protocol-version": "2026-07-28"
+  }
+}

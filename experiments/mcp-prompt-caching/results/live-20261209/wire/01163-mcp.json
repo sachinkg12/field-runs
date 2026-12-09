@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-spring-ai-claude-sonnet-5-5-q2-on",
+    "case_id": "app-docs",
+    "arm": "on",
+    "block": 2,
+    "pair": 2,
+    "worker": 0,
+    "model": "claude-sonnet-5-5",
+    "namespace": "r73decd6073fd_"
+  },
+  "domain": "docs",
+  "started": 1796827675.249542,
+  "ended": 1796827675.252613,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 24,
+    "params": {
+      "name": "r73decd6073fd_docs_get_page",
+      "arguments": {
+        "project": "sample-app",
+        "record_id": "setup"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":24,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"docs\\\",\\\"tool\\\":\\\"docs_get_page\\\",\\\"project\\\":\\\"sample-app\\\",\\\"record_id\\\":\\\"setup\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"setup\\\",\\\"title\\\":\\\"Application setup\\\",\\\"version\\\":\\\"1.4\\\",\\\"text\\\":\\\"Set RETRY_LIMIT to 3.\\\"},\\\"execution_id\\\":\\\"8b85378f458445618dba8051570556ba\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"docs\",\"tool\":\"docs_get_page\",\"project\":\"sample-app\",\"record_id\":\"setup\",\"detail\":\"\",\"data\":{\"id\":\"setup\",\"title\":\"Application setup\",\"version\":\"1.4\",\"text\":\"Set RETRY_LIMIT to 3.\"},\"execution_id\":\"8b85378f458445618dba8051570556ba\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"docs\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

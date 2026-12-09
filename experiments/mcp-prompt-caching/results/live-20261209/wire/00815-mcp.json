@@ -1,0 +1,57 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-langchain-claude-sonnet-5-5-q5-on",
+    "case_id": "app-build",
+    "arm": "on",
+    "block": 1,
+    "pair": 5,
+    "worker": 1,
+    "model": "claude-sonnet-5-5",
+    "namespace": "r00cedfa3419f_"
+  },
+  "domain": "build",
+  "started": 1796827486.736608,
+  "ended": 1796827486.739937,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 9,
+    "method": "tools/call",
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/logLevel": "debug",
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientInfo": {
+          "name": "fastmcp",
+          "version": "4.2.7"
+        },
+        "io.modelcontextprotocol/clientCapabilities": {
+          "sampling": {},
+          "elicitation": {
+            "form": {},
+            "url": {}
+          },
+          "roots": {
+            "listChanged": true
+          }
+        },
+        "progressToken": 9
+      },
+      "name": "r00cedfa3419f_build_list_steps",
+      "arguments": {
+        "project": "sample-app",
+        "record_id": "build-104"
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":9,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-app\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"checkout\\\",\\\"name\\\":\\\"Check out source\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run tests\\\",\\\"status\\\":\\\"failed\\\"},{\\\"id\\\":\\\"package\\\",\\\"name\\\":\\\"Build package\\\",\\\"status\\\":\\\"skipped\\\"}],\\\"execution_id\\\":\\\"e42e1c95754e40558d73415b7a5f62b7\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-app\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"checkout\",\"name\":\"Check out source\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run tests\",\"status\":\"failed\"},{\"id\":\"package\",\"name\":\"Build package\",\"status\":\"skipped\"}],\"execution_id\":\"e42e1c95754e40558d73415b7a5f62b7\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "accept": "application/json, text/event-stream",
+    "content-type": "application/json",
+    "mcp-protocol-version": "2026-07-28"
+  }
+}

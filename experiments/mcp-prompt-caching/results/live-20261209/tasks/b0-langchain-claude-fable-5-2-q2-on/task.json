@@ -1,0 +1,41 @@
+{
+  "task_id": "b0-langchain-claude-fable-5-2-q2-on",
+  "case_id": "app-build",
+  "arm": "on",
+  "block": 0,
+  "pair": 2,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "rc52108fa173e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25547,
+  "started": 1796827062.410867,
+  "discovery_ms": 11.725125019438565,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "build-104",
+    "data": [
+      {
+        "id": "checkout",
+        "name": "Check out source",
+        "status": "passed"
+      },
+      {
+        "id": "test",
+        "name": "Run tests",
+        "status": "failed"
+      },
+      {
+        "id": "package",
+        "name": "Build package",
+        "status": "skipped"
+      }
+    ]
+  },
+  "ended": 1796827065.352832,
+  "elapsed_ms": 2941.962458076887
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "file": "org/springframework/ai/spring-ai-anthropic/2.1.0/spring-ai-anthropic-2.1.0.jar",
+    "sha256": "ab8a6c5526e40a26820d66b0dda432720abc55fa516e5b775a5704b110df2fc5"
+  },
+  {
+    "file": "org/springframework/ai/spring-ai-model/2.1.0/spring-ai-model-2.1.0.jar",
+    "sha256": "36811b8f234b8086e313cb606983ba78ef00a4c133a71306423e3b8cba591a3a"
+  },
+  {
+    "file": "org/springframework/ai/spring-ai-commons/2.1.0/spring-ai-commons-2.1.0.jar",
+    "sha256": "066cb08f2bc66ae7245ca43243509c38a7f918b286515059154b262f186df88f"
+  },
+  {
+    "file": "org/springframework/ai/spring-ai-template-st/2.1.0/spring-ai-template-st-2.1.0.jar",
+    "sha256": "408bd10ff936fd3066db5636ca2ff84378f4aefc8ecf5a98221014eb4b957ddb"
+  },
+  {
+    "file": "org/antlr/ST4/4.3.4/ST4-4.3.4.jar",
+    "sha256": "f927ac384c46d749f8b5ec68972a53aed21e00313509299616edb73bfa15ff33"
+  },
+  {
+    "file": "org/antlr/antlr-runtime/3.5.3/antlr-runtime-3.5.3.jar",
+    "sha256": "68bf9f5a33dfcb34033495c587e6236bef4e37aa6612919f5b1e843b90669fb9"
+  },
+  {
+    "file": "io/micrometer/micrometer-observation/1.18.0/micrometer-observation-1.18.0.jar",
+    "sha256": "b79fc1c35c67623ec4c40c5a6b50409c2c8085bc8d3b82267be09b96b9ccec77"
+  },
+  {
+    "file": "org/springframework/spring-messaging/7.1.0/spring-messaging-7.1.0.jar",
+    "sha256": "1501d7568c6dbc57580f6b916aced8a5d86eabc6afba2133d83980c48cca5b67"
+  },
+  {
+    "file": "org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar",
+    "sha256": "54665d2838cc66458343468efc539e454fc95b46a8a04b13c6ac43fc9be63505"
+  },
+  {
+    "file": "com/github/victools/jsonschema-module-jackson/5.0.0/jsonschema-module-jackson-5.0.0.jar",
+    "sha256": "5c0d08b4696fd734b314c1b9dd517d932de4055f1cf9a074eafc95a580bb8da2"
+  },
+  {
+    "file": "tools/jackson/core/jackson-databind/3.1.8/jackson-databind-3.1.8.jar",
+    "sha256": "2e7583c96f3eaf11591a727c75278b25a0f1227d29a7c5e8306f252f441bfb58"
+  },
+  {
+    "file": "com/anthropic/anthropic-java-core/3.8.0/anthropic-java-core-3.8.0.jar",
+    "sha256": "c8cef29162d9902c22153441347f2d065c668fc8001c800669a04128c25d3fd0"
+  },
+  {
+    "file": "com/fasterxml/jackson/core/jackson-core/2.21.8/jackson-core-2.21.8.jar",
+    "sha256": "604ef7765013daf5cde192e40bc4c8412c4ca93f4aaf7bf8e9a62fad1e1026bb"
+  },
+  {
+    "file": "com/fasterxml/jackson/core/jackson-databind/2.21.8/jackson-databind-2.21.8.jar",
+    "sha256": "ad77f2285717e2f34c319d988b7c85783a47d0b33f33a501d1fcbf196e61bbaa"
+  },
+  {
+    "file": "com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar",
+    "sha256": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a"
+  },
+  {
+    "file": "com/standardwebhooks/standardwebhooks/1.2.0/standardwebhooks-1.2.0.jar",
+    "sha256": "ba63bc64feb5866750ca72770108fbcbbed28862bc1cc577db7bd3ef9d2d007b"
+  },
+  {
+    "file": "io/swagger/core/v3/swagger-annotations/2.2.50/swagger-annotations-2.2.50.jar",
+    "sha256": "66e571d19a2ac61842007194f7dad221f6a130671c0d99bf854279ef6458a16b"
+  },
+  {
+    "file": "io/opentelemetry/opentelemetry-api/1.68.0/opentelemetry-api-1.68.0.jar",
+    "sha256": "921398d19e2723a356a4e86442daa8e7cb3d8edd84e97e44f5e34807e9b46c2a"
+  },
+  {
+    "file": "io/opentelemetry/opentelemetry-context/1.68.0/opentelemetry-context-1.68.0.jar",
+    "sha256": "9ca2a322fbe6736c610086e2fecec8d292daca6fd755bd5670f751bb373c2b70"
+  },
+  {
+    "file": "io/opentelemetry/opentelemetry-common/1.68.0/opentelemetry-common-1.68.0.jar",
+    "sha256": "c69addeb5de9c96c4ca036ed6935f21c12949032d2798698d76c5931f2b4bc2a"
+  },
+  {
+    "file": "org/jetbrains/kotlin/kotlin-stdlib-jdk8/2.4.21/kotlin-stdlib-jdk8-2.4.21.jar",
+    "sha256": "eb83cbc07ee68fcd5f229b2ed1d66c7a0175c56ac1dca1457cce4b1702004259"
+  },
+  {
+    "file": "org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.jar",
+    "sha256": "bd8250210584cb659847dce9cda660f8e9906e5def7fbebcea93dc6dcb6a88a3"
+  },
+  {
+    "file": "org/jetbrains/annotations/13.0/annotations-13.0.jar",
+    "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+  },
+  {
+    "file": "org/jetbrains/kotlin/kotlin-stdlib-jdk7/2.4.21/kotlin-stdlib-jdk7-2.4.21.jar",
+    "sha256": "6fce867d4c24c92a8b64c966317d3ac1d4b787a00e1aa6d2b76b1cedd3a0c082"
+  },
+  {
+    "file": "com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar",
+    "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b"
+  },
+  {
+    "file": "com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.8/jackson-datatype-jdk8-2.21.8.jar",
+    "sha256": "a7b796d0ec9d0a8d5cb683a01f2a70638dc968444c66031ed366b0ab70911d84"
+  },
+  {
+    "file": "com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.8/jackson-datatype-jsr310-2.21.8.jar",
+    "sha256": "63a0854504aa90ed8f34f891aaa5259f9bd622bac115323559a38abdc1e81632"
+  },
+  {
+    "file": "com/fasterxml/jackson/module/jackson-module-kotlin/2.21.8/jackson-module-kotlin-2.21.8.jar",
+    "sha256": "a57e00d2f85cd62a5ecf1fa4446a6b2303116c57f62b130309f20ddd908a8aa5"
+  },
+  {
+    "file": "org/jetbrains/kotlin/kotlin-reflect/2.4.21/kotlin-reflect-2.4.21.jar",
+    "sha256": "7c9e8bda3cafa85b65692065acd22578b2843292b4e4baa8361bdc9175746e88"
+  },
+  {
+    "file": "com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.jar",
+    "sha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0"
+  },
+  {
+    "file": "com/squareup/okio/okio/3.6.0/okio-3.6.0.jar",
+    "sha256": "8e63292e5c53bb93c4a6b0c213e79f15990fed250c1340f1c343880e1c9c39b5"
+  },
+  {
+    "file": "com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.jar",
+    "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"
+  },
+  {
+    "file": "org/jetbrains/kotlin/kotlin-stdlib-common/1.9.10/kotlin-stdlib-common-1.9.10.jar",
+    "sha256": "cde3341ba18a2ba262b0b7cf6c55b20c90e8d434e42c9a13e6a3f770db965a88"
+  },
+  {
+    "file": "io/micrometer/micrometer-core/1.18.0/micrometer-core-1.18.0.jar",
+    "sha256": "5683cfb4ac9627165805b8dd9f327688a22fd0529f1af5db222954de2c953c86"
+  },
+  {
+    "file": "org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar",
+    "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+  },
+  {
+    "file": "io/micrometer/micrometer-commons/1.18.0/micrometer-commons-1.18.0.jar",
+    "sha256": "5cdeac0b935d3d669f5f10c7e5eca4150dc20c4f31681efb9052d2a384b2f8b0"
+  },
+  {
+    "file": "org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar",
+    "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8"
+  },
+  {
+    "file": "io/micrometer/context-propagation/1.2.1/context-propagation-1.2.1.jar",
+    "sha256": "5b69e2100640879ccf4b20673ced86de560b8e217b55542f85a53d3563b72aaa"
+  },
+  {
+    "file": "org/springframework/ai/spring-ai-mcp/2.1.0/spring-ai-mcp-2.1.0.jar",
+    "sha256": "56dff7b8ba7fdc29c2a819b9916dce85649f45dd78161c83e9ae85957a2ca9f8"
+  },
+  {
+    "file": "io/modelcontextprotocol/sdk/mcp/2.2.0/mcp-2.2.0.jar",
+    "sha256": "43d09f6df40f94aec08af0f95bc40b2161985f92a27e3980dcc1e58f48965753"
+  },
+  {
+    "file": "io/modelcontextprotocol/sdk/mcp-json-jackson3/2.2.0/mcp-json-jackson3-2.2.0.jar",
+    "sha256": "22fdf263183f2b497f58d193716dcac9364233d93df864c2e8319093a13b2f3c"
+  },
+  {
+    "file": "io/modelcontextprotocol/sdk/mcp-core/2.2.0/mcp-core-2.2.0.jar",
+    "sha256": "92859034871b85dde8e2d1523c8d0b5764f282255e6af145e804a6d6419ce672"
+  },
+  {
+    "file": "org/springframework/ai/spring-ai-client-chat/2.1.0/spring-ai-client-chat-2.1.0.jar",
+    "sha256": "ff032b634919f9281375884f82f7daa7bac32a46bd3e95cea72840eac373cccb"
+  },
+  {
+    "file": "com/networknt/json-schema-validator/3.0.1/json-schema-validator-3.0.1.jar",
+    "sha256": "271e37c705eea7d0fd9b95d3a601ab9531a0ca49a86beba2e2b792583670494b"
+  },
+  {
+    "file": "com/ethlo/time/itu/1.14.0/itu-1.14.0.jar",
+    "sha256": "5cf40ab0cc77828ab2b875b1f3ecd71c8295d7721933476abc2e08fddcea164a"
+  },
+  {
+    "file": "io/swagger/core/v3/swagger-annotations-jakarta/2.2.38/swagger-annotations-jakarta-2.2.38.jar",
+    "sha256": "cf15aa4ab7e8c747d7b3d979660a49320ea56c0dc88b7021e48cc909c13b997b"
+  },
+  {
+    "file": "com/github/victools/jsonschema-module-swagger-2/5.0.0/jsonschema-module-swagger-2-5.0.0.jar",
+    "sha256": "5c4d6931de56b4b58917c7b9bd3e801b041744ecce1bfed14b0e525379e570c3"
+  },
+  {
+    "file": "io/projectreactor/reactor-core/3.9.0/reactor-core-3.9.0.jar",
+    "sha256": "545d1f6da7e326568bbf71b56954785c4a88c4256206bb6f3294b79a7577c792"
+  },
+  {
+    "file": "org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar",
+    "sha256": "f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28"
+  },
+  {
+    "file": "org/springframework/spring-context/7.1.0/spring-context-7.1.0.jar",
+    "sha256": "f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33"
+  },
+  {
+    "file": "org/springframework/spring-aop/7.1.0/spring-aop-7.1.0.jar",
+    "sha256": "30832db7b40fe67a264b8a07734c731826d39c5cf7f3094371031ef2cd57932d"
+  },
+  {
+    "file": "org/springframework/spring-beans/7.1.0/spring-beans-7.1.0.jar",
+    "sha256": "1bca5ec9840bd3d1d3b528170161c2eb263cb2614fdf07be433a023d826d4e8a"
+  },
+  {
+    "file": "org/springframework/spring-core/7.1.0/spring-core-7.1.0.jar",
+    "sha256": "f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a"
+  },
+  {
+    "file": "commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar",
+    "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+  },
+  {
+    "file": "org/springframework/spring-expression/7.1.0/spring-expression-7.1.0.jar",
+    "sha256": "8f17a06baf7087911469dbcccc723ba4744cf4e5a0af0dc55af5dcb713a9d20e"
+  },
+  {
+    "file": "com/knuddels/jtokkit/1.1.0/jtokkit-1.1.0.jar",
+    "sha256": "1501ce0259ab897c6746ccfafa1d208acd404fb17e1ac62e157172f2678b1183"
+  },
+  {
+    "file": "com/github/victools/jsonschema-generator/5.0.0/jsonschema-generator-5.0.0.jar",
+    "sha256": "dc17156260641870fd0f2dcbda5866f7d2fdffc668a41928487b1008ae3335c0"
+  },
+  {
+    "file": "com/fasterxml/classmate/1.8.0/classmate-1.8.0.jar",
+    "sha256": "87356fc32fbb01f8cffd826281abe4f0677d9643c7e2912de11b11789a43aa62"
+  },
+  {
+    "file": "tools/jackson/core/jackson-core/3.1.8/jackson-core-3.1.8.jar",
+    "sha256": "762caa009970e8c35527fcc2cfbde50afed0d6a195ee4a7fac22d80fea72c471"
+  },
+  {
+    "file": "org/slf4j/slf4j-simple/2.0.20/slf4j-simple-2.0.20.jar",
+    "sha256": "8e701404786a4f87219d39d4853c86dfe4e86ae99376a39749df6c08e75022e0"
+  },
+  {
+    "file": "org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+    "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+  }
+]

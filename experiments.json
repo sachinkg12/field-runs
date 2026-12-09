@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "FieldRuns",
+  "experiments": [
+    {
+      "id": "mcp-prompt-caching",
+      "path": "experiments/mcp-prompt-caching"
+    },
+    {
+      "id": "spring-ai-research-review",
+      "path": "experiments/spring-ai-research-review"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-spring-ai-claude-fable-5-2-q0-on",
+    "case_id": "lib-build",
+    "arm": "on",
+    "block": 0,
+    "pair": 0,
+    "worker": 0,
+    "model": "claude-fable-5-2",
+    "namespace": "r8e25e5d57e30_"
+  },
+  "domain": "build",
+  "started": 1796827185.0629928,
+  "ended": 1796827185.0667899,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 8,
+    "params": {
+      "name": "r8e25e5d57e30_build_list_steps",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "build-104"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"lint\\\",\\\"name\\\":\\\"Check style\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run library tests\\\",\\\"status\\\":\\\"passed\\\"}],\\\"execution_id\\\":\\\"14aaa9fd80f74d1a85ff8476c8d18e70\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-lib\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"lint\",\"name\":\"Check style\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run library tests\",\"status\":\"passed\"}],\"execution_id\":\"14aaa9fd80f74d1a85ff8476c8d18e70\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

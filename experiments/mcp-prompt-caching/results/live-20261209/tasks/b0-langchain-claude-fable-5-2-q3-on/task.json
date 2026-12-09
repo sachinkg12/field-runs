@@ -1,0 +1,36 @@
+{
+  "task_id": "b0-langchain-claude-fable-5-2-q3-on",
+  "case_id": "lib-build",
+  "arm": "on",
+  "block": 0,
+  "pair": 3,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "rc52108fa173e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25555,
+  "started": 1796827066.818592,
+  "discovery_ms": 10.672834003344178,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "build-104",
+    "data": [
+      {
+        "id": "lint",
+        "name": "Check style",
+        "status": "passed"
+      },
+      {
+        "id": "test",
+        "name": "Run library tests",
+        "status": "passed"
+      }
+    ]
+  },
+  "ended": 1796827069.433698,
+  "elapsed_ms": 2615.1038340758532
+}

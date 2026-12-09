@@ -1,0 +1,654 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-langchain-claude-fable-5-2-q1-off",
+    "case_id": "app-docs",
+    "arm": "off",
+    "block": 1,
+    "pair": 1,
+    "worker": 0,
+    "model": "claude-fable-5-2",
+    "namespace": "r763f037e693b_"
+  },
+  "started": 1796827294.8412852,
+  "raw_request_base64": "eyJtYXhfdG9rZW5zIjoyMDQ4LCJtZXNzYWdlcyI6W3sicm9sZSI6InVzZXIiLCJjb250ZW50IjoiUmVhZCBkb2N1bWVudGF0aW9uIHBhZ2Ugc2V0dXAgaW4gcHJvamVjdCBzYW1wbGUtYXBwLiJ9XSwibW9kZWwiOiJjbGF1ZGUtZmFibGUtNS0yIiwib3V0cHV0X2NvbmZpZyI6eyJmb3JtYXQiOnsidHlwZSI6Impzb25fc2NoZW1hIiwic2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsidHlwZSI6InN0cmluZyJ9LCJkYXRhIjp7ImFueU9mIjpbeyJ0eXBlIjoiYXJyYXkiLCJpdGVtcyI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sIm5hbWUiOnsidHlwZSI6InN0cmluZyJ9LCJzdGF0dXMiOnsidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsiaWQiLCJuYW1lIiwic3RhdHVzIl0sImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZX19LHsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiaWQiOnsidHlwZSI6InN0cmluZyJ9LCJlbnZpcm9ubWVudCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlbGVhc2VfdmVyc2lvbiI6eyJ0eXBlIjoic3RyaW5nIn0sInN0YXR1cyI6eyJ0eXBlIjoic3RyaW5nIn0sImZhaWx1cmVfcmVhc29uIjp7ImFueU9mIjpbeyJ0eXBlIjoic3RyaW5nIn0seyJ0eXBlIjoibnVsbCJ9XX19LCJyZXF1aXJlZCI6WyJpZCIsImVudmlyb25tZW50IiwicmVsZWFzZV92ZXJzaW9uIiwic3RhdHVzIiwiZmFpbHVyZV9yZWFzb24iXSwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlfSx7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlkIjp7InR5cGUiOiJzdHJpbmcifSwidGl0bGUiOnsidHlwZSI6InN0cmluZyJ9LCJ2ZXJzaW9uIjp7InR5cGUiOiJzdHJpbmcifSwidGV4dCI6eyJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJpZCIsInRpdGxlIiwidmVyc2lvbiIsInRleHQiXSwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlfV19fSwicmVxdWlyZWQiOlsicHJvamVjdCIsInJlY29yZF9pZCIsImRhdGEiXSwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlfX0sImVmZm9ydCI6ImxvdyJ9LCJzZXJ2aWNlX3RpZXIiOiJzdGFuZGFyZF9vbmx5Iiwic3lzdGVtIjoiUmVhZCB0aGUgcmVxdWVzdGVkIHByb2plY3QgcmVjb3JkIHVzaW5nIGEgdG9vbC4gUmV0dXJuIG9ubHkgSlNPTiB3aXRoIHByb2plY3QsIHJlY29yZF9pZCBhbmQgZGF0YSBmcm9tIHRoZSBhY3R1YWwgdG9vbCByZXN1bHQuIiwidGhpbmtpbmciOnsidHlwZSI6ImFkYXB0aXZlIiwiZGlzcGxheSI6Im9taXR0ZWQifSwidG9vbF9jaG9pY2UiOnsidHlwZSI6ImF1dG8ifSwidG9vbHMiOlt7Im5hbWUiOiJyZWxlYXNlX3I3NjNmMDM3ZTY5M2JfcmVsZWFzZV9maW5kX3ZlcnNpb25zIiwiaW5wdXRfc2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2UsInByb3BlcnRpZXMiOnsicHJvamVjdCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlY29yZF9pZCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9LCJkZXRhaWwiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifX0sInJlcXVpcmVkIjpbInByb2plY3QiXX0sImRlc2NyaXB0aW9uIjoiRmluZCByZWxlYXNlcyBmb3IgYSBwcm9qZWN0LiBUaGUgb3B0aW9uYWwgZGV0YWlsIHZhbHVlIGZpbHRlcnMgYnkgdmVyc2lvbiBwcmVmaXguIFJldHVybiB0aGUgSUQsIHZlcnNpb24sIHNvdXJjZSBjb21taXQgYW5kIHN0YXRlIGZvciBlYWNoIG1hdGNoaW5nIHJlbGVhc2UuIFVzZSByZWxlYXNlX2dldF92ZXJzaW9uIGZvciBvbmUgZXhhY3QgdmVyc2lvbi4ifSx7Im5hbWUiOiJyZWxlYXNlX3I3NjNmMDM3ZTY5M2JfcmVsZWFzZV9nZXRfY2hlY2tzIiwiaW5wdXRfc2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2UsInByb3BlcnRpZXMiOnsicHJvamVjdCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlY29yZF9pZCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9LCJkZXRhaWwiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifX0sInJlcXVpcmVkIjpbInByb2plY3QiXX0sImRlc2NyaXB0aW9uIjoiUmVhZCByZWNvcmRlZCBwcmVwdWJsaWNhdGlvbiBjaGVja3MgZm9yIGEgcmVsZWFzZS4gU3VwcGx5IHByb2plY3QgYW5kIHJlbGVhc2UgSUQgb3IgZXhhY3QgdmVyc2lvbiBpbiByZWNvcmRfaWQuIFJldHVybiBjaGVjayBuYW1lcyBhbmQgb3V0Y29tZXMuIFRoZXNlIHJlc3VsdHMgZGVzY3JpYmUgdGhlIHJlY29yZGVkIHJlbGVhc2UgY2hlY2tzLiJ9LHsibmFtZSI6InJlbGVhc2Vfcjc2M2YwMzdlNjkzYl9yZWxlYXNlX2dldF9kZXBsb3ltZW50IiwiaW5wdXRfc2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2UsInByb3BlcnRpZXMiOnsicHJvamVjdCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlY29yZF9pZCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9LCJkZXRhaWwiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifX0sInJlcXVpcmVkIjpbInByb2plY3QiXX0sImRlc2NyaXB0aW9uIjoiUmVhZCBvbmUgZGVwbG95bWVudCBieSBwcm9qZWN0IGFuZCBpdHMgZGVwbG95bWVudCBJRCBpbiByZWNvcmRfaWQuIFJldHVybiBJRCwgZW52aXJvbm1lbnQsIHJlbGVhc2VfdmVyc2lvbiwgc3RhdHVzIGFuZCBmYWlsdXJlX3JlYXNvbi4gQSBmYWlsZWQgcm9sbG91dCBpcyBkaXN0aW5jdCBmcm9tIGEgbGl2ZSBkZXBsb3ltZW50LiBVc2UgcmVsZWFzZV9saXN0X2RlcGxveW1lbnRzIHdoZW4gb25seSB0aGUgcmVsZWFzZSBpcyBrbm93bi4ifSx7Im5hbWUiOiJyZWxlYXNlX3I3NjNmMDM3ZTY5M2JfcmVsZWFzZV9nZXRfbm90ZXMiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJSZWFkIHJlbGVhc2Ugbm90ZXMgYnkgcHJvamVjdCBhbmQgcmVsZWFzZSBJRCBvciBleGFjdCB2ZXJzaW9uIGluIHJlY29yZF9pZC4gUmV0dXJuIHRoZSByZWNvcmRlZCBuZXcgZmVhdHVyZXMsIGZpeGVzIGFuZCBsaW1pdGF0aW9ucy4gVGhpcyByZWFkcyB0aGUgcmVsZWFzZSBub3RlcyBhbmQgZG9lcyBub3QgY2hhbmdlIGEgZGVwbG95bWVudC4ifSx7Im5hbWUiOiJyZWxlYXNlX3I3NjNmMDM3ZTY5M2JfcmVsZWFzZV9nZXRfdmVyc2lvbiIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6IlJlYWQgb25lIHJlbGVhc2UgYnkgcHJvamVjdCBhbmQgaXRzIElEIG9yIGV4YWN0IHZlcnNpb24gaW4gcmVjb3JkX2lkLiBSZXR1cm4gcmVsZWFzZSBJRCwgdmVyc2lvbiwgc291cmNlIGNvbW1pdCBhbmQgc3RhdGUuIFJlbGVhc2Ugbm90ZXMgYW5kIHJlY29yZGVkIGNoZWNrcyBhcmUgYXZhaWxhYmxlIHRocm91Z2ggcmVsZWFzZV9nZXRfbm90ZXMgYW5kIHJlbGVhc2VfZ2V0X2NoZWNrcy4ifSx7Im5hbWUiOiJyZWxlYXNlX3I3NjNmMDM3ZTY5M2JfcmVsZWFzZV9saXN0X2RlcGxveW1lbnRzIiwiaW5wdXRfc2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2UsInByb3BlcnRpZXMiOnsicHJvamVjdCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlY29yZF9pZCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9LCJkZXRhaWwiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifX0sInJlcXVpcmVkIjpbInByb2plY3QiXX0sImRlc2NyaXB0aW9uIjoiTGlzdCBkZXBsb3ltZW50cyBmb3IgYSByZWxlYXNlLiBTdXBwbHkgcHJvamVjdCBhbmQgdGhlIHJlbGVhc2UgSUQgb3IgZXhhY3QgdmVyc2lvbiBpbiByZWNvcmRfaWQuIE9wdGlvbmFsIGRldGFpbCBmaWx0ZXJzIGJ5IGVudmlyb25tZW50LiBSZXR1cm4gZGVwbG95bWVudCBJRCwgZW52aXJvbm1lbnQsIHZlcnNpb24sIHN0YXR1cyBhbmQgZmFpbHVyZSByZWFzb24uIn0seyJuYW1lIjoiYnVpbGRfcjc2M2YwMzdlNjkzYl9idWlsZF9maW5kX3J1bnMiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJGaW5kIGJ1aWxkIHJ1bnMgaW4gYSBwcm9qZWN0LiBUaGUgb3B0aW9uYWwgZGV0YWlsIHZhbHVlIGZpbHRlcnMgYnkgYW4gZXhhY3QgYnJhbmNoIG9yIGNvbW1pdC4gUmV0dXJuIGVhY2ggbWF0Y2hpbmcgcnVuIElELCBicmFuY2gsIGNvbW1pdCBhbmQgc3RhdHVzLiBVc2UgYnVpbGRfZ2V0X3J1biBmb3Igb25lIGtub3duIHJ1biBvciBidWlsZF9saXN0X3N0ZXBzIGZvciBpdHMgc3RlcHMuIn0seyJuYW1lIjoiYnVpbGRfcjc2M2YwMzdlNjkzYl9idWlsZF9nZXRfYXJ0aWZhY3QiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJSZWFkIG9uZSBidWlsZCBhcnRpZmFjdCBhbmQgaXRzIHRleHQgcHJldmlldy4gU3VwcGx5IHByb2plY3QsIHRoZSBydW4gSUQgaW4gcmVjb3JkX2lkIGFuZCB0aGUgYXJ0aWZhY3QgSUQgaW4gZGV0YWlsLiBSZXR1cm4gYXJ0aWZhY3QgbWV0YWRhdGEgYW5kIHByZXZpZXcuIFVua25vd24gaWRlbnRpZmllcnMgcmV0dXJuIGFuIGVycm9yLiJ9LHsibmFtZSI6ImJ1aWxkX3I3NjNmMDM3ZTY5M2JfYnVpbGRfZ2V0X3J1biIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6IlJlYWQgb25lIGJ1aWxkIHJ1biBieSBwcm9qZWN0IGFuZCByZWNvcmRfaWQuIFJldHVybiBpdHMgSUQsIGJyYW5jaCwgY29tbWl0IGFuZCBvdmVyYWxsIHN0YXR1cy4gVXNlIGJ1aWxkX2xpc3Rfc3RlcHMgZm9yIGluZGl2aWR1YWwgc3RlcHMgYW5kIGJ1aWxkX2dldF9zdGVwX2xvZyBmb3IgYSBzZWxlY3RlZCBzdGVwIGxvZy4ifSx7Im5hbWUiOiJidWlsZF9yNzYzZjAzN2U2OTNiX2J1aWxkX2dldF9zdGVwX2xvZyIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6IlJlYWQgb25lIGJ1aWxkIHN0ZXAgbG9nLiBTdXBwbHkgcHJvamVjdCwgdGhlIHJ1biBJRCBpbiByZWNvcmRfaWQgYW5kIHRoZSBzdGVwIElEIGluIGRldGFpbC4gUmV0dXJuIHN0ZXBfaWQsIGxvZyB0ZXh0IGFuZCBhIGNvbXBsZXRlIGZsYWcuIEFuIHVua25vd24gcHJvamVjdCwgcnVuIG9yIGxvZyByZXR1cm5zIGFuIGVycm9yLiJ9LHsibmFtZSI6ImJ1aWxkX3I3NjNmMDM3ZTY5M2JfYnVpbGRfbGlzdF9hcnRpZmFjdHMiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJMaXN0IGFydGlmYWN0IG1ldGFkYXRhIGZvciBhIGJ1aWxkIHJ1bi4gU3VwcGx5IHByb2plY3QgYW5kIHRoZSBydW4gSUQgaW4gcmVjb3JkX2lkLiBSZXR1cm4gYXJ0aWZhY3QgSURzLCBuYW1lcywgbWVkaWEgdHlwZXMgYW5kIHNpemVzIGluIGJ5dGVzLiBVc2UgYnVpbGRfZ2V0X2FydGlmYWN0IGZvciBhIHRleHQgcHJldmlldy4gQSBydW4gd2l0aG91dCBhcnRpZmFjdHMgcmV0dXJucyBhbiBlbXB0eSBsaXN0LiJ9LHsibmFtZSI6ImJ1aWxkX3I3NjNmMDM3ZTY5M2JfYnVpbGRfbGlzdF9zdGVwcyIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6Ikxpc3QgdGhlIG9yZGVyZWQgc3RlcHMgZm9yIGEgYnVpbGQgcnVuLiBTdXBwbHkgcHJvamVjdCBhbmQgdGhlIHJ1biBJRCBpbiByZWNvcmRfaWQuIFJldHVybiBldmVyeSBzdGVwIElELCBuYW1lIGFuZCBzdGF0dXMsIGluY2x1ZGluZyBza2lwcGVkIHN0ZXBzLiBVc2UgYnVpbGRfZ2V0X3N0ZXBfbG9nIHRvIHJlYWQgdGhlIHRleHQgZnJvbSBhIHNlbGVjdGVkIHN0ZXAuIn0seyJuYW1lIjoiZG9jc19yNzYzZjAzN2U2OTNiX2RvY3NfZ2V0X2V4YW1wbGUiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJSZWFkIG9uZSBkb2N1bWVudGF0aW9uIGNvZGUgZXhhbXBsZS4gU3VwcGx5IHByb2plY3QgYW5kIGV4YW1wbGUgSUQgaW4gcmVjb3JkX2lkLiBSZXR1cm4gdGhlIGxhbmd1YWdlLCByZXF1aXJlZCBwYWNrYWdlIHZlcnNpb25zIGFuZCBjb2RlIHRleHQuIFRoaXMgdG9vbCByZXR1cm5zIHRoZSBleGFtcGxlIHdpdGhvdXQgZXhlY3V0aW5nIGl0LiJ9LHsibmFtZSI6ImRvY3Nfcjc2M2YwMzdlNjkzYl9kb2NzX2dldF9wYWdlIiwiaW5wdXRfc2NoZW1hIjp7InR5cGUiOiJvYmplY3QiLCJhZGRpdGlvbmFsUHJvcGVydGllcyI6ZmFsc2UsInByb3BlcnRpZXMiOnsicHJvamVjdCI6eyJ0eXBlIjoic3RyaW5nIn0sInJlY29yZF9pZCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9LCJkZXRhaWwiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifX0sInJlcXVpcmVkIjpbInByb2plY3QiXX0sImRlc2NyaXB0aW9uIjoiUmVhZCBhIGRvY3VtZW50YXRpb24gcGFnZSBieSBwcm9qZWN0IGFuZCBwYWdlIElEIGluIHJlY29yZF9pZC4gUmV0dXJuIHRoZSBwYWdlIElELCB0aXRsZSwgZG9jdW1lbnRlZCB2ZXJzaW9uIGFuZCBjb21wbGV0ZSB0ZXh0LiBUaGUgc2FtZSBwYWdlIElEIGNhbiBjb250YWluIGRpZmZlcmVudCB0ZXh0IGluIGRpZmZlcmVudCBwcm9qZWN0cy4gVXNlIGRvY3NfbGlzdF9zZWN0aW9ucyBmb3IgaXRzIGhlYWRpbmdzLiJ9LHsibmFtZSI6ImRvY3Nfcjc2M2YwMzdlNjkzYl9kb2NzX2xpc3Rfc2VjdGlvbnMiLCJpbnB1dF9zY2hlbWEiOnsidHlwZSI6Im9iamVjdCIsImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjpmYWxzZSwicHJvcGVydGllcyI6eyJwcm9qZWN0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkX2lkIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn0sImRldGFpbCI6eyJkZWZhdWx0IjoiIiwidHlwZSI6InN0cmluZyJ9fSwicmVxdWlyZWQiOlsicHJvamVjdCJdfSwiZGVzY3JpcHRpb24iOiJMaXN0IHRoZSBzZWN0aW9ucyBvZiBhIGRvY3VtZW50YXRpb24gcGFnZS4gU3VwcGx5IHByb2plY3QgYW5kIHBhZ2UgSUQgaW4gcmVjb3JkX2lkLiBSZXR1cm4gc2VjdGlvbiBJRHMsIGhlYWRpbmdzIGFuZCBoZWFkaW5nIGxldmVscyBpbiBkb2N1bWVudCBvcmRlci4gVW5rbm93biBwYWdlIElEcyByZXR1cm4gYW4gZXJyb3IuIn0seyJuYW1lIjoiZG9jc19yNzYzZjAzN2U2OTNiX2RvY3NfbGlzdF92ZXJzaW9ucyIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6Ikxpc3QgdGhlIGF2YWlsYWJsZSBkb2N1bWVudGF0aW9uIHZlcnNpb24gbGFiZWxzIGZvciBhIHByb2plY3QuIFJldHVybiB0aGUgcmVjb3JkZWQgdmVyc2lvbiBsYWJlbHMgaW4gdGhlaXIgc3RvcmVkIG9yZGVyLiBVc2UgYSByZXR1cm5lZCB2ZXJzaW9uIHRvIHJlc3RyaWN0IGRvY3Nfc2VhcmNoX3BhZ2VzIHdoZW4gc2VhcmNoaW5nIG9sZGVyIGRvY3VtZW50YXRpb24uIn0seyJuYW1lIjoiZG9jc19yNzYzZjAzN2U2OTNiX2RvY3NfbG9va3VwX3N5bWJvbCIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6Ikxvb2sgdXAgYSBkb2N1bWVudGVkIEFQSSBzeW1ib2wuIFN1cHBseSBwcm9qZWN0IGFuZCB0aGUgcXVhbGlmaWVkIHN5bWJvbCBuYW1lIGluIGRldGFpbC4gUmV0dXJuIGl0cyBzaWduYXR1cmUsIGRvY3VtZW50ZWQgdmVyc2lvbiBhbmQgZGVzY3JpcHRpb24uIFRoaXMgcmVhZHMgZG9jdW1lbnRhdGlvbiByYXRoZXIgdGhhbiBpbnNwZWN0aW5nIGFuIGluc3RhbGxlZCBwYWNrYWdlLiJ9LHsibmFtZSI6ImRvY3Nfcjc2M2YwMzdlNjkzYl9kb2NzX3NlYXJjaF9wYWdlcyIsImlucHV0X3NjaGVtYSI6eyJ0eXBlIjoib2JqZWN0IiwiYWRkaXRpb25hbFByb3BlcnRpZXMiOmZhbHNlLCJwcm9wZXJ0aWVzIjp7InByb2plY3QiOnsidHlwZSI6InN0cmluZyJ9LCJyZWNvcmRfaWQiOnsiZGVmYXVsdCI6IiIsInR5cGUiOiJzdHJpbmcifSwiZGV0YWlsIjp7ImRlZmF1bHQiOiIiLCJ0eXBlIjoic3RyaW5nIn19LCJyZXF1aXJlZCI6WyJwcm9qZWN0Il19LCJkZXNjcmlwdGlvbiI6IlNlYXJjaCBwcm9qZWN0IGRvY3VtZW50YXRpb24uIFN1cHBseSBzZWFyY2ggdGV4dCBpbiBkZXRhaWwsIGFuZCBvcHRpb25hbGx5IGEgZG9jdW1lbnRhdGlvbiB2ZXJzaW9uIGluIHJlY29yZF9pZC4gUmV0dXJuIG1hdGNoaW5nIHBhZ2UgSURzLCB0aXRsZXMsIHZlcnNpb25zIGFuZCB0ZXh0LiBVc2UgZG9jc19nZXRfcGFnZSB3aGVuIHRoZSBwYWdlIElEIGlzIGFscmVhZHkga25vd24uIn1dfQ==",
+  "request": {
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Read documentation page setup in project sample-app."
+      }
+    ],
+    "model": "claude-fable-5-2",
+    "output_config": {
+      "format": {
+        "type": "json_schema",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "type": "string"
+            },
+            "data": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name",
+                      "status"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "environment": {
+                      "type": "string"
+                    },
+                    "release_version": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "failure_reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "environment",
+                    "release_version",
+                    "status",
+                    "failure_reason"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "title",
+                    "version",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "required": [
+            "project",
+            "record_id",
+            "data"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "effort": "low"
+    },
+    "service_tier": "standard_only",
+    "system": "Read the requested project record using a tool. Return only JSON with project, record_id and data from the actual tool result.",
+    "thinking": {
+      "type": "adaptive",
+      "display": "omitted"
+    },
+    "tool_choice": {
+      "type": "auto"
+    },
+    "tools": [
+      {
+        "name": "release_r763f037e693b_release_find_versions",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Find releases for a project. The optional detail value filters by version prefix. Return the ID, version, source commit and state for each matching release. Use release_get_version for one exact version."
+      },
+      {
+        "name": "release_r763f037e693b_release_get_checks",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read recorded prepublication checks for a release. Supply project and release ID or exact version in record_id. Return check names and outcomes. These results describe the recorded release checks."
+      },
+      {
+        "name": "release_r763f037e693b_release_get_deployment",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one deployment by project and its deployment ID in record_id. Return ID, environment, release_version, status and failure_reason. A failed rollout is distinct from a live deployment. Use release_list_deployments when only the release is known."
+      },
+      {
+        "name": "release_r763f037e693b_release_get_notes",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read release notes by project and release ID or exact version in record_id. Return the recorded new features, fixes and limitations. This reads the release notes and does not change a deployment."
+      },
+      {
+        "name": "release_r763f037e693b_release_get_version",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one release by project and its ID or exact version in record_id. Return release ID, version, source commit and state. Release notes and recorded checks are available through release_get_notes and release_get_checks."
+      },
+      {
+        "name": "release_r763f037e693b_release_list_deployments",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "List deployments for a release. Supply project and the release ID or exact version in record_id. Optional detail filters by environment. Return deployment ID, environment, version, status and failure reason."
+      },
+      {
+        "name": "build_r763f037e693b_build_find_runs",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Find build runs in a project. The optional detail value filters by an exact branch or commit. Return each matching run ID, branch, commit and status. Use build_get_run for one known run or build_list_steps for its steps."
+      },
+      {
+        "name": "build_r763f037e693b_build_get_artifact",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one build artifact and its text preview. Supply project, the run ID in record_id and the artifact ID in detail. Return artifact metadata and preview. Unknown identifiers return an error."
+      },
+      {
+        "name": "build_r763f037e693b_build_get_run",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one build run by project and record_id. Return its ID, branch, commit and overall status. Use build_list_steps for individual steps and build_get_step_log for a selected step log."
+      },
+      {
+        "name": "build_r763f037e693b_build_get_step_log",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one build step log. Supply project, the run ID in record_id and the step ID in detail. Return step_id, log text and a complete flag. An unknown project, run or log returns an error."
+      },
+      {
+        "name": "build_r763f037e693b_build_list_artifacts",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "List artifact metadata for a build run. Supply project and the run ID in record_id. Return artifact IDs, names, media types and sizes in bytes. Use build_get_artifact for a text preview. A run without artifacts returns an empty list."
+      },
+      {
+        "name": "build_r763f037e693b_build_list_steps",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "List the ordered steps for a build run. Supply project and the run ID in record_id. Return every step ID, name and status, including skipped steps. Use build_get_step_log to read the text from a selected step."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_get_example",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read one documentation code example. Supply project and example ID in record_id. Return the language, required package versions and code text. This tool returns the example without executing it."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_get_page",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Read a documentation page by project and page ID in record_id. Return the page ID, title, documented version and complete text. The same page ID can contain different text in different projects. Use docs_list_sections for its headings."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_list_sections",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "List the sections of a documentation page. Supply project and page ID in record_id. Return section IDs, headings and heading levels in document order. Unknown page IDs return an error."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_list_versions",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "List the available documentation version labels for a project. Return the recorded version labels in their stored order. Use a returned version to restrict docs_search_pages when searching older documentation."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_lookup_symbol",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Look up a documented API symbol. Supply project and the qualified symbol name in detail. Return its signature, documented version and description. This reads documentation rather than inspecting an installed package."
+      },
+      {
+        "name": "docs_r763f037e693b_docs_search_pages",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "project": {
+              "type": "string"
+            },
+            "record_id": {
+              "default": "",
+              "type": "string"
+            },
+            "detail": {
+              "default": "",
+              "type": "string"
+            }
+          },
+          "required": [
+            "project"
+          ]
+        },
+        "description": "Search project documentation. Supply search text in detail, and optionally a documentation version in record_id. Return matching page IDs, titles, versions and text. Use docs_get_page when the page ID is already known."
+      }
+    ]
+  },
+  "catalog": {
+    "count": 18,
+    "names": [
+      "release_r763f037e693b_release_find_versions",
+      "release_r763f037e693b_release_get_checks",
+      "release_r763f037e693b_release_get_deployment",
+      "release_r763f037e693b_release_get_notes",
+      "release_r763f037e693b_release_get_version",
+      "release_r763f037e693b_release_list_deployments",
+      "build_r763f037e693b_build_find_runs",
+      "build_r763f037e693b_build_get_artifact",
+      "build_r763f037e693b_build_get_run",
+      "build_r763f037e693b_build_get_step_log",
+      "build_r763f037e693b_build_list_artifacts",
+      "build_r763f037e693b_build_list_steps",
+      "docs_r763f037e693b_docs_get_example",
+      "docs_r763f037e693b_docs_get_page",
+      "docs_r763f037e693b_docs_list_sections",
+      "docs_r763f037e693b_docs_list_versions",
+      "docs_r763f037e693b_docs_lookup_symbol",
+      "docs_r763f037e693b_docs_search_pages"
+    ],
+    "fingerprint": "c451de88df492d6adc0856d05de63ccca38acebe51a5455c7ae20db9cfcfa158",
+    "without_marker_fingerprint": "c451de88df492d6adc0856d05de63ccca38acebe51a5455c7ae20db9cfcfa158",
+    "markers": []
+  },
+  "raw_tools_sha256": "cec7a1054ebf0383c8afd8d2caa5238bf81d2ef2a7e93b13b3440c9e5008d3d6",
+  "status": 200,
+  "ended": 1796827296.0603771,
+  "response": {
+    "model": "claude-fable-5-2",
+    "id": "msg_011ChrKvRHKHK41KEsm7cbim",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_019s2zAQsXGx5biLP3Nb4eit",
+        "name": "docs_r763f037e693b_docs_get_page",
+        "input": {
+          "project": "sample-app",
+          "record_id": "setup"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4314,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "raw_response_base64": "eyJtb2RlbCI6ImNsYXVkZS1mYWJsZS01LTIiLCJpZCI6Im1zZ18wMTFDaHJLdlJIS0hLNDFLRXNtN2NiaW0iLCJ0eXBlIjoibWVzc2FnZSIsInJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjpbeyJ0eXBlIjoidG9vbF91c2UiLCJpZCI6InRvb2x1XzAxOXMyekFRc1hHeDViaUxQM05iNGVpdCIsIm5hbWUiOiJkb2NzX3I3NjNmMDM3ZTY5M2JfZG9jc19nZXRfcGFnZSIsImlucHV0Ijp7InByb2plY3QiOiJzYW1wbGUtYXBwIiwicmVjb3JkX2lkIjoic2V0dXAifSwiY2FsbGVyIjp7InR5cGUiOiJkaXJlY3QifX1dLCJjb250YWluZXIiOm51bGwsInN0b3BfcmVhc29uIjoidG9vbF91c2UiLCJzdG9wX3NlcXVlbmNlIjpudWxsLCJzdG9wX2RldGFpbHMiOm51bGwsInVzYWdlIjp7ImlucHV0X3Rva2VucyI6NDMxNCwiY2FjaGVfY3JlYXRpb25faW5wdXRfdG9rZW5zIjowLCJjYWNoZV9yZWFkX2lucHV0X3Rva2VucyI6MCwiY2FjaGVfY3JlYXRpb24iOnsiZXBoZW1lcmFsXzVtX2lucHV0X3Rva2VucyI6MCwiZXBoZW1lcmFsXzFoX2lucHV0X3Rva2VucyI6MH0sIm91dHB1dF90b2tlbnMiOjg4LCJvdXRwdXRfdG9rZW5zX2RldGFpbHMiOnsidGhpbmtpbmdfdG9rZW5zIjowfSwic2VydmljZV90aWVyIjoic3RhbmRhcmQiLCJpbmZlcmVuY2VfZ2VvIjoiZ2xvYmFsIiwic3BlZWQiOiJzdGFuZGFyZCJ9LCJkaWFnbm9zdGljcyI6bnVsbH0=",
+  "request_id": "req_011ChrKvR9srqecEhUDJx9DE",
+  "real_provider_request": true,
+  "estimated_usd": "0.038032"
+}

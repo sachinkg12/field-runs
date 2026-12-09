@@ -1,0 +1,30 @@
+{
+  "task_id": "b0-langchain-claude-sonnet-5-5-q0-off",
+  "case_id": "lib-docs",
+  "arm": "off",
+  "block": 0,
+  "pair": 0,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r9df7869c4c3c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25748,
+  "started": 1796827258.202631,
+  "discovery_ms": 8.273333078250289,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "setup",
+    "data": {
+      "id": "setup",
+      "title": "Library setup",
+      "version": "2.0",
+      "text": "Set RETRY_LIMIT to 7."
+    }
+  },
+  "ended": 1796827260.322644,
+  "elapsed_ms": 2120.0105000752956
+}

@@ -1,0 +1,33 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-app\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"staging\",\"release_version\":\"1.4.0\",\"status\":\"failed\",\"failure_reason\":\"Health check failed.\"},\"execution_id\":\"f0e9568c496f401685fff9933cacee3c\"}",
+      "id": "lc_94f865ad-c850-4051-85f9-7e86c92ce0aa"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "release_r2909de8c626e_release_get_deployment",
+  "id": "lc_96ff301a-750e-4393-88b4-59629705f653",
+  "tool_call_id": "toolu_01GW7DeDs4SGmDqtCtMAhjEJ",
+  "artifact": {
+    "structured_content": {
+      "server": "release",
+      "tool": "release_get_deployment",
+      "project": "sample-app",
+      "record_id": "deploy-7",
+      "detail": "",
+      "data": {
+        "id": "deploy-7",
+        "environment": "staging",
+        "release_version": "1.4.0",
+        "status": "failed",
+        "failure_reason": "Health check failed."
+      },
+      "execution_id": "f0e9568c496f401685fff9933cacee3c"
+    }
+  },
+  "status": "success"
+}

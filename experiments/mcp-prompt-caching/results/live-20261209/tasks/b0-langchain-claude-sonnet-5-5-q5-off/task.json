@@ -1,0 +1,31 @@
+{
+  "task_id": "b0-langchain-claude-sonnet-5-5-q5-off",
+  "case_id": "lib-deployment",
+  "arm": "off",
+  "block": 0,
+  "pair": 5,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r9df7869c4c3c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25759,
+  "started": 1796827282.644949,
+  "discovery_ms": 12.047332944348454,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "deploy-7",
+    "data": {
+      "id": "deploy-7",
+      "environment": "production",
+      "release_version": "2.0.0",
+      "status": "live",
+      "failure_reason": null
+    }
+  },
+  "ended": 1796827284.664384,
+  "elapsed_ms": 2019.4325839402154
+}

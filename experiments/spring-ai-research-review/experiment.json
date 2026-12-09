@@ -1,0 +1,40 @@
+{
+  "id": "spring-ai-research-review",
+  "title": "Research and review with Spring AI Agent",
+  "commands": {
+    "recorded": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "recorded"
+      ],
+      "provider_free": true
+    },
+    "verify": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "verify"
+      ],
+      "provider_free": true
+    },
+    "http": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "http"
+      ],
+      "provider_free": true
+    }
+  },
+  "reproducibility": {
+    "local_software": "Real Spring API, packaged frontend and isolated two-service checks",
+    "live_outputs": "Not guaranteed identical",
+    "recorded_software_checks": "Local build and HTTP checks with prepared responses"
+  },
+  "workflow": "https://github.com/sachinkg12/field-runs/actions/workflows/reproduce.yml",
+  "pre_push": [
+    "verify",
+    "http"
+  ]
+}

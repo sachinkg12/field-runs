@@ -1,0 +1,57 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-langchain-claude-fable-5-2-q3-on",
+    "case_id": "lib-build",
+    "arm": "on",
+    "block": 0,
+    "pair": 3,
+    "worker": 1,
+    "model": "claude-fable-5-2",
+    "namespace": "rc52108fa173e_"
+  },
+  "domain": "build",
+  "started": 1796827068.235766,
+  "ended": 1796827068.2385468,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/logLevel": "debug",
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientInfo": {
+          "name": "fastmcp",
+          "version": "4.2.7"
+        },
+        "io.modelcontextprotocol/clientCapabilities": {
+          "sampling": {},
+          "elicitation": {
+            "form": {},
+            "url": {}
+          },
+          "roots": {
+            "listChanged": true
+          }
+        },
+        "progressToken": 3
+      },
+      "name": "rc52108fa173e_build_list_steps",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "build-104"
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"lint\\\",\\\"name\\\":\\\"Check style\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run library tests\\\",\\\"status\\\":\\\"passed\\\"}],\\\"execution_id\\\":\\\"bd6a0800f53c496193e68dd78d1d2d18\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-lib\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"lint\",\"name\":\"Check style\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run library tests\",\"status\":\"passed\"}],\"execution_id\":\"bd6a0800f53c496193e68dd78d1d2d18\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "accept": "application/json, text/event-stream",
+    "content-type": "application/json",
+    "mcp-protocol-version": "2026-07-28"
+  }
+}

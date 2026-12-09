@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-spring-ai-claude-sonnet-5-5-q1-off",
+    "case_id": "lib-deployment",
+    "arm": "off",
+    "block": 0,
+    "pair": 1,
+    "worker": 0,
+    "model": "claude-sonnet-5-5",
+    "namespace": "rce25aa9bbe64_"
+  },
+  "domain": "release",
+  "started": 1796827228.702191,
+  "ended": 1796827228.7074509,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 12,
+    "params": {
+      "name": "rce25aa9bbe64_release_get_deployment",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "deploy-7"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":12,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"release\\\",\\\"tool\\\":\\\"release_get_deployment\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"deploy-7\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"deploy-7\\\",\\\"environment\\\":\\\"production\\\",\\\"release_version\\\":\\\"2.0.0\\\",\\\"status\\\":\\\"live\\\",\\\"failure_reason\\\":null},\\\"execution_id\\\":\\\"48cf7d8ef35b4771b6ab583baf345f0f\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-lib\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"production\",\"release_version\":\"2.0.0\",\"status\":\"live\",\"failure_reason\":null},\"execution_id\":\"48cf7d8ef35b4771b6ab583baf345f0f\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

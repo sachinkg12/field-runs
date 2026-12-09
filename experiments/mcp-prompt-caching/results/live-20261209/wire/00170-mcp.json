@@ -1,0 +1,37 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-spring-ai-claude-opus-5-5-q1-on",
+    "case_id": "lib-deployment",
+    "arm": "on",
+    "block": 0,
+    "pair": 1,
+    "worker": 0,
+    "model": "claude-opus-5-5",
+    "namespace": "r7c059872e75d_"
+  },
+  "domain": "build",
+  "started": 1796827136.53497,
+  "ended": 1796827136.537699,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/list",
+    "id": 10,
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":10,\"result\":{\"cacheScope\":\"private\",\"resultType\":\"complete\",\"tools\":[{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Find build runs in a project. The optional detail value filters by an exact branch or commit. Return each matching run ID, branch, commit and status. Use build_get_run for one known run or build_list_steps for its steps.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_find_runs\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build Find Runs\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one build artifact and its text preview. Supply project, the run ID in record_id and the artifact ID in detail. Return artifact metadata and preview. Unknown identifiers return an error.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_get_artifact\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build Get Artifact\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one build run by project and record_id. Return its ID, branch, commit and overall status. Use build_list_steps for individual steps and build_get_step_log for a selected step log.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_get_run\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build Get Run\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one build step log. Supply project, the run ID in record_id and the step ID in detail. Return step_id, log text and a complete flag. An unknown project, run or log returns an error.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_get_step_log\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build Get Step Log\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"List artifact metadata for a build run. Supply project and the run ID in record_id. Return artifact IDs, names, media types and sizes in bytes. Use build_get_artifact for a text preview. A run without artifacts returns an empty list.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_list_artifacts\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build List Artifacts\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"List the ordered steps for a build run. Supply project and the run ID in record_id. Return every step ID, name and status, including skipped steps. Use build_get_step_log to read the text from a selected step.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r7c059872e75d_build_list_steps\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R7C059872E75D Build List Steps\"}],\"ttlMs\":0,\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

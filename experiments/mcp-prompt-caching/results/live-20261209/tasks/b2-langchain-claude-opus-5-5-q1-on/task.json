@@ -1,0 +1,31 @@
+{
+  "task_id": "b2-langchain-claude-opus-5-5-q1-on",
+  "case_id": "app-deployment",
+  "arm": "on",
+  "block": 2,
+  "pair": 1,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-opus-5-5",
+  "phase": "paid-task",
+  "namespace": "re030951bc8ad_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 26215,
+  "started": 1796827700.035784,
+  "discovery_ms": 14.125790912657976,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "deploy-7",
+    "data": {
+      "id": "deploy-7",
+      "environment": "staging",
+      "release_version": "1.4.0",
+      "status": "failed",
+      "failure_reason": "Health check failed."
+    }
+  },
+  "ended": 1796827704.8051689,
+  "elapsed_ms": 4769.380249897949
+}

@@ -1,0 +1,15 @@
+{
+  "sample-app": {
+    "runs": [
+      {"id":"build-104","branch":"main","commit":"abc104","status":"failed","steps":[{"id":"checkout","name":"Check out source","status":"passed"},{"id":"test","name":"Run tests","status":"failed"},{"id":"package","name":"Build package","status":"skipped"}],"logs":{"test":"Two unit tests failed."},"artifacts":[{"id":"report-1","name":"Unit report","media_type":"text/plain","size_bytes":22,"preview":"Two unit tests failed."}]},
+      {"id":"build-105","branch":"docs","commit":"abc105","status":"passed","steps":[{"id":"docs","name":"Check documentation","status":"passed"}],"logs":{"docs":"Documentation checks passed."},"artifacts":[]}
+    ],
+    "releases":[{"id":"release-1","version":"1.4.0","commit":"abc104","state":"published","notes":{"new":["Added retry settings."],"fixes":["Fixed a timeout."],"limitations":["One region only."]},"checks":[{"name":"unit-tests","outcome":"failed"}],"deployments":[{"id":"deploy-7","environment":"staging","release_version":"1.4.0","status":"failed","failure_reason":"Health check failed."}]}],
+    "documentation":{"versions":["1.4","1.3"],"pages":[{"id":"setup","title":"Application setup","version":"1.4","text":"Set RETRY_LIMIT to 3.","sections":[{"id":"retry","heading":"Retry settings","level":1}]},{"id":"timeouts","title":"Timeout settings","version":"1.4","text":"Set TIMEOUT_SECONDS to 20.","sections":[{"id":"timeout","heading":"Timeout","level":1}]}],"symbols":{"sample.retry":{"signature":"retry(limit: int)","version":"1.4","description":"Retry a failed operation."}},"examples":{"retry-example":{"language":"python","packages":["sample==1.4.0"],"text":"retry(limit=3)"}}}
+  },
+  "sample-lib": {
+    "runs":[{"id":"build-104","branch":"stable","commit":"def104","status":"passed","steps":[{"id":"lint","name":"Check style","status":"passed"},{"id":"test","name":"Run library tests","status":"passed"}],"logs":{"test":"All library tests passed."},"artifacts":[]}],
+    "releases":[{"id":"release-1","version":"2.0.0","commit":"def104","state":"published","notes":{"new":["Added streaming."],"fixes":[],"limitations":[]},"checks":[{"name":"unit-tests","outcome":"passed"}],"deployments":[{"id":"deploy-7","environment":"production","release_version":"2.0.0","status":"live","failure_reason":null}]}],
+    "documentation":{"versions":["2.0"],"pages":[{"id":"setup","title":"Library setup","version":"2.0","text":"Set RETRY_LIMIT to 7.","sections":[{"id":"retry","heading":"Library retries","level":1}]}],"symbols":{"sample.retry":{"signature":"retry(limit: int)","version":"2.0","description":"Retry a library request."}},"examples":{"retry-example":{"language":"python","packages":["sample==2.0.0"],"text":"retry(limit=7)"}}}
+  }
+}

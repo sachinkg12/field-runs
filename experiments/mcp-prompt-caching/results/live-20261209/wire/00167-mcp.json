@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b0-spring-ai-claude-opus-5-5-q0-off",
+    "case_id": "app-build",
+    "arm": "off",
+    "block": 0,
+    "pair": 0,
+    "worker": 0,
+    "model": "claude-opus-5-5",
+    "namespace": "r7c059872e75d_"
+  },
+  "domain": "build",
+  "started": 1796827134.217129,
+  "ended": 1796827134.220644,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 8,
+    "params": {
+      "name": "r7c059872e75d_build_list_steps",
+      "arguments": {
+        "project": "sample-app",
+        "record_id": "build-104"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"build\\\",\\\"tool\\\":\\\"build_list_steps\\\",\\\"project\\\":\\\"sample-app\\\",\\\"record_id\\\":\\\"build-104\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":[{\\\"id\\\":\\\"checkout\\\",\\\"name\\\":\\\"Check out source\\\",\\\"status\\\":\\\"passed\\\"},{\\\"id\\\":\\\"test\\\",\\\"name\\\":\\\"Run tests\\\",\\\"status\\\":\\\"failed\\\"},{\\\"id\\\":\\\"package\\\",\\\"name\\\":\\\"Build package\\\",\\\"status\\\":\\\"skipped\\\"}],\\\"execution_id\\\":\\\"e302f7636b984c8d948f048e7fe55169\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-app\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"checkout\",\"name\":\"Check out source\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run tests\",\"status\":\"failed\"},{\"id\":\"package\",\"name\":\"Build package\",\"status\":\"skipped\"}],\"execution_id\":\"e302f7636b984c8d948f048e7fe55169\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"build\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

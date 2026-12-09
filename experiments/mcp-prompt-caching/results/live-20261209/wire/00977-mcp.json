@@ -1,0 +1,57 @@
+{
+  "context": {
+    "framework": "langchain",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-langchain-claude-fable-5-2-q5-off",
+    "case_id": "app-deployment",
+    "arm": "off",
+    "block": 2,
+    "pair": 5,
+    "worker": 1,
+    "model": "claude-fable-5-2",
+    "namespace": "r2909de8c626e_"
+  },
+  "domain": "release",
+  "started": 1796827574.6123588,
+  "ended": 1796827574.616168,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 11,
+    "method": "tools/call",
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/logLevel": "debug",
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientInfo": {
+          "name": "fastmcp",
+          "version": "4.2.7"
+        },
+        "io.modelcontextprotocol/clientCapabilities": {
+          "sampling": {},
+          "elicitation": {
+            "form": {},
+            "url": {}
+          },
+          "roots": {
+            "listChanged": true
+          }
+        },
+        "progressToken": 11
+      },
+      "name": "r2909de8c626e_release_get_deployment",
+      "arguments": {
+        "project": "sample-app",
+        "record_id": "deploy-7"
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":11,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"release\\\",\\\"tool\\\":\\\"release_get_deployment\\\",\\\"project\\\":\\\"sample-app\\\",\\\"record_id\\\":\\\"deploy-7\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"deploy-7\\\",\\\"environment\\\":\\\"staging\\\",\\\"release_version\\\":\\\"1.4.0\\\",\\\"status\\\":\\\"failed\\\",\\\"failure_reason\\\":\\\"Health check failed.\\\"},\\\"execution_id\\\":\\\"f0e9568c496f401685fff9933cacee3c\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-app\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"staging\",\"release_version\":\"1.4.0\",\"status\":\"failed\",\"failure_reason\":\"Health check failed.\"},\"execution_id\":\"f0e9568c496f401685fff9933cacee3c\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "accept": "application/json, text/event-stream",
+    "content-type": "application/json",
+    "mcp-protocol-version": "2026-07-28"
+  }
+}

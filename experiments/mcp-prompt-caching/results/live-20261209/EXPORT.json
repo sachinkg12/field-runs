@@ -1,0 +1,5 @@
+{
+  "method": "Copied the complete result-auditor inputs without rewriting request or response bodies.",
+  "omitted": "Local worker assignments, process logs and model-availability metadata.",
+  "audit_matches_original": true
+}

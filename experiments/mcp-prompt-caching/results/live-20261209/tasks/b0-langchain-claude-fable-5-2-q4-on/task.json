@@ -1,0 +1,30 @@
+{
+  "task_id": "b0-langchain-claude-fable-5-2-q4-on",
+  "case_id": "app-docs",
+  "arm": "on",
+  "block": 0,
+  "pair": 4,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "rc52108fa173e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25555,
+  "started": 1796827072.011864,
+  "discovery_ms": 9.907749947160482,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "setup",
+    "data": {
+      "id": "setup",
+      "title": "Application setup",
+      "version": "1.4",
+      "text": "Set RETRY_LIMIT to 3."
+    }
+  },
+  "ended": 1796827074.5954602,
+  "elapsed_ms": 2583.59312498942
+}

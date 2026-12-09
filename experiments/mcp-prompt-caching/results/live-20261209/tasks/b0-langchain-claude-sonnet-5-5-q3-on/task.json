@@ -1,0 +1,31 @@
+{
+  "task_id": "b0-langchain-claude-sonnet-5-5-q3-on",
+  "case_id": "app-deployment",
+  "arm": "on",
+  "block": 0,
+  "pair": 3,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r9df7869c4c3c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25759,
+  "started": 1796827273.412261,
+  "discovery_ms": 8.121958933770657,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "deploy-7",
+    "data": {
+      "id": "deploy-7",
+      "environment": "staging",
+      "release_version": "1.4.0",
+      "status": "failed",
+      "failure_reason": "Health check failed."
+    }
+  },
+  "ended": 1796827275.602755,
+  "elapsed_ms": 2190.491750021465
+}

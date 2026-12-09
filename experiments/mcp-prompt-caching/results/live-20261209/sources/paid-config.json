@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "claude-sonnet-5-5",
+      "label": "Sonnet 5.5",
+      "rates": {
+        "input_tokens": "2",
+        "cache_creation_input_tokens": "2.5",
+        "cache_read_input_tokens": "0.1",
+        "output_tokens": "10"
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5",
+      "rates": {
+        "input_tokens": "4",
+        "cache_creation_input_tokens": "5",
+        "cache_read_input_tokens": "0.2",
+        "output_tokens": "20"
+      }
+    },
+    {
+      "id": "claude-fable-5-2",
+      "label": "Fable 5.2",
+      "rates": {
+        "input_tokens": "8",
+        "cache_creation_input_tokens": "10",
+        "cache_read_input_tokens": "0.2",
+        "output_tokens": "40"
+      }
+    }
+  ],
+  "frameworks": [
+    "langchain",
+    "spring-ai"
+  ],
+  "blocks": 3,
+  "seed": 20261205,
+  "questions_per_block": 6,
+  "restart_after_question_pairs": 3,
+  "max_tokens": 2048,
+  "thinking": {
+    "type": "adaptive",
+    "display": "omitted"
+  },
+  "effort": "low",
+  "service_tier": "standard_only",
+  "max_retries": 0,
+  "cache_ttl": "5m",
+  "budget_usd": "12",
+  "reserve_per_request_usd": "0.25",
+  "prices_checked_local_date": "2026-12-09",
+  "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "schemas": "native framework conversion, unchanged between on/off conditions",
+  "ranking_framework_efficiency": false
+}

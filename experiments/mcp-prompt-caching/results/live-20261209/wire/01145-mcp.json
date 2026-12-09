@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b2-spring-ai-claude-sonnet-5-5-q1-on",
+    "case_id": "app-deployment",
+    "arm": "on",
+    "block": 2,
+    "pair": 1,
+    "worker": 0,
+    "model": "claude-sonnet-5-5",
+    "namespace": "r73decd6073fd_"
+  },
+  "domain": "release",
+  "started": 1796827669.162614,
+  "ended": 1796827669.167955,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 12,
+    "params": {
+      "name": "r73decd6073fd_release_get_deployment",
+      "arguments": {
+        "project": "sample-app",
+        "record_id": "deploy-7"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":12,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"release\\\",\\\"tool\\\":\\\"release_get_deployment\\\",\\\"project\\\":\\\"sample-app\\\",\\\"record_id\\\":\\\"deploy-7\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"deploy-7\\\",\\\"environment\\\":\\\"staging\\\",\\\"release_version\\\":\\\"1.4.0\\\",\\\"status\\\":\\\"failed\\\",\\\"failure_reason\\\":\\\"Health check failed.\\\"},\\\"execution_id\\\":\\\"d7f7bce152244d3cba6d895ea94f6b38\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-app\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"staging\",\"release_version\":\"1.4.0\",\"status\":\"failed\",\"failure_reason\":\"Health check failed.\"},\"execution_id\":\"d7f7bce152244d3cba6d895ea94f6b38\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

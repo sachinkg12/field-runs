@@ -1,0 +1,31 @@
+{
+  "task_id": "b0-langchain-claude-fable-5-2-q1-off",
+  "case_id": "app-deployment",
+  "arm": "off",
+  "block": 0,
+  "pair": 1,
+  "worker": 0,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "rc52108fa173e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25547,
+  "started": 1796827056.250185,
+  "discovery_ms": 17.464417032897472,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "deploy-7",
+    "data": {
+      "id": "deploy-7",
+      "environment": "staging",
+      "release_version": "1.4.0",
+      "status": "failed",
+      "failure_reason": "Health check failed."
+    }
+  },
+  "ended": 1796827059.09136,
+  "elapsed_ms": 2841.1725419573486
+}

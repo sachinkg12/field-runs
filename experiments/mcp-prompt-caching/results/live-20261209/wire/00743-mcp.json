@@ -1,0 +1,42 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-spring-ai-claude-fable-5-2-q5-on",
+    "case_id": "lib-deployment",
+    "arm": "on",
+    "block": 1,
+    "pair": 5,
+    "worker": 1,
+    "model": "claude-fable-5-2",
+    "namespace": "r177468cb50fb_"
+  },
+  "domain": "release",
+  "started": 1796827450.105772,
+  "ended": 1796827450.108487,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "id": 24,
+    "params": {
+      "name": "r177468cb50fb_release_get_deployment",
+      "arguments": {
+        "project": "sample-lib",
+        "record_id": "deploy-7"
+      },
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":24,\"result\":{\"content\":[{\"text\":\"{\\\"server\\\":\\\"release\\\",\\\"tool\\\":\\\"release_get_deployment\\\",\\\"project\\\":\\\"sample-lib\\\",\\\"record_id\\\":\\\"deploy-7\\\",\\\"detail\\\":\\\"\\\",\\\"data\\\":{\\\"id\\\":\\\"deploy-7\\\",\\\"environment\\\":\\\"production\\\",\\\"release_version\\\":\\\"2.0.0\\\",\\\"status\\\":\\\"live\\\",\\\"failure_reason\\\":null},\\\"execution_id\\\":\\\"8f26d84a1982401186ea5f177789e3c7\\\"}\",\"type\":\"text\"}],\"isError\":false,\"resultType\":\"complete\",\"structuredContent\":{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-lib\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"production\",\"release_version\":\"2.0.0\",\"status\":\"live\",\"failure_reason\":null},\"execution_id\":\"8f26d84a1982401186ea5f177789e3c7\"},\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

@@ -1,0 +1,2166 @@
+{
+  "kind": "paid",
+  "started": 1796827039.0634902,
+  "config": {
+    "schema_version": 1,
+    "models": [
+      {
+        "id": "claude-sonnet-5-5",
+        "label": "Sonnet 5.5",
+        "rates": {
+          "input_tokens": "2",
+          "cache_creation_input_tokens": "2.5",
+          "cache_read_input_tokens": "0.1",
+          "output_tokens": "10"
+        }
+      },
+      {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5",
+        "rates": {
+          "input_tokens": "4",
+          "cache_creation_input_tokens": "5",
+          "cache_read_input_tokens": "0.2",
+          "output_tokens": "20"
+        }
+      },
+      {
+        "id": "claude-fable-5-2",
+        "label": "Fable 5.2",
+        "rates": {
+          "input_tokens": "8",
+          "cache_creation_input_tokens": "10",
+          "cache_read_input_tokens": "0.2",
+          "output_tokens": "40"
+        }
+      }
+    ],
+    "frameworks": [
+      "langchain",
+      "spring-ai"
+    ],
+    "blocks": 3,
+    "seed": 20261205,
+    "questions_per_block": 6,
+    "restart_after_question_pairs": 3,
+    "max_tokens": 2048,
+    "thinking": {
+      "type": "adaptive",
+      "display": "omitted"
+    },
+    "effort": "low",
+    "service_tier": "standard_only",
+    "max_retries": 0,
+    "cache_ttl": "5m",
+    "budget_usd": "12",
+    "reserve_per_request_usd": "0.25",
+    "prices_checked_local_date": "2026-12-09",
+    "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "schemas": "native framework conversion, unchanged between on/off conditions",
+    "ranking_framework_efficiency": false,
+    "budget_scope": "run"
+  },
+  "plan": [
+    {
+      "block": 0,
+      "framework": "langchain",
+      "model": "claude-fable-5-2",
+      "namespace": "rc52108fa173e_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q0-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q0-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q2-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q2-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q3-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q3-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q4-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q4-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-fable-5-2-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "framework": "langchain",
+      "model": "claude-opus-5-5",
+      "namespace": "rc9c004875f7c_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q0-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q0-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q3-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q3-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q4-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q4-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-opus-5-5-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "framework": "spring-ai",
+      "model": "claude-opus-5-5",
+      "namespace": "r7c059872e75d_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q0-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q0-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q1-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q1-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q2-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q2-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q3-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q3-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q4-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q4-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q5-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-opus-5-5-q5-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "framework": "spring-ai",
+      "model": "claude-fable-5-2",
+      "namespace": "r8e25e5d57e30_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q0-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q0-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q1-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q1-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q2-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q2-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q3-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q3-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q4-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q4-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q5-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-fable-5-2-q5-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "framework": "spring-ai",
+      "model": "claude-sonnet-5-5",
+      "namespace": "rce25aa9bbe64_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q0-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q0-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q1-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q1-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q2-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q2-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q4-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q4-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q5-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-spring-ai-claude-sonnet-5-5-q5-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "framework": "langchain",
+      "model": "claude-sonnet-5-5",
+      "namespace": "r9df7869c4c3c_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q0-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q0-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q1-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q1-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 0,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q3-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q3-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q4-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q4-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 0,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b0-langchain-claude-sonnet-5-5-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 0,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "langchain",
+      "model": "claude-fable-5-2",
+      "namespace": "r763f037e693b_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q0-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q0-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q1-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q1-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q2-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q2-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q4-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q4-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-fable-5-2-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "spring-ai",
+      "model": "claude-sonnet-5-5",
+      "namespace": "r801b9a8cf273_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q0-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q0-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q2-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q2-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q4-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q4-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q5-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-sonnet-5-5-q5-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "spring-ai",
+      "model": "claude-opus-5-5",
+      "namespace": "r5f4296536b84_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q0-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q0-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q2-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q2-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q3-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q3-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q4-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q4-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q5-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-opus-5-5-q5-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "spring-ai",
+      "model": "claude-fable-5-2",
+      "namespace": "r177468cb50fb_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q0-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q0-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q1-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q1-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q2-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q2-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q3-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q3-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q4-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q4-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-spring-ai-claude-fable-5-2-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "langchain",
+      "model": "claude-sonnet-5-5",
+      "namespace": "r00cedfa3419f_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q0-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q0-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q1-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q1-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q2-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q2-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q3-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q3-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q4-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q4-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q5-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-sonnet-5-5-q5-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "framework": "langchain",
+      "model": "claude-opus-5-5",
+      "namespace": "r93e766907c62_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q0-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q0-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q1-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q1-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 1,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 1,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q4-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q4-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q5-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b1-langchain-claude-opus-5-5-q5-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 1,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "langchain",
+      "model": "claude-fable-5-2",
+      "namespace": "r2909de8c626e_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q0-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q0-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q1-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q1-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q4-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q4-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q5-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-fable-5-2-q5-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "spring-ai",
+      "model": "claude-fable-5-2",
+      "namespace": "r1538226d1b58_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q0-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q0-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q2-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q2-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q3-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q3-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q4-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q4-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q5-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-fable-5-2-q5-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "langchain",
+      "model": "claude-sonnet-5-5",
+      "namespace": "r45e43dfab815_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q0-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q0-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q1-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q1-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q3-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q3-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q4-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q4-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q5-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-sonnet-5-5-q5-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "spring-ai",
+      "model": "claude-sonnet-5-5",
+      "namespace": "r73decd6073fd_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q0-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q0-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q2-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q2-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q3-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q3-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q4-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q4-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q5-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-sonnet-5-5-q5-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "langchain",
+      "model": "claude-opus-5-5",
+      "namespace": "re030951bc8ad_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q0-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q0-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q1-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q1-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q2-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q2-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q3-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q3-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q4-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q4-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q5-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-langchain-claude-opus-5-5-q5-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "framework": "spring-ai",
+      "model": "claude-opus-5-5",
+      "namespace": "r48460a662ca8_",
+      "workers": [
+        {
+          "segment": 0,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q0-on",
+              "case_id": "app-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q0-off",
+              "case_id": "app-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 0,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q1-off",
+              "case_id": "app-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q1-on",
+              "case_id": "app-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 1,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q2-on",
+              "case_id": "lib-docs",
+              "arm": "on",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q2-off",
+              "case_id": "lib-docs",
+              "arm": "off",
+              "block": 2,
+              "pair": 2,
+              "worker": 0
+            }
+          ]
+        },
+        {
+          "segment": 1,
+          "jobs": [
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q3-on",
+              "case_id": "app-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q3-off",
+              "case_id": "app-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 3,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q4-off",
+              "case_id": "lib-deployment",
+              "arm": "off",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q4-on",
+              "case_id": "lib-deployment",
+              "arm": "on",
+              "block": 2,
+              "pair": 4,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q5-off",
+              "case_id": "lib-build",
+              "arm": "off",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            },
+            {
+              "task_id": "b2-spring-ai-claude-opus-5-5-q5-on",
+              "case_id": "lib-build",
+              "arm": "on",
+              "block": 2,
+              "pair": 5,
+              "worker": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "endpoint": "http://127.0.0.1:62475",
+  "source_hashes": {
+    "run_study.py": "0b81677b5ac6532924fe7491c695eabbd5d72497a1f0323676eca8398ffae884",
+    "review_paid_evidence.py": "b04e84cdf65715ac33094d10f19f4289570719a5f0b6795432a18c42cab0b043",
+    "audit_preflight.py": "c58a0f754740a0ed0a7c38e28b7d06aa0e34a8a3422542932f6ef3421f1afaeb",
+    "reproduce.py": "8bf00eb0887badd1599db2535e6a7028625a5f6857dc8e93e2b78659fb802ddd",
+    "test_runtime.py": "88756cdd5c9278078cfda9844a831a48b97ad0bf2f33aca9749cedef709f0261",
+    "langchain_driver.py": "675f9cfce5b63e0bc8e746a654be5bf5c97746e65d7503657b1180ce6758df7a",
+    "paid_langchain_worker.py": "33b0cf05dbcfab069b79311f360124da4d0b41494c33875a9ff9e7e564cf1d06",
+    "common.py": "e7fe64b0a8b9cc593b8b91beb7167aeea73a5d09eb7f631aa27917c30c2d24df",
+    "check_results.py": "396d6557ec149a3ac9f9ee917ba341cd640de05cd3a09bc44c6e5e2e1a9e3cb2",
+    "paid_server.py": "9731f90a1a2652b57392bba82b270cf3358cbbef4def9fcffc7d22b4d794a5b2",
+    "runtime_paths.py": "b333d32d164e1e4d6b0f0e647131463a3293e7272454419f506b739c433afd79",
+    "paid_proxy.py": "bf87edddeec2243441b3689994ec7c5457afb43f415eab08e380ac714cb37c8c",
+    "test_study_auditor_v2.py": "d5ab2935fc1e49ff5dce16f301a0f895c082df2c7f612e24816c0ea6de0e5fd7",
+    "local_endpoint.py": "3360c09a0172abc2945f74abbeb0ed459037166094e38c535c7efdac7510715f",
+    "run_preflight.py": "4145735f65f179fdd6e7e31afc6205ce197edf3a20ba743ea33f4af467f5b58b",
+    "audit_study_v2.py": "75782db623c9bc53b29eb43cd759ea9dcbe58c6c43ba0015bca5f3a89e5a128a",
+    "mcp_server.py": "a730dc46158315344b0ee59a8e8fc611b393b93fa2f78fff576900051040175c",
+    "paid-config.json": "35f2f42e72c9be2cf1080e5638a94faa614b4b9b273b630362b054879858484a",
+    "study-policy.json": "952be91fdab72045d7d2a5943e9e3dfd343a7557b075e15b1a0cfa222e83a120",
+    "native-tool-templates.json": "c391631b4c9eed87e6313271c4f4bca89c0f17eff08ef7cd9d765007943ad8fb",
+    "java/pom.xml": "ba72f38266a96d78a1300213558735988fb3fd710c1702411bd13211f7998438",
+    "java/src/main/java/example/Preflight.java": "745a2c16e4b8e8e89a3423027743e62f01143d874188e5967a36d63c20f23599",
+    "java/src/main/java/example/PaidWorker.java": "c34f790b65e8602752153d1464214a0b46d503fa67dd7013894feb0392c66a84",
+    "demo/catalog.py": "fb140ee5a4b8361dc02e1994dd35f8ed511ff816591e7581eee4a81006532344",
+    "demo/backend.py": "0cb9569ded816790ba414385963cd87886638bd785254c9f75d672443f8e9f50",
+    "demo/requirements-lock.txt": "3abc27bbcdaa6d34b50d5a799c223fa65a9fda257867a4d79a0a6ae1653541c8",
+    "demo/fixtures/answer-schema.json": "d5a8b57ba72c82f19420ecf03c2e87d8ea3c308e47ff196539c087f58e03f4b2",
+    "demo/fixtures/acceptance-cases.json": "020c5c06ce1e683e3aeac63ad4fd565f785d4ff285de00ff5eeddba9947fd1e0",
+    "demo/fixtures/operation-contracts.json": "b8626a7a0146c5c1b02eb4de3e413715ba44e37b28c37fe82376c35839f10253",
+    "demo/fixtures/backend.json": "95631c4d240f9c41d97ef9a15ae1526cc8817ed45938b9b3a54913233e286941"
+  },
+  "java_classes": {
+    "example/PaidWorker.class": "57f60c4dba2930b589139bcf31e8026ae29066f636f8e164df8883498ff8a56f",
+    "example/Preflight.class": "e2f51074225d796797bf379a5033c839b808c87d97dea4b442db13c9bee3686e"
+  },
+  "packages": {
+    "langchain": "1.5.2",
+    "langchain-anthropic": "1.9.0",
+    "langchain-core": "1.9.1",
+    "mcp": "2.3.0",
+    "fastmcp": "4.2.7"
+  },
+  "spring_ai": "2.1.0",
+  "mcp_java_sdk": "2.2.0",
+  "schemas": "native framework output, never equalized for completions",
+  "model_replies_are_prepared": false,
+  "planned_tasks": 216
+}

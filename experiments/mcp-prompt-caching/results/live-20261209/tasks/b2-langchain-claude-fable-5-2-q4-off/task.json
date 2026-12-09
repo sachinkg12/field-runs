@@ -1,0 +1,31 @@
+{
+  "task_id": "b2-langchain-claude-fable-5-2-q4-off",
+  "case_id": "lib-deployment",
+  "arm": "off",
+  "block": 2,
+  "pair": 4,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-fable-5-2",
+  "phase": "paid-task",
+  "namespace": "r2909de8c626e_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 26131,
+  "started": 1796827565.673409,
+  "discovery_ms": 12.799833086319268,
+  "answer": {
+    "project": "sample-lib",
+    "record_id": "deploy-7",
+    "data": {
+      "id": "deploy-7",
+      "environment": "production",
+      "release_version": "2.0.0",
+      "status": "live",
+      "failure_reason": null
+    }
+  },
+  "ended": 1796827568.195887,
+  "elapsed_ms": 2522.474875091575
+}

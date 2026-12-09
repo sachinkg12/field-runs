@@ -1,0 +1,672 @@
+{
+  "target": "Spring AI Agent 0.8.0",
+  "scope": "Major documented capabilities are tracked against source and executable checks. Verified status can come from an offline framework check or a recorded live application check. Each feature separately states whether live use was verified. Neither establishes factual quality. Alternative APIs have executable examples; HTTP, browser and live evidence are in docs/verification.json.",
+  "liveProvider": "Not verified",
+  "features": [
+    {
+      "id": "typed-agents",
+      "name": "Typed input/output and structured records",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/domain/StudioTypes.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+        "dev.sachin.speaking.ReviewIntegrityTest#reviewerReceivesCurrentContentAndOriginalSourcesWithoutPriorConclusions",
+        "dev.sachin.speaking.ReviewIntegrityTest#researcherAssignsUniqueReferenceIdsBeforeAnyWriterUsesFindings"
+      ],
+      "notes": "Domain records flow through real Agent<I,O> implementations. Types do not prove factual correctness.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "chat-client-agent",
+      "name": "ChatClientAgent",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/StudioAgents.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Writer and model reviewers wrap ChatClient with structured output.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "model-graph-agent",
+      "name": "ModelGraphAgent and tool loop",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/StudioAgents.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Research invokes read-only source tools through ToolCallLoop.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "graph-agent",
+      "name": "GraphAgent orchestration",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Coordinates research, drafting, parallel review, checks, revision, and approval.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "subagents",
+      "name": "Specialist subagents",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Specialists have their own instructions, tools, and execution contexts.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "subgraphs",
+      "name": "Reusable subgraphs",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/StudioAgents.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Research embeds its read-and-research tool loop as a subgraph.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "conditional-edges",
+      "name": "Conditional and transforming edges",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Review feedback selects bounded revision or human review. Revision events expose why research is repeated; unresolved drafts cannot be approved.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "tools",
+      "name": "Tool calls and results",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/SourceTools.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+        "dev.sachin.speaking.SourceToolsTest#modelCallsZeroArgumentToolBoundToAnImmutableOriginalPacket"
+      ],
+      "notes": "The fixture model actually requests readSources; the framework executes it.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "agents-as-tools",
+      "name": "Agent exposed as a model-callable tool",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/EvidenceLookup.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "The writer calls the evidence lookup Agent through AgentTools.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "custom-agent",
+      "name": "Custom deterministic Agent",
+      "category": "Composition",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/validation/RequirementsAgent.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "An AbstractAgent implementation evaluates registered Java rules.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "checkpoint",
+      "name": "Persistent checkpoints and typed storage",
+      "category": "Lifecycle",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "A reconstructed agent resumes approval from file checkpoints without recreating the proposal.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "human-approval",
+      "name": "Human interruption and typed resume",
+      "category": "Lifecycle",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+        "dev.sachin.speaking.server.RunLifecycleTest#unresolvedIssuesReachHumanReviewButCannotBeApproved",
+        "dev.sachin.speaking.server.RunLifecycleTest#explicitHumanChangesAreCurrentInputAndOversizedChangesAreRejected",
+        "dev.sachin.speaking.ProposalWorkflowTest#humanInstructionsRemainSeparateFromModelFeedbackAcrossEveryRevision",
+        "dev.sachin.speaking.server.RunLifecycleTest#continuationKeepsSelectedContentAndHumanRequirementsButNotApprovalComments"
+      ],
+      "notes": "Clean and unresolved drafts pause for human review. Current blockers and unconfirmed required comments disable approval. Request changes remains available; continuation carries prior comments and instructions. Only an explicit human replacement action can supersede older human requests, with history retained. Approval enables export and never submits a proposal.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "custom-events",
+      "name": "Custom events, hooks, and listeners",
+      "category": "Lifecycle",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/StudioFeature.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "StudioProgressEvent carries real stage outputs to the persisted activity feed.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "open-closed",
+      "name": "Registered rules extend behavior without workflow edits",
+      "category": "Design",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/validation/ProposalRule.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#anAddedRuleStopsAfterBoundedRevisionsWithoutChangingWorkflow",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#anAddedRuleStopsAfterBoundedRevisionsWithoutChangingWorkflow",
+        "dev.sachin.speaking.ProposalWorkflowTest#registeredAdvisoryPolicyRevisesButStillStopsAtTheLimit"
+      ],
+      "notes": "A test registers an additional blocking rule and verifies bounded stopping.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "source-validation",
+      "name": "Source passage and citation checks",
+      "category": "Evidence",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/validation/ProposalRules.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#sourcePassageAndUnknownCitationAreRejected",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#sourcePassageAndUnknownCitationAreRejected",
+        "dev.sachin.speaking.ReviewIntegrityTest#duplicateOrBlankClaimAndFindingIdsCannotPassValidation",
+        "dev.sachin.speaking.ReviewIntegrityTest#nonpositiveOrOverflowingSectionTimesCannotSatisfyTotalDuration",
+        "dev.sachin.speaking.SourcePassagesTest#researcherRestoresTheExactOriginalParagraphBreaksFromTheFailedRun",
+        "dev.sachin.speaking.SourcePassagesTest#restoredCodeQuotesRetainOriginalIndentationAndPunctuation",
+        "dev.sachin.speaking.SourcePassagesTest#changedWordsOrUnknownSourcesRemainBlocked",
+        "dev.sachin.speaking.SourceToolsTest#researcherSelectsOriginalCodeWithoutGeneratingOrStitchingItsQuotation",
+        "dev.sachin.speaking.SourceToolsTest#selectionMustIdentifyAPassageWithinTheSpecifiedCurrentSource",
+        "dev.sachin.speaking.SourceToolsTest#longPassagesPreserveUnicodeAndEveryExcerptIsAnOriginalContiguousSpan",
+        "dev.sachin.speaking.ClaimPreservationTest#removedChangedOrReplacedSourcesNeverSilentlyRebindReservedReferences",
+        "dev.sachin.speaking.ClaimPreservationTest#originallyMissingAndDuplicateFindingIdsCannotBeRepairedByAnAccidentalCurrentCollision",
+        "dev.sachin.speaking.ReviewIntegrityTest#invalidResearchSelectionRetriesOnceAgainstTheCatalogueAndKeepsOriginalRequest"
+      ],
+      "notes": "The built-in researcher selects indexed original passages; Java attaches their unchanged text. Final literal checks reject invalid quotes and references, including custom/remote research output. Original-span existence does not establish semantic support. Historical whitespace-repair utility checks remain separate from the new selection path.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "parallel-policies",
+      "name": "All / first / first(n) / matching / minimum / time window",
+      "category": "Parallel execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/ParallelResearchFactory.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#selectionPoliciesRunRealParallelBranches",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#selectionPoliciesRunRealParallelBranches",
+        "dev.sachin.speaking.ParallelResearchIntegrityTest#branchLocalIdCollisionsPreserveDistinctFindingsAndAssignUniqueMergedIds",
+        "dev.sachin.speaking.ParallelResearchIntegrityTest#exactDuplicateFindingsCollapseWithoutDiscardingDifferentQualifications"
+      ],
+      "notes": "Parameterized real-framework examples exercise seven policy variants; UI scenarios cover the main alternatives.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "timeouts",
+      "name": "Parallel timeouts and cooperative cancellation",
+      "category": "Parallel execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/ResearchProviders.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#parallelTimeoutCancelsCooperativeBranches",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#parallelTimeoutCancelsCooperativeBranches"
+      ],
+      "notes": "A timed-out branch is interrupted. Timeouts are not hard process-kill deadlines.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "parallel-recovery",
+      "name": "Atomic parallel-step recovery",
+      "category": "Parallel execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#recoveringAnAtomicParallelNodeRepeatsCompletedBranches",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#recoveringAnAtomicParallelNodeRepeatsCompletedBranches"
+      ],
+      "notes": "A controlled failure verifies that completed branches execute again when the whole parallel node resumes.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "context-propagation",
+      "name": "DELEGATED / FORKED / ISOLATED context",
+      "category": "Execution context",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#propagationControlsHistoryAndReturnMessages",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#propagationControlsHistoryAndReturnMessages",
+        "dev.sachin.speaking.ReviewIntegrityTest#writerUsesOnlyCurrentEvidenceAndExplicitFeedbackRatherThanOldConversation",
+        "dev.sachin.speaking.ReviewIntegrityTest#applicationClaimSnapshotsNeverEnterResearchOrWriterModelContext"
+      ],
+      "notes": "Tests check which history is visible and whether child messages return to the parent.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "trusted-attributes",
+      "name": "Trusted inherited attributes",
+      "category": "Execution context",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/StudioFeature.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#propagationControlsHistoryAndReturnMessages",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#propagationControlsHistoryAndReturnMessages"
+      ],
+      "notes": "Caller identity is supplied by the application, not model tool arguments. This local demo has no multi-user authentication.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "sessions-compaction",
+      "name": "Session memory and compaction",
+      "category": "Persistence",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#sessionsCompactHistoryAndKeepNewSessionsSeparate",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#sessionsCompactHistoryAndKeepNewSessionsSeparate"
+      ],
+      "notes": "Checks retained history, turn compaction, and separation of different sessions.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "jdbc-sessions",
+      "name": "Persistent JDBC sessions and run snapshots",
+      "category": "Persistence",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/StudioConfiguration.java",
+      "verification": "dev.sachin.speaking.server.RunLifecycleTest#approvalIsSingleUseAndChecksTheCurrentRevision",
+      "checks": [
+        "dev.sachin.speaking.server.RunLifecycleTest#approvalIsSingleUseAndChecksTheCurrentRevision"
+      ],
+      "notes": "H2 stores session history. Atomic files separately store proposal and event snapshots.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "async-streaming",
+      "name": "Asynchronous runs and model frames",
+      "category": "Execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#streamFramesAreObservableAndARunHasOnlyOneConsumer",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#streamFramesAreObservableAndARunHasOnlyOneConsumer"
+      ],
+      "notes": "Checks progress frames and the single-consumer contract. UI previews are provisional.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "cancel",
+      "name": "Explicit run cancellation",
+      "category": "Execution",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/RunService.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#cancellationReachesAnExecutingNode",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#cancellationReachesAnExecutingNode"
+      ],
+      "notes": "Cancellation interrupts a running node. Closing the browser does not cancel the run.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "sync",
+      "name": "Synchronous run API",
+      "category": "Execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "Framework examples and workflow checks exercise Agent.result(). The UI uses asynchronous runs.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "budgets",
+      "name": "Graph execution budget",
+      "category": "Execution",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/ProposalWorkflow.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#graphBudgetStopsCycles",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#graphBudgetStopsCycles"
+      ],
+      "notes": "A cyclic graph stops at its configured execution budget. The app also caps revision rounds and model calls.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "advisors",
+      "name": "Existing ChatClient advisors",
+      "category": "Extensions",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/StudioAgents.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#existingChatClientAdvisorCanReadTrustedRunAttributes",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#existingChatClientAdvisorCanReadTrustedRunAttributes"
+      ],
+      "notes": "An executable example verifies a standard advisor can read trusted attributes from the enclosing agent run.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "model-accessor",
+      "name": "Custom ModelAccessor and fallback",
+      "category": "Extensions",
+      "status": "verified",
+      "implementation": "studio-engine/src/test/java/dev/sachin/speaking/AgentCapabilitiesTest.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#customModelAccessorProvidesFallbackWithoutChangingGraph",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#customModelAccessorProvidesFallbackWithoutChangingGraph"
+      ],
+      "notes": "A controlled model outage falls back through a custom accessor while preserving the graph.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "node-conversation-interceptors",
+      "name": "Node and conversation interceptors",
+      "category": "Extensions",
+      "status": "verified",
+      "implementation": "studio-engine/src/test/java/dev/sachin/speaking/AgentCapabilitiesTest.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#nodeAndConversationInterceptorsApplyAtTheirDocumentedBoundaries",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#nodeAndConversationInterceptorsApplyAtTheirDocumentedBoundaries"
+      ],
+      "notes": "An executable example intercepts nodes and redacts a conversation update.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "model-tool-interceptors",
+      "name": "Model and tool interceptors",
+      "category": "Extensions",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/StudioFeature.java",
+      "verification": "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent",
+      "checks": [
+        "dev.sachin.speaking.ProposalWorkflowTest#revisesUnsupportedClaimAndResumesApprovalAfterRebuildingAgent"
+      ],
+      "notes": "The app installs a model budget/retry interceptor and an explicit tool allowlist. Provider retry behavior still needs live evaluation.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "usage",
+      "name": "Aggregated reported model usage",
+      "category": "Observability",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/RunStore.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#resultUsageAggregatesReportedMetadataFromSubagents",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#resultUsageAggregatesReportedMetadataFromSubagents"
+      ],
+      "notes": "An example verifies metadata aggregation using known fixture token counts. The app shows no token estimate for demo responses.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "reactive-adapter",
+      "name": "Reactive Streams to Stream-Source adapter",
+      "category": "Integration",
+      "status": "verified",
+      "implementation": "studio-engine/src/test/java/dev/sachin/speaking/AgentCapabilitiesTest.java",
+      "verification": "dev.sachin.speaking.AgentCapabilitiesTest#reactiveAdapterPreservesValuesAndOrder",
+      "checks": [
+        "dev.sachin.speaking.AgentCapabilitiesTest#reactiveAdapterPreservesValuesAndOrder"
+      ],
+      "notes": "A compiled executable adapter example verifies values and order.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin graph DSL",
+      "category": "Integration",
+      "status": "verified",
+      "implementation": "examples/src/main/kotlin/dev/sachin/speaking/examples/KotlinProposalGraph.kt",
+      "verification": "dev.sachin.speaking.examples.KotlinProposalGraphTest#Kotlin graph produces the expected typed result",
+      "checks": [
+        "dev.sachin.speaking.examples.KotlinProposalGraphTest#Kotlin graph produces the expected typed result"
+      ],
+      "notes": "A small Kotlin equivalent is compiled and tested in the examples module.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "a2a-typed",
+      "name": "Typed A2A client, server, and converters",
+      "category": "A2A",
+      "status": "verified",
+      "implementation": "research-server/src/test/java/dev/sachin/speaking/research/A2AProtocolTest.java",
+      "verification": "dev.sachin.speaking.research.A2AProtocolTest#typedA2AClientAndServerPreserveOriginalSourcesAndStructuredArtifacts",
+      "checks": [
+        "dev.sachin.speaking.research.A2AProtocolTest#typedA2AClientAndServerPreserveOriginalSourcesAndStructuredArtifacts"
+      ],
+      "notes": "Uses A2ARemoteAgent, ConvertingAgent, AgentExecutorAdapter, and structured DataPart artifacts. These JUnit checks use the SDK in-process transport; HTTP is verified separately.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "a2a-native",
+      "name": "Native A2A protocol agent",
+      "category": "A2A",
+      "status": "verified",
+      "implementation": "research-server/src/test/java/dev/sachin/speaking/research/A2AProtocolTest.java",
+      "verification": "dev.sachin.speaking.research.A2AProtocolTest#nativeA2AClientReturnsProtocolArtifacts",
+      "checks": [
+        "dev.sachin.speaking.research.A2AProtocolTest#nativeA2AClientReturnsProtocolArtifacts"
+      ],
+      "notes": "Executes A2ANativeRemoteAgent with protocol input and output artifacts. These JUnit checks use the SDK in-process transport; HTTP is verified separately.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "a2a-human",
+      "name": "A2A interruption and resume",
+      "category": "A2A",
+      "status": "verified",
+      "implementation": "research-server/src/test/java/dev/sachin/speaking/research/A2AProtocolTest.java",
+      "verification": "dev.sachin.speaking.research.A2AProtocolTest#remoteHumanInterruptionResumesTheSameTask",
+      "checks": [
+        "dev.sachin.speaking.research.A2AProtocolTest#remoteHumanInterruptionResumesTheSameTask"
+      ],
+      "notes": "A remote input-required task pauses the parent and resumes the same task with a typed response. These JUnit checks use the SDK in-process transport; HTTP is verified separately.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "approval-integrity",
+      "name": "Single-use approval and revision checks",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/RunService.java",
+      "verification": "dev.sachin.speaking.server.RunLifecycleTest#approvalIsSingleUseAndChecksTheCurrentRevision",
+      "checks": [
+        "dev.sachin.speaking.server.RunLifecycleTest#approvalIsSingleUseAndChecksTheCurrentRevision",
+        "dev.sachin.speaking.ReviewIntegrityTest#modelSeverityIsNormalizedAndUnknownValuesAreRejected",
+        "dev.sachin.speaking.ReviewIntegrityTest#invalidSeverityInAModelResponseFailsTheReviewRatherThanBecomingAdvisory",
+        "dev.sachin.speaking.ProposalWorkflowTest#mixedCaseBlockingFeedbackCannotBeApproved",
+        "dev.sachin.speaking.server.RunLifecycleTest#unresolvedIssuesReachHumanReviewButCannotBeApproved",
+        "dev.sachin.speaking.ClaimPreservationTest#legacyFocusedRecordsRemainReadableButCannotApproveOrFabricateAClaimIdentity",
+        "dev.sachin.speaking.ClaimPreservationTest#domainApprovalAlsoRejectsTamperedFocusedClaimsEvenWithACompleteCommentHistory",
+        "dev.sachin.speaking.ProposalWorkflowTest#removedSourceInFocusedEditHandsOffOnceWithFrozenClaimsAndApprovalBlocked"
+      ],
+      "notes": "A stale revision or repeated response cannot approve a different proposal.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "input-validation",
+      "name": "Source and request validation",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/StudioController.java",
+      "verification": "dev.sachin.speaking.server.RunLifecycleTest#invalidSourcesAreRejectedBeforeStartingAnAgent",
+      "checks": [
+        "dev.sachin.speaking.server.RunLifecycleTest#invalidSourcesAreRejectedBeforeStartingAnAgent"
+      ],
+      "notes": "Rejects duplicate source IDs and invalid input before invoking agents.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "live-model",
+      "name": "Live model provider adapter",
+      "category": "Provider",
+      "status": "implemented",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/model/LiveModelProvider.java",
+      "verification": "",
+      "checks": [],
+      "notes": "Compiled integration. No successful live application workflow is recorded.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "review-explanations",
+      "name": "Saved reviewer assessments and evidence-linked checks",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/StudioAgents.java",
+      "verification": "dev.sachin.speaking.ReviewIntegrityTest#reviewerPreservesActualExplanationWithoutTurningPassedChecksIntoIssues",
+      "checks": [
+        "dev.sachin.speaking.ReviewIntegrityTest#reviewerPreservesActualExplanationWithoutTurningPassedChecksIntoIssues",
+        "dev.sachin.speaking.ReviewIntegrityTest#freshIssueOnlyResponseCannotMasqueradeAsDetailedReview",
+        "dev.sachin.speaking.ReviewIntegrityTest#freshReviewCannotInventAnEvidenceReference",
+        "dev.sachin.speaking.ReviewIntegrityTest#contradictoryExactValueReviewIsRepairedWithoutRestartingResearch"
+      ],
+      "notes": "Saved summaries/checks and raw JSON are visible per draft and per proposed claim. Claim support is a reviewer judgment, separate from literal source matching; whole-proposal checks do not mark each claim supported. UI browser checks also cover unassessed and concern states.",
+      "liveVerification": "not verified",
+      "uiEvidence": "docs/verification.json#uiReviewClarity"
+    },
+    {
+      "id": "idea-approval",
+      "name": "Idea suggestions require approval before proposal execution",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/ideas/IdeaService.java",
+      "verification": "dev.sachin.speaking.server.RunLifecycleTest#ideasUseSuppliedDocumentsWaitForApprovalAndStartOnlyOneWorkflow",
+      "checks": [
+        "dev.sachin.speaking.server.RunLifecycleTest#ideasUseSuppliedDocumentsWaitForApprovalAndStartOnlyOneWorkflow",
+        "dev.sachin.speaking.server.RunLifecycleTest#exactApprovalReservationRecoversButRejectsAnotherVersionWithIdenticalContent"
+      ],
+      "notes": "Supplied documents take precedence; selected ideas and source packets persist. Approval retries reuse one workflow. Idea approval and final proposal approval are separate decisions.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "web-discovery",
+      "name": "Public source discovery when no documents are supplied",
+      "category": "Integration",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/ideas/WebSourceDiscovery.java",
+      "verification": "dev.sachin.speaking.server.WebDiscoveryTest#discoveryUsesProviderCitationsAndFetchedTextRatherThanGeneratedSummary",
+      "checks": [
+        "dev.sachin.speaking.server.WebDiscoveryTest#discoveryUsesProviderCitationsAndFetchedTextRatherThanGeneratedSummary",
+        "dev.sachin.speaking.server.ideas.PublicPageReaderTest#fetchedLongTitleFitsSourceContractWithoutChangingSourceText",
+        "dev.sachin.speaking.server.ideas.PublicPageReaderTest#titlelessPageGetsUrlLabelAndBlankPageIsRejected",
+        "dev.sachin.speaking.server.WebDiscoveryTest#invalidFetchedPageDoesNotDiscardAnotherUsableSearchResult"
+      ],
+      "notes": "Uses a hosted web-search adapter, provider citations and bounded public-page extracts. Generated search summaries are not used as original evidence. Demo mode requires supplied documents. This is an application integration, not an extra Spring AI Agent API.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "research-refinement",
+      "name": "Refine a selected research idea before proposal approval",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-server/src/main/java/dev/sachin/speaking/server/ideas/IdeaService.java",
+      "verification": "dev.sachin.speaking.server.RunLifecycleTest#refinementPreservesHistoryAndRequiresApprovalOfTheLatestIdea",
+      "checks": [
+        "dev.sachin.speaking.server.RunLifecycleTest#refinementPreservesHistoryAndRequiresApprovalOfTheLatestIdea",
+        "dev.sachin.speaking.server.RunLifecycleTest#webRefinementSearchesAgainAndFailedResearchLeavesTheParentUsable",
+        "dev.sachin.speaking.server.RunLifecycleTest#unreadableWebRefreshIsExplicitAboutReusingExistingEvidence",
+        "dev.sachin.speaking.server.RunLifecycleTest#oversizedRefinedInstructionsFailBeforeSupersedingOrStartingAnything"
+      ],
+      "notes": "Selected-idea context and ordered research instructions persist across versions. The latest idea requires approval. Web refresh failure can reuse saved evidence with an explicit warning; this is not fresh-source acquisition.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "focused-continuation",
+      "name": "Focused continuation edits",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/DraftEdits.java",
+      "verification": "dev.sachin.speaking.DraftEditsTest#writerEnforcesFocusedEditBeforeReviewDespiteUnrequestedModelChanges",
+      "checks": [
+        "dev.sachin.speaking.DraftEditsTest#writerEnforcesFocusedEditBeforeReviewDespiteUnrequestedModelChanges",
+        "dev.sachin.speaking.DraftEditsTest#scopeRejectsMetadataUnknownOrOverlappingPathsAndOutOfRangeObjectives",
+        "dev.sachin.speaking.DraftEditsTest#unrestrictedLegacyRequestsKeepExistingBehaviorAndScopeRoundTrips",
+        "dev.sachin.speaking.ProposalWorkflowTest#focusedEditScopeAndProtectedContentSurviveEveryAutomaticRevision",
+        "dev.sachin.speaking.server.RunLifecycleTest#continuationKeepsSelectedContentAndHumanRequirementsButNotApprovalComments",
+        "dev.sachin.speaking.ClaimPreservationTest#currentIdCollisionCannotReplaceThePriorPassageOrChangeClaims",
+        "dev.sachin.speaking.ClaimPreservationTest#exactClaimsSurviveOmissionReorderingAndAllUnrequestedModelChanges"
+      ],
+      "notes": "Focused presentation edits preserve complete prior Claim records and unselected fields in Java. Current source ID/URL/passage validation, collision-safe evidence preparation and a second domain approval check protect citations and legacy approval. Whole-proposal edits remain unrestricted. The new fresh live pair preserved all5claims exactly; prior partial results remain historical evidence.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "comment-resolutions",
+      "name": "Per-comment history and reviewer-confirmed resolutions",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/workflow/CommentLedger.java",
+      "verification": "dev.sachin.speaking.CommentTrackingTest#emptyFreshReviewDoesNotClosePriorCommentAndBlocksApproval; dev.sachin.speaking.CommentTrackingTest#ownerConfirmationPreservesBeforeAfterAndLaterRegressionReopensSameComment; dev.sachin.speaking.CommentTrackingTest#omittedDecisionsRetryOnceThenRemainUnconfirmedThroughActualAgent; dev.sachin.speaking.ProposalWorkflowTest#recoveryInsideCommentReassessmentKeepsStableThreadsWithoutRepeatingResearch",
+      "checks": [
+        "dev.sachin.speaking.CommentTrackingTest#emptyFreshReviewDoesNotClosePriorCommentAndBlocksApproval",
+        "dev.sachin.speaking.CommentTrackingTest#ownerConfirmationPreservesBeforeAfterAndLaterRegressionReopensSameComment",
+        "dev.sachin.speaking.CommentTrackingTest#omittedDecisionsRetryOnceThenRemainUnconfirmedThroughActualAgent",
+        "dev.sachin.speaking.ProposalWorkflowTest#recoveryInsideCommentReassessmentKeepsStableThreadsWithoutRepeatingResearch",
+        "dev.sachin.speaking.CommentTrackingTest#ownerCanKeepAClaimOpenEvenWhenTheFreshReviewPassesAndThenConfirmItsRevision",
+        "dev.sachin.speaking.CommentTrackingTest#invalidOwnerResponseKeepsItsValidationReasonVisibleWithoutClosingTheComment",
+        "dev.sachin.speaking.CommentTrackingTest#humanScopeBindsInJavaAndWholeProposalProofCannotBeReplacedByOneClaim",
+        "dev.sachin.speaking.NativeOutputContractTest#claimEvidenceBindsByCurrentIdentityInsteadOfTreatingItsNumberAsAnArrayIndex"
+      ],
+      "notes": "Application behavior built with typed GraphAgent, parallel owner reassessments, bounded conditional routing and checkpointed values. Not an additional Spring product API. Required comments need current owner confirmation; model judgments remain fallible. Java binds human evidence to the selected scope, including a complete-proposal snapshot for broad requests. Fresh mixed-model UI evidence records failures and eventual approval; that historical run did not establish exact claim preservation. The later claimPreservationMcpLive run verifies exact preservation separately; semantic completion remains a model judgment.",
+      "liveVerification": "not verified"
+    },
+    {
+      "id": "cited-passage-support",
+      "name": "Claim support limited to actually linked original passages",
+      "category": "Application",
+      "status": "verified",
+      "implementation": "studio-engine/src/main/java/dev/sachin/speaking/agents/CitedClaimReviewer.java",
+      "verification": "dev.sachin.speaking.CommentTrackingTest#technicalModelNeverSeesUnlinkedPageContextOrFindingParaphrase; dev.sachin.speaking.CommentTrackingTest#missingClaimCoverageOrQuoteFromAnotherClaimCannotPassCitationValidation",
+      "checks": [
+        "dev.sachin.speaking.CommentTrackingTest#technicalModelNeverSeesUnlinkedPageContextOrFindingParaphrase",
+        "dev.sachin.speaking.CommentTrackingTest#missingClaimCoverageOrQuoteFromAnotherClaimCannotPassCitationValidation",
+        "dev.sachin.speaking.CommentTrackingTest#reviewerSelectsOnlyLinkedIdsAndJavaAttachesTheUnchangedOriginalQuotation"
+      ],
+      "notes": "Technical review receives only each claim and its linked original passages/limitations. It returns a complete per-claim assessment and selects supporting finding IDs; Java attaches the unchanged original passages, without model-generated quotes. Semantic support remains a model judgment. Live controls are separate from the full UI flow.",
+      "liveVerification": "not verified"
+    }
+  ],
+  "verificationSummary": {
+    "jvmTests": 117,
+    "passed": 117,
+    "failedOrSkipped": 0,
+    "generatedAt": "2026-12-09T14:53:52.439665+00:00"
+  },
+  "humanReviewFlow": {
+    "status": "not_run",
+    "evidence": "docs/verification.json#liveContinuation",
+    "checks": {},
+    "runs": [],
+    "note": "Application flow evidence, not additional Spring product features or a factual-accuracy evaluation."
+  }
+}

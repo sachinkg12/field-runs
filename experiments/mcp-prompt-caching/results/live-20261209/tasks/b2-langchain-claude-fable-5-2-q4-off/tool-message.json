@@ -1,0 +1,33 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"release\",\"tool\":\"release_get_deployment\",\"project\":\"sample-lib\",\"record_id\":\"deploy-7\",\"detail\":\"\",\"data\":{\"id\":\"deploy-7\",\"environment\":\"production\",\"release_version\":\"2.0.0\",\"status\":\"live\",\"failure_reason\":null},\"execution_id\":\"afda09c90df744a395c17f9b11568415\"}",
+      "id": "lc_215b0498-f90b-4c12-8b12-e6898c0d43b7"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "release_r2909de8c626e_release_get_deployment",
+  "id": "lc_58bff89d-b34e-451c-8745-5023409fe8c7",
+  "tool_call_id": "toolu_011ftuxUbcFXR47tTKC3ZDoE",
+  "artifact": {
+    "structured_content": {
+      "server": "release",
+      "tool": "release_get_deployment",
+      "project": "sample-lib",
+      "record_id": "deploy-7",
+      "detail": "",
+      "data": {
+        "id": "deploy-7",
+        "environment": "production",
+        "release_version": "2.0.0",
+        "status": "live",
+        "failure_reason": null
+      },
+      "execution_id": "afda09c90df744a395c17f9b11568415"
+    }
+  },
+  "status": "success"
+}

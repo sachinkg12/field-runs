@@ -1,0 +1,38 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"server\":\"build\",\"tool\":\"build_list_steps\",\"project\":\"sample-lib\",\"record_id\":\"build-104\",\"detail\":\"\",\"data\":[{\"id\":\"lint\",\"name\":\"Check style\",\"status\":\"passed\"},{\"id\":\"test\",\"name\":\"Run library tests\",\"status\":\"passed\"}],\"execution_id\":\"ae27b554f75e4976a337edcf990531e5\"}",
+      "id": "lc_7b3ada28-0e66-49c9-8592-0e6be5dc5476"
+    }
+  ],
+  "additional_kwargs": {},
+  "response_metadata": {},
+  "type": "tool",
+  "name": "build_re030951bc8ad_build_list_steps",
+  "id": "lc_5b52cfac-1c9b-447b-91c1-1aa2e3153bda",
+  "tool_call_id": "toolu_01F5w5FKf15YTs6xbCr9y3po",
+  "artifact": {
+    "structured_content": {
+      "server": "build",
+      "tool": "build_list_steps",
+      "project": "sample-lib",
+      "record_id": "build-104",
+      "detail": "",
+      "data": [
+        {
+          "id": "lint",
+          "name": "Check style",
+          "status": "passed"
+        },
+        {
+          "id": "test",
+          "name": "Run library tests",
+          "status": "passed"
+        }
+      ],
+      "execution_id": "ae27b554f75e4976a337edcf990531e5"
+    }
+  },
+  "status": "success"
+}

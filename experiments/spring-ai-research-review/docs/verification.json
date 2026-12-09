@@ -1,0 +1,73 @@
+{
+  "http": {
+    "mode": "demo",
+    "baseUrl": "http://127.0.0.1:65344",
+    "scenarios": [
+      {
+        "scenario": "review-loop",
+        "status": "passed",
+        "seconds": 1.688,
+        "modelCalls": 13
+      },
+      {
+        "scenario": "standard",
+        "status": "passed",
+        "seconds": 0.76,
+        "modelCalls": 6
+      },
+      {
+        "scenario": "remote-research",
+        "status": "passed",
+        "seconds": 1.175,
+        "modelCalls": 4
+      },
+      {
+        "scenario": "shared-context",
+        "status": "passed",
+        "seconds": 0.758,
+        "modelCalls": 6
+      },
+      {
+        "scenario": "complete-responses",
+        "status": "passed",
+        "seconds": 0.328,
+        "modelCalls": 6
+      },
+      {
+        "scenario": "research-all",
+        "status": "passed",
+        "seconds": 0.752,
+        "modelCalls": 8
+      },
+      {
+        "scenario": "research-first",
+        "status": "passed",
+        "seconds": 0.752,
+        "modelCalls": 8
+      },
+      {
+        "scenario": "research-match",
+        "status": "passed",
+        "seconds": 0.744,
+        "modelCalls": 8
+      },
+      {
+        "scenario": "research-quorum",
+        "status": "passed",
+        "seconds": 0.746,
+        "modelCalls": 8
+      },
+      {
+        "scenario": "research-window",
+        "status": "passed",
+        "seconds": 0.75,
+        "modelCalls": 8
+      },
+      {
+        "scenario": "http-cancellation",
+        "status": "passed"
+      }
+    ],
+    "note": "Elapsed times are local fixture execution, not live model latency or a benchmark. modelCalls counts locally observed calls and excludes calls inside the remote service."
+  }
+}

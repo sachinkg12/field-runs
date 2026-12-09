@@ -1,0 +1,56 @@
+{
+  "id": "mcp-prompt-caching",
+  "title": "MCP prompt caching with Python and Java clients",
+  "commands": {
+    "recorded": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "recorded",
+        "--out",
+        ".runs/recorded-summary.json"
+      ],
+      "provider_free": true
+    },
+    "verify": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "negative-controls",
+        "--out",
+        ".runs/negative-controls.json"
+      ],
+      "provider_free": true
+    },
+    "rehearsal": {
+      "argv": [
+        ".venv/bin/python",
+        "reproduce.py",
+        "rehearsal"
+      ],
+      "provider_free": true
+    }
+  },
+  "reproducibility": {
+    "recorded_arithmetic": "Exact reconstruction from included raw records",
+    "local_software": "Actual clients and MCP with prepared responses",
+    "live_outputs": "Not guaranteed identical"
+  },
+  "workflow": "https://github.com/sachinkg12/field-runs/actions/workflows/reproduce.yml",
+  "pre_push": [
+    "recorded",
+    "verify",
+    "rehearsal"
+  ],
+  "required_results": [
+    {
+      "path": ".runs/recorded-summary.json",
+      "equals": {
+        "kind": "paid",
+        "tasks": 216,
+        "model_requests": 432,
+        "actual_mcp_executions": 216
+      }
+    }
+  ]
+}

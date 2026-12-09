@@ -1,0 +1,37 @@
+{
+  "context": {
+    "framework": "spring-ai",
+    "phase": "paid-task",
+    "delays": {},
+    "unavailable": {},
+    "task_id": "b1-spring-ai-claude-fable-5-2-q0-off",
+    "case_id": "app-docs",
+    "arm": "off",
+    "block": 1,
+    "pair": 0,
+    "worker": 0,
+    "model": "claude-fable-5-2",
+    "namespace": "r177468cb50fb_"
+  },
+  "domain": "release",
+  "started": 1796827422.752015,
+  "ended": 1796827422.754606,
+  "status": 200,
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/list",
+    "id": 5,
+    "params": {
+      "_meta": {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": {}
+      }
+    }
+  },
+  "response_raw": "{\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"cacheScope\":\"private\",\"resultType\":\"complete\",\"tools\":[{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Find releases for a project. The optional detail value filters by version prefix. Return the ID, version, source commit and state for each matching release. Use release_get_version for one exact version.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_find_versions\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release Find Versions\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read recorded prepublication checks for a release. Supply project and release ID or exact version in record_id. Return check names and outcomes. These results describe the recorded release checks.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_get_checks\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release Get Checks\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one deployment by project and its deployment ID in record_id. Return ID, environment, release_version, status and failure_reason. A failed rollout is distinct from a live deployment. Use release_list_deployments when only the release is known.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_get_deployment\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release Get Deployment\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read release notes by project and release ID or exact version in record_id. Return the recorded new features, fixes and limitations. This reads the release notes and does not change a deployment.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_get_notes\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release Get Notes\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"Read one release by project and its ID or exact version in record_id. Return release ID, version, source commit and state. Release notes and recorded checks are available through release_get_notes and release_get_checks.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_get_version\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release Get Version\"},{\"_meta\":{\"fastmcp\":{\"tags\":[]}},\"description\":\"List deployments for a release. Supply project and the release ID or exact version in record_id. Optional detail filters by environment. Return deployment ID, environment, version, status and failure reason.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false,\"properties\":{\"project\":{\"type\":\"string\"},\"record_id\":{\"default\":\"\",\"type\":\"string\"},\"detail\":{\"default\":\"\",\"type\":\"string\"}},\"required\":[\"project\"]},\"name\":\"r177468cb50fb_release_list_deployments\",\"outputSchema\":{\"additionalProperties\":true,\"type\":\"object\"},\"title\":\"R177468Cb50Fb Release List Deployments\"}],\"ttlMs\":0,\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"release\",\"version\":\"4.2.7\"}}}}",
+  "headers": {
+    "Accept": "application/json, text/event-stream",
+    "Content-Type": "application/json",
+    "MCP-Protocol-Version": "2026-07-28"
+  }
+}

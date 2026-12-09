@@ -1,0 +1,30 @@
+{
+  "task_id": "b2-langchain-claude-opus-5-5-q5-off",
+  "case_id": "app-docs",
+  "arm": "off",
+  "block": 2,
+  "pair": 5,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-opus-5-5",
+  "phase": "paid-task",
+  "namespace": "re030951bc8ad_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 26235,
+  "started": 1796827739.237377,
+  "discovery_ms": 7.88037502206862,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "setup",
+    "data": {
+      "id": "setup",
+      "title": "Application setup",
+      "version": "1.4",
+      "text": "Set RETRY_LIMIT to 3."
+    }
+  },
+  "ended": 1796827742.9912908,
+  "elapsed_ms": 3753.911416977644
+}

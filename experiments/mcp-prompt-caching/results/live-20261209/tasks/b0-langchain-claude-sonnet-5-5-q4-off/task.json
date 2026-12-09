@@ -1,0 +1,30 @@
+{
+  "task_id": "b0-langchain-claude-sonnet-5-5-q4-off",
+  "case_id": "app-docs",
+  "arm": "off",
+  "block": 0,
+  "pair": 4,
+  "worker": 1,
+  "framework": "langchain",
+  "model": "claude-sonnet-5-5",
+  "phase": "paid-task",
+  "namespace": "r9df7869c4c3c_",
+  "delays": {},
+  "unavailable": {},
+  "passed": true,
+  "pid": 25759,
+  "started": 1796827275.604033,
+  "discovery_ms": 7.759041036479175,
+  "answer": {
+    "project": "sample-app",
+    "record_id": "setup",
+    "data": {
+      "id": "setup",
+      "title": "Application setup",
+      "version": "1.4",
+      "text": "Set RETRY_LIMIT to 3."
+    }
+  },
+  "ended": 1796827278.951915,
+  "elapsed_ms": 3347.8790830122307
+}

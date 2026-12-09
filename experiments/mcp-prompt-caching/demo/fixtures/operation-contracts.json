@@ -1,0 +1,20 @@
+[
+ {"tool":"build_find_runs","arguments":{"project":"sample-app","detail":"docs"},"data":[{"id":"build-105","branch":"docs","commit":"abc105","status":"passed"}]},
+ {"tool":"build_get_run","arguments":{"project":"sample-app","record_id":"build-105"},"data":{"id":"build-105","branch":"docs","commit":"abc105","status":"passed"}},
+ {"tool":"build_list_steps","arguments":{"project":"sample-app","record_id":"build-105"},"data":[{"id":"docs","name":"Check documentation","status":"passed"}]},
+ {"tool":"build_get_step_log","arguments":{"project":"sample-app","record_id":"build-104","detail":"test"},"data":{"step_id":"test","text":"Two unit tests failed.","complete":true}},
+ {"tool":"build_list_artifacts","arguments":{"project":"sample-app","record_id":"build-104"},"data":[{"id":"report-1","name":"Unit report","media_type":"text/plain","size_bytes":22}]},
+ {"tool":"build_get_artifact","arguments":{"project":"sample-app","record_id":"build-104","detail":"report-1"},"data":{"id":"report-1","name":"Unit report","media_type":"text/plain","size_bytes":22,"preview":"Two unit tests failed."}},
+ {"tool":"release_find_versions","arguments":{"project":"sample-app","detail":"1.4"},"data":[{"id":"release-1","version":"1.4.0","commit":"abc104","state":"published"}]},
+ {"tool":"release_get_version","arguments":{"project":"sample-app","record_id":"1.4.0"},"data":{"id":"release-1","version":"1.4.0","commit":"abc104","state":"published"}},
+ {"tool":"release_list_deployments","arguments":{"project":"sample-app","record_id":"release-1","detail":"staging"},"data":[{"id":"deploy-7","environment":"staging","release_version":"1.4.0","status":"failed","failure_reason":"Health check failed."}]},
+ {"tool":"release_get_deployment","arguments":{"project":"sample-app","record_id":"deploy-7"},"data":{"id":"deploy-7","environment":"staging","release_version":"1.4.0","status":"failed","failure_reason":"Health check failed."}},
+ {"tool":"release_get_notes","arguments":{"project":"sample-app","record_id":"release-1"},"data":{"new":["Added retry settings."],"fixes":["Fixed a timeout."],"limitations":["One region only."]}},
+ {"tool":"release_get_checks","arguments":{"project":"sample-app","record_id":"release-1"},"data":[{"name":"unit-tests","outcome":"failed"}]},
+ {"tool":"docs_search_pages","arguments":{"project":"sample-app","record_id":"1.4","detail":"TIMEOUT"},"data":[{"id":"timeouts","title":"Timeout settings","version":"1.4","text":"Set TIMEOUT_SECONDS to 20."}]},
+ {"tool":"docs_get_page","arguments":{"project":"sample-app","record_id":"timeouts"},"data":{"id":"timeouts","title":"Timeout settings","version":"1.4","text":"Set TIMEOUT_SECONDS to 20."}},
+ {"tool":"docs_list_sections","arguments":{"project":"sample-app","record_id":"setup"},"data":[{"id":"retry","heading":"Retry settings","level":1}]},
+ {"tool":"docs_lookup_symbol","arguments":{"project":"sample-app","detail":"sample.retry"},"data":{"signature":"retry(limit: int)","version":"1.4","description":"Retry a failed operation."}},
+ {"tool":"docs_get_example","arguments":{"project":"sample-app","record_id":"retry-example"},"data":{"language":"python","packages":["sample==1.4.0"],"text":"retry(limit=3)"}},
+ {"tool":"docs_list_versions","arguments":{"project":"sample-app"},"data":["1.4","1.3"]}
+]

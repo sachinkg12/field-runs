@@ -1,0 +1,19 @@
+{
+  "frameworks": [
+    "langchain",
+    "spring-ai"
+  ],
+  "schema_policy": "normal framework output as found",
+  "schema_policy_decided_by_author": true,
+  "edited_schemas_allowed_for_paid_completions": false,
+  "edited_schema_copies_allowed_for_free_token_diagnostic": true,
+  "cost_comparison": "cache enabled versus disabled within each framework",
+  "framework_efficiency_ranking_allowed": false,
+  "old_experiments_are_new_control_conditions": false,
+  "current_stage": "authorized paid within-framework comparison, after prepared rehearsal",
+  "models": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5",
+    "claude-fable-5-2"
+  ]
+}
