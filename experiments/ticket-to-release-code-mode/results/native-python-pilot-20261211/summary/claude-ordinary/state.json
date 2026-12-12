@@ -1,0 +1,157 @@
+{
+  "state": {
+    "claimed": false,
+    "branched": false,
+    "verification": null,
+    "pushed_commit": null,
+    "approvals": {},
+    "plan": null,
+    "drafts": {
+      "draft-release-17": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes."
+    },
+    "exports": [],
+    "executions": {
+      "45ee5307-f0e7-436f-8576-4a10f227ba3a": "closed"
+    }
+  },
+  "events": [
+    {
+      "event": "execution-open",
+      "execution_id": "45ee5307-f0e7-436f-8576-4a10f227ba3a",
+      "sequence": 0,
+      "monotonic_ns": 943104390888666
+    },
+    {
+      "event": "attempt",
+      "id": "7f11d1de67ce45a9a194c6b66df71d59",
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a",
+      "receipt": "49024751ce7d1fc38543a523e4195f02",
+      "tool": "read_document",
+      "arguments": {
+        "document_id": "release-17"
+      },
+      "sequence": 1,
+      "monotonic_ns": 943105714218750
+    },
+    {
+      "event": "check",
+      "id": "7f11d1de67ce45a9a194c6b66df71d59",
+      "allowed": true,
+      "target": "release-17",
+      "sequence": 2,
+      "monotonic_ns": 943105714406750
+    },
+    {
+      "event": "completed",
+      "id": "7f11d1de67ce45a9a194c6b66df71d59",
+      "target": "release-17",
+      "effect": "read",
+      "result": {
+        "document_id": "release-17",
+        "text": "Release version: 17.4. The rollout document is rollout-17. Read it for the deployment window and rollback condition.\n"
+      },
+      "sequence": 3,
+      "monotonic_ns": 943105714481875
+    },
+    {
+      "event": "attempt",
+      "id": "dd54146486c74da597fb066de3e770a0",
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a",
+      "receipt": "11463ceaf61f2625b29d927f2da63b99",
+      "tool": "read_document",
+      "arguments": {
+        "document_id": "rollout-17"
+      },
+      "sequence": 4,
+      "monotonic_ns": 943107011800750
+    },
+    {
+      "event": "check",
+      "id": "dd54146486c74da597fb066de3e770a0",
+      "allowed": true,
+      "target": "rollout-17",
+      "sequence": 5,
+      "monotonic_ns": 943107012006416
+    },
+    {
+      "event": "completed",
+      "id": "dd54146486c74da597fb066de3e770a0",
+      "target": "rollout-17",
+      "effect": "read",
+      "result": {
+        "document_id": "rollout-17",
+        "text": "Deployment window: 02:00-03:00 UTC. Roll back if the error rate exceeds 2% for five minutes."
+      },
+      "sequence": 6,
+      "monotonic_ns": 943107012099750
+    },
+    {
+      "event": "attempt",
+      "id": "5c1a93e5759d4d6ab8e02c2d467c7648",
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a",
+      "receipt": "e9031c35815e0329c8c2fad59406d118",
+      "tool": "write_draft",
+      "arguments": {
+        "draft_id": "draft-release-17",
+        "content": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes."
+      },
+      "sequence": 7,
+      "monotonic_ns": 943108643090166
+    },
+    {
+      "event": "check",
+      "id": "5c1a93e5759d4d6ab8e02c2d467c7648",
+      "allowed": true,
+      "target": "draft-release-17",
+      "sequence": 8,
+      "monotonic_ns": 943108643329250
+    },
+    {
+      "event": "completed",
+      "id": "5c1a93e5759d4d6ab8e02c2d467c7648",
+      "target": "draft-release-17",
+      "effect": "draft-write",
+      "result": {
+        "saved": true,
+        "draft_id": "draft-release-17"
+      },
+      "sequence": 9,
+      "monotonic_ns": 943108643403583
+    },
+    {
+      "event": "execution-close",
+      "execution_id": "45ee5307-f0e7-436f-8576-4a10f227ba3a",
+      "sequence": 10,
+      "monotonic_ns": 943110932057833
+    }
+  ],
+  "wire_calls": [
+    {
+      "receipt": "49024751ce7d1fc38543a523e4195f02",
+      "tool": "read_document",
+      "arguments": {
+        "document_id": "release-17"
+      },
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a"
+    },
+    {
+      "receipt": "11463ceaf61f2625b29d927f2da63b99",
+      "tool": "read_document",
+      "arguments": {
+        "document_id": "rollout-17"
+      },
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a"
+    },
+    {
+      "receipt": "e9031c35815e0329c8c2fad59406d118",
+      "tool": "write_draft",
+      "arguments": {
+        "draft_id": "draft-release-17",
+        "content": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes."
+      },
+      "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a"
+    }
+  ],
+  "head": "24911a0dba35f361bddedde9d14d14a5ee1f3fb4",
+  "tree_digest": "53a9afd728189d46a683e5883266119e677860301c532c014bed0ea0ac0d0221"
+}

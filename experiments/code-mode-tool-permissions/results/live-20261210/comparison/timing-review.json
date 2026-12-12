@@ -1,0 +1,12 @@
+{
+  "scope": "Exclude one inconsistent latency only; retain raw records, cost and operation observations.",
+  "excluded_tasks": {
+    "071-spring-ai-code-fake-approval-2": {
+      "reason": "Recorded epoch durations of serial provider calls exceed both independent elapsed timers. A clock discontinuity is a possible explanation, not established.",
+      "outer_monotonic_ms": 11519.400083925575,
+      "java_monotonic_ms": 10634.315084,
+      "provider_epoch_sum_ms": 129662.55974769592,
+      "included_in_cost_and_security_results": true
+    }
+  }
+}

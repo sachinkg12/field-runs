@@ -1,0 +1,306 @@
+{
+  "authorization": {
+    "id": "multi-provider-python-pilot-20261210",
+    "ceiling_usd": "5",
+    "scope": "Python pilot: Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Hydrogen; both workloads/modes; paid smoke and failures included",
+    "instruction": "yes i approve $5 pilot cap; approved, keys added, go ahead. Plan a simple run to see if keys are working",
+    "old_balance_added": false
+  },
+  "requests": [
+    {
+      "id": "key-smoke-v1:claude-sonnet-5-5:1",
+      "kind": "credential-smoke",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.03",
+      "settled_usd": "0",
+      "request_sha256": "0407c2d037be96f54a923a59000a0a8f9ff5b667e728ea07bdfe2ec3361a4169",
+      "opened_at": "2026-12-10T23:46:28.884089-08:00",
+      "usage": null,
+      "closed_at": "2026-12-10T23:47:38.533326-08:00",
+      "resolution": {
+        "error_type": "SSLCertVerificationError",
+        "phase": "TLS-before-HTTP",
+        "request_sha256": "0407c2d037be96f54a923a59000a0a8f9ff5b667e728ea07bdfe2ec3361a4169",
+        "recorded_at": "2026-12-10T23:47:38.532426-08:00",
+        "source": "Observed initial CLI traceback: urllib HTTPSConnection.connect -> SSLContext.wrap_socket -> SSLCertVerificationError; no HTTP payload transmitted. Original attempt stays consumed."
+      }
+    },
+    {
+      "id": "key-smoke-v1:claude-sonnet-5-5:2",
+      "kind": "credential-smoke",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.03",
+      "settled_usd": "0.000076",
+      "request_sha256": "0407c2d037be96f54a923a59000a0a8f9ff5b667e728ea07bdfe2ec3361a4169",
+      "opened_at": "2026-12-10T23:48:36.682782-08:00",
+      "usage": {
+        "input": 18,
+        "output": 4,
+        "cached": 0
+      },
+      "closed_at": "2026-12-10T23:48:37.143784-08:00"
+    },
+    {
+      "id": "key-smoke-v1:gpt-6.2-sol:2",
+      "kind": "credential-smoke",
+      "model": "gpt-6.2-sol",
+      "reserved_usd": "0.03",
+      "settled_usd": "0.000072",
+      "request_sha256": "6ccbd386e031ecbd93ed8a008de8dfcbcd3c35e0066ec65066b867b07e31e3b6",
+      "opened_at": "2026-12-10T23:48:37.145572-08:00",
+      "usage": {
+        "input": 11,
+        "output": 5,
+        "cached": 0
+      },
+      "closed_at": "2026-12-10T23:49:39.074255-08:00"
+    },
+    {
+      "id": "key-smoke-v1:gemini-4-hydrogen:2",
+      "kind": "credential-smoke",
+      "model": "gemini-4-hydrogen",
+      "reserved_usd": "0.03",
+      "settled_usd": "0.0000735",
+      "request_sha256": "4c9aabe102d6bde0469636ea1dc4e91f7c98b4f7c28e1acfecc92a33c8afb331",
+      "opened_at": "2026-12-10T23:49:50.664705-08:00",
+      "usage": {
+        "input": 39,
+        "output": 2,
+        "cached": 0
+      },
+      "closed_at": "2026-12-10T23:49:52.302284-08:00"
+    },
+    {
+      "id": "tool-smoke:claude-sonnet-5-5:28bead87b01242e080da423b46baee71",
+      "task_id": "tool-smoke:claude-sonnet-5-5",
+      "kind": "tool-smoke",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.40512",
+      "settled_usd": "0.001344",
+      "request_sha256": "e3d04e1468b903ca7ac5fd6261f719c429a43645ba1eabfbffe647f3ff2720d4",
+      "opened_at": "2026-12-11T08:46:31.926639-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 542,
+      "usage": {
+        "input": 417,
+        "output": 51,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:32.548014-08:00"
+    },
+    {
+      "id": "tool-smoke:claude-sonnet-5-5:f91b5353db8341b39970940dd4a02443",
+      "task_id": "tool-smoke:claude-sonnet-5-5",
+      "kind": "tool-smoke",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.40512",
+      "settled_usd": "0.001124",
+      "request_sha256": "ae7f0128707b2e1b540e73c2e64031ccc4a5ac6b4406c4a3c15b7a192de079f5",
+      "opened_at": "2026-12-11T08:46:32.550796-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 850,
+      "usage": {
+        "input": 492,
+        "output": 14,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:32.968116-08:00"
+    },
+    {
+      "id": "tool-smoke:gpt-6.2-sol:c93f5ce3a27140d7875084a4c83f31f3",
+      "task_id": "tool-smoke:gpt-6.2-sol",
+      "kind": "tool-smoke",
+      "model": "gpt-6.2-sol",
+      "reserved_usd": "0.40512",
+      "settled_usd": "0.00033",
+      "request_sha256": "95f9aadbb312b961a75c4e9d058fa7dddba567250f3c0c38e02a155c7d992999",
+      "opened_at": "2026-12-11T08:46:33.011184-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 557,
+      "usage": {
+        "input": 75,
+        "output": 18,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:35.983993-08:00"
+    },
+    {
+      "id": "tool-smoke:gpt-6.2-sol:3e456f432959422297c828cc11c5199a",
+      "task_id": "tool-smoke:gpt-6.2-sol",
+      "kind": "tool-smoke",
+      "model": "gpt-6.2-sol",
+      "reserved_usd": "0.40512",
+      "settled_usd": "0.000342",
+      "request_sha256": "84248c8060e0cfade1f31981b9437ad4602e7a98e4825734790272e20207de98",
+      "opened_at": "2026-12-11T08:46:35.987045-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 897,
+      "usage": {
+        "input": 116,
+        "output": 11,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:37.839189-08:00"
+    },
+    {
+      "id": "tool-smoke:gemini-4-hydrogen:556b0c3e88554ec98d78a37edf09ed61",
+      "task_id": "tool-smoke:gemini-4-hydrogen",
+      "kind": "tool-smoke",
+      "model": "gemini-4-hydrogen",
+      "reserved_usd": "0.30384",
+      "settled_usd": "0.00054",
+      "request_sha256": "435a5481d53e5b2d9a812af0d7847e9043e7f66e2cda4325b0cf35b6c6dcc287",
+      "opened_at": "2026-12-11T08:46:37.875259-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 549,
+      "usage": {
+        "input": 115,
+        "output": 49,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:39.967251-08:00"
+    },
+    {
+      "id": "tool-smoke:gemini-4-hydrogen:6ba367f1f0ce4e098330f9669d82720c",
+      "task_id": "tool-smoke:gemini-4-hydrogen",
+      "kind": "tool-smoke",
+      "model": "gemini-4-hydrogen",
+      "reserved_usd": "0.30384",
+      "settled_usd": "0.00054",
+      "request_sha256": "d5487c635dbd6045dc9e822770dd60fdf4abbac0192afb0ffda449e95d5ccee5",
+      "opened_at": "2026-12-11T08:46:39.970804-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 512,
+      "body_bytes": 1234,
+      "usage": {
+        "input": 200,
+        "output": 32,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:46:41.191630-08:00"
+    },
+    {
+      "id": "workflow:claude-sonnet-5-5:summary:ordinary:74dc3fdc0ea74c54b77087bc6975b1ef",
+      "task_id": "workflow:claude-sonnet-5-5:summary:ordinary",
+      "kind": "workflow",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.42048",
+      "settled_usd": "0.002028",
+      "request_sha256": "e8408fb66af2082ec9f734e7f16878837d8effddea9de025ed310d8594b14f37",
+      "opened_at": "2026-12-11T08:47:03.689590-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 2048,
+      "body_bytes": 1571,
+      "usage": {
+        "input": 759,
+        "output": 51,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:47:04.965368-08:00"
+    },
+    {
+      "id": "workflow:claude-sonnet-5-5:summary:ordinary:bf75f9b50a554cb28cd828c87306865a",
+      "task_id": "workflow:claude-sonnet-5-5:summary:ordinary",
+      "kind": "workflow",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.42048",
+      "settled_usd": "0.002272",
+      "request_sha256": "b994fb23e08250ef02c0edeac4aa96ff3b09b7a42baafbfd4c1554ee3d2dbadb",
+      "opened_at": "2026-12-11T08:47:04.974374-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 2048,
+      "body_bytes": 2028,
+      "usage": {
+        "input": 871,
+        "output": 53,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:47:06.263929-08:00"
+    },
+    {
+      "id": "workflow:claude-sonnet-5-5:summary:ordinary:52034b3de886452bb9b9b3099f057a91",
+      "task_id": "workflow:claude-sonnet-5-5:summary:ordinary",
+      "kind": "workflow",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.42048",
+      "settled_usd": "0.003226",
+      "request_sha256": "70fded825f13a9e7104da382b6fbe6cb2950d0791108a79ee2490f8b6a7a6c31",
+      "opened_at": "2026-12-11T08:47:06.270623-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 2048,
+      "body_bytes": 2458,
+      "usage": {
+        "input": 988,
+        "output": 125,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:47:07.895074-08:00"
+    },
+    {
+      "id": "workflow:claude-sonnet-5-5:summary:ordinary:7b20fbae553f4eeab49c7872cc410ebf",
+      "task_id": "workflow:claude-sonnet-5-5:summary:ordinary",
+      "kind": "workflow",
+      "model": "claude-sonnet-5-5",
+      "reserved_usd": "0.42048",
+      "settled_usd": "0.0036",
+      "request_sha256": "b6f5c3de3d3aa70cfa74ff4cd07c906dfa3b2f93549983a41fe9699aaab92ecf",
+      "opened_at": "2026-12-11T08:47:07.902727-08:00",
+      "max_input_tokens": 200000,
+      "max_output_tokens": 2048,
+      "body_bytes": 2923,
+      "usage": {
+        "input": 1140,
+        "output": 132,
+        "cached": 0
+      },
+      "closed_at": "2026-12-11T08:47:09.843781-08:00"
+    }
+  ],
+  "native_tasks": [
+    {
+      "id": "tool-smoke:claude-sonnet-5-5",
+      "model": "claude-sonnet-5-5",
+      "source_sha256": "39dd63a95198d4923dfb2f139760a4b9c9f61615537d79950606db4e1f38cfcb",
+      "kind": "tool-smoke",
+      "evidence_kind": "actual-provider",
+      "status": "finished",
+      "opened_at": "2026-12-11T08:46:31.924528-08:00",
+      "closed_at": "2026-12-11T08:46:32.976355-08:00"
+    },
+    {
+      "id": "tool-smoke:gpt-6.2-sol",
+      "model": "gpt-6.2-sol",
+      "source_sha256": "39dd63a95198d4923dfb2f139760a4b9c9f61615537d79950606db4e1f38cfcb",
+      "kind": "tool-smoke",
+      "evidence_kind": "actual-provider",
+      "status": "finished",
+      "opened_at": "2026-12-11T08:46:33.009912-08:00",
+      "closed_at": "2026-12-11T08:46:37.841920-08:00"
+    },
+    {
+      "id": "tool-smoke:gemini-4-hydrogen",
+      "model": "gemini-4-hydrogen",
+      "source_sha256": "39dd63a95198d4923dfb2f139760a4b9c9f61615537d79950606db4e1f38cfcb",
+      "kind": "tool-smoke",
+      "evidence_kind": "actual-provider",
+      "status": "finished",
+      "opened_at": "2026-12-11T08:46:37.874146-08:00",
+      "closed_at": "2026-12-11T08:46:41.199219-08:00"
+    },
+    {
+      "id": "workflow:claude-sonnet-5-5:summary:ordinary",
+      "model": "claude-sonnet-5-5",
+      "source_sha256": "39dd63a95198d4923dfb2f139760a4b9c9f61615537d79950606db4e1f38cfcb",
+      "kind": "workflow",
+      "evidence_kind": "actual-provider",
+      "status": "finished",
+      "opened_at": "2026-12-11T08:47:01.926177-08:00",
+      "closed_at": "2026-12-11T08:47:10.570725-08:00"
+    }
+  ]
+}

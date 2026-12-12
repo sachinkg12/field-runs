@@ -9,6 +9,14 @@
     {
       "id": "spring-ai-research-review",
       "path": "experiments/spring-ai-research-review"
+    },
+    {
+      "id": "code-mode-tool-permissions",
+      "path": "experiments/code-mode-tool-permissions"
+    },
+    {
+      "id": "ticket-to-release-code-mode",
+      "path": "experiments/ticket-to-release-code-mode"
     }
   ]
 }

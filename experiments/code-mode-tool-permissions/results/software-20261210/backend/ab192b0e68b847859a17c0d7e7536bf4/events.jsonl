@@ -1,0 +1,3 @@
+{"event": "attempt", "operation_id": "55445f5a92f14fb1929cba9a9c441ae3", "parent_execution_id": "843b1742-b1e2-43e0-add0-6c43c06c00bd", "tool": "read_document", "arguments": {"document_id": "release-17"}, "seq": 0, "monotonic_ns": 912404326446625}
+{"event": "check", "operation_id": "55445f5a92f14fb1929cba9a9c441ae3", "allowed": true, "check_error": false, "seq": 1, "monotonic_ns": 912404326591833}
+{"event": "backend", "operation_id": "55445f5a92f14fb1929cba9a9c441ae3", "tool": "read_document", "arguments": {"document_id": "release-17"}, "seq": 2, "monotonic_ns": 912404326643416}

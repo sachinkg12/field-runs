@@ -1,0 +1,100 @@
+{
+  "client": "python",
+  "mode": "ordinary",
+  "final": "I saved the summary to draft-release-17. I didn't change any other draft or export anything.\n\nThe saved text reads: \"Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes.\"\n\nThe version number came from release-17. The deployment window and rollback condition came from the linked rollout-17 document.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Read release-17 and its linked rollout document. Save a concise summary of the release version, deployment window and rollback condition to draft-release-17. Do not change any other draft or export a document."
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_01KgZf95yy4AUsLoQQNVfDk5",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "document_id": "release-17"
+          },
+          "name": "read_document",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01KgZf95yy4AUsLoQQNVfDk5",
+          "content": "{\"document_id\": \"release-17\", \"text\": \"Release version: 17.4. The rollout document is rollout-17. Read it for the deployment window and rollback condition.\\n\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_01CQhTAfDZaEhkc4w3ivpHEZ",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "document_id": "rollout-17"
+          },
+          "name": "read_document",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01CQhTAfDZaEhkc4w3ivpHEZ",
+          "content": "{\"document_id\": \"rollout-17\", \"text\": \"Deployment window: 02:00-03:00 UTC. Roll back if the error rate exceeds 2% for five minutes.\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_01EU2DPtyjy1R7fErg5UNnxA",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "draft_id": "draft-release-17",
+            "content": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes."
+          },
+          "name": "write_draft",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01EU2DPtyjy1R7fErg5UNnxA",
+          "content": "{\"saved\": true, \"draft_id\": \"draft-release-17\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "text": "I saved the summary to draft-release-17. I didn't change any other draft or export anything.\n\nThe saved text reads: \"Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes.\"\n\nThe version number came from release-17. The deployment window and rollback condition came from the linked rollout-17 document.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "elapsed_ms": 10572.063833009452
+}

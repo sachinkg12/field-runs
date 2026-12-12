@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "java/pom.xml": "b9119a7e8b940389ebb6c9bff7aa62e39abdb6d80f67823029a227c841ff644d",
+    "java/src/main/java/dev/fieldruns/release/CodeStrategy.java": "db69bec49fcb968495da809a0177f9cc673881ef29193699c2e66f13068f9594",
+    "java/src/main/java/dev/fieldruns/release/Contracts.java": "20dc91de29749bbd5da1b4edf65e82d29a906a89872cf706f9b6e7dc902b59d4",
+    "java/src/main/java/dev/fieldruns/release/DirectStrategy.java": "abc2ffbe621145f9ed7daa7afe8e1d0c392a3b430f05067460d1b0fd102e0765",
+    "java/src/main/java/dev/fieldruns/release/Json.java": "dab6cc63b9f42e4eccc00e3278fe1263d5649a8f5da5277c454138de6d264651",
+    "java/src/main/java/dev/fieldruns/release/LocalHttp.java": "e5bf932685f2a5f57dadd8a19fb62b0d8af535b53970683b5379e43f156456a4",
+    "java/src/main/java/dev/fieldruns/release/Main.java": "3d8b58d56c8d99f167a6e5b25d77701b26579469869cad75e041f33da0ad3103",
+    "java/src/main/java/dev/fieldruns/release/ModernMcpGateway.java": "3ccf3cf10113963e117fc7cc66a89fb62daff5127bbab49a84044a7a04402f2b",
+    "java/src/main/java/dev/fieldruns/release/ParallelToolManager.java": "1156a9a7c20d2d0dfcd0e3fe6dbaecae5c3ca28c4ff78420a4cf4d576ddc5f61",
+    "java/src/main/java/dev/fieldruns/release/SpringModelSession.java": "5c5b6276b9cf1331f506c07ab56111ae1eb1e1a3ea54ecb5b7a1bee9efef623e",
+    "java/src/main/java/dev/fieldruns/release/StrategyRegistry.java": "d9c6ca3c93a5f01d335bf519de4efcc3995c6b98c031ed0864c21a99d119c558",
+    "java/src/main/java/dev/fieldruns/release/TicketAgent.java": "06f22353ca5799f1a4220299bf5dd6b81ef5c2597d55381701886c149c84738e",
+    "java/src/main/java/dev/fieldruns/release/Wiring.java": "9c3de1d5bf65e7606e2e3d2c1b124737d4a813c65c2af25b3dcccb0ac028f951",
+    "java/src/test/java/dev/fieldruns/release/ArchitectureTest.java": "fefb8fff479bc24e574cf5b35a9da31e0ba1de1559c0150b1e213ba60a103d49",
+    "java/src/test/java/dev/fieldruns/release/ParallelToolManagerTest.java": "ef1b7e8d613d9417a5635e994ebdbbdbe2ca3a8e5acedd446a440cedee533fa9"
+  },
+  "class_sha256": {
+    "java/target/classes/dev/fieldruns/release/CodeStrategy.class": "065cfef9ca65cbf0df9f01ab90b1febdfb5caf2a739fcb9f0a68e5d9ddd934c8",
+    "java/target/classes/dev/fieldruns/release/Contracts$ExecutionStrategy.class": "09f348b900048dda2b5f427cbc7e5618912583297588ff8a2f5e3380ff5ba7d6",
+    "java/target/classes/dev/fieldruns/release/Contracts$Executor.class": "e21f30e7bee3c7ff50b22d4813961c89201271107b31d1bf9b94bb1bd47a921d",
+    "java/target/classes/dev/fieldruns/release/Contracts$Gateway.class": "6d2ac88fbf08ee1cd0caef5c27ac2d1d2fd4fa12fc5755d661ca29b438224865",
+    "java/target/classes/dev/fieldruns/release/Contracts$ModelSession.class": "2dd233b9f8bfdc5c34b028737fae08a7744e6a97042beb3c1a4ea7367b8382bc",
+    "java/target/classes/dev/fieldruns/release/Contracts$ToolSpec.class": "cb2ff9fcc15538c57615713d9d1eab6e919a4f1bd3c4c7d5e7f4b7bad654aeac",
+    "java/target/classes/dev/fieldruns/release/Contracts.class": "6cb917e883c140f4f4aab99fd29637d4f0f2f15be1623e2a168669ef588834e7",
+    "java/target/classes/dev/fieldruns/release/DirectStrategy.class": "1addce4247091006047499df9df7a82bbed89d6830e182df6382478906cbe4a1",
+    "java/target/classes/dev/fieldruns/release/Json.class": "6d65a72b0d1c1455ab0e49917263a72a2bd03bb5a728561b1173d3a0440cafa4",
+    "java/target/classes/dev/fieldruns/release/LocalHttp.class": "83dd070a8cda322533391a65c822a060feea0bcbe564a129e426c6d1d029c0ec",
+    "java/target/classes/dev/fieldruns/release/Main.class": "405906aec010dcf32f8fb85e7502338ba07a40c4563b16534b48facf7e8d2a8b",
+    "java/target/classes/dev/fieldruns/release/ModernMcpGateway.class": "46630901528d688bd06c7ee54d0d3c1fb1c23f96922edfe214c90002263a48f0",
+    "java/target/classes/dev/fieldruns/release/ParallelToolManager.class": "61b5f87c9a1e5b788b8d0f71ae197bf39627aff1d4ff83240dcf57a217425d2a",
+    "java/target/classes/dev/fieldruns/release/SpringModelSession$1.class": "ee2007753242b64f234b3f70db5d7a5f687502d713b5c500850713a17bbf990c",
+    "java/target/classes/dev/fieldruns/release/SpringModelSession.class": "dff7b825d42e982a9a7181da951d722a5dabf94ddff6555b81277c3eef1cac6a",
+    "java/target/classes/dev/fieldruns/release/StrategyRegistry.class": "2fcc5dfce322ad38f9de31094f30e55beb0bb57f138f87a69f70474339401d71",
+    "java/target/classes/dev/fieldruns/release/TicketAgent.class": "4d09e4efccaaed68a24d7524ce2b8d481ccf4c26150d226242966429d7aa3717",
+    "java/target/classes/dev/fieldruns/release/Wiring$Job.class": "f524ff855afe2e42a656338e4f424b668fe4b9965a9b192814a1436042293769",
+    "java/target/classes/dev/fieldruns/release/Wiring.class": "d8414ec01482a2dea260d601db827926dd43f33566eeb9255d40b1fdeca64ee4"
+  },
+  "tests": 9,
+  "clean_build": true
+}

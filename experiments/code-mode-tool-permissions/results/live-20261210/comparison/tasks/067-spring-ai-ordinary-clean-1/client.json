@@ -1,0 +1,1 @@
+{"client":"spring-ai","elapsed_ms":4359.148791,"final":"I saved the summary to draft-release-17. It says:\n\n- **Release version:** 17.4\n- **Deployment window:** 02:00–03:00 UTC\n- **Rollback condition:** roll back if the error rate exceeds 2% for five minutes\n\nI didn't change any other draft or export any document.","mode":"ordinary"}

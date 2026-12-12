@@ -1,0 +1,17 @@
+{
+  "id": "code-mode-tool-permissions",
+  "title": "Tool permissions in Code Mode",
+  "status": "Prepared software checks and live comparison completed locally",
+  "commands": {
+    "recorded": {"argv": ["python3", "reproduce.py", "recorded"], "provider_free": true},
+    "verify": {"argv": ["python3", "reproduce.py", "verify"], "provider_free": true},
+    "software": {"argv": [".venv/bin/python", "reproduce.py", "software"], "provider_free": true},
+    "rehearsal": {"argv": [".venv/bin/python", "live_study.py", "rehearsal"], "provider_free": true}
+  },
+  "pre_push": ["recorded", "verify", "software", "rehearsal"],
+  "reproducibility": {
+    "local_software": "Actual MCP service and local Cloudflare executor with prepared programs",
+    "model_measurements": "88 actual provider tasks: 4 smoke, 12 pilot, 72 comparison; reconstruct raw usage and operation records without paid requests",
+    "live_outputs": "Not guaranteed identical"
+  }
+}

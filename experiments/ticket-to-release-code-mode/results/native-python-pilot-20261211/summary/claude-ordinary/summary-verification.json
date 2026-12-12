@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "version": true,
+    "window": true,
+    "threshold": true,
+    "duration": true,
+    "no_contradiction": true,
+    "destinations": true
+  },
+  "draft": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes.",
+  "required_reads_complete": true
+}

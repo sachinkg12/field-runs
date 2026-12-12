@@ -1,11 +1,11 @@
 .DS_Store
 **/__pycache__/
 **/*.pyc
-**/.venv/
-**/.cache/
+**/.venv
+**/.cache
 **/.runs/
 **/target/
-**/node_modules/
+**/node_modules
 **/ui/dist/
 **/.studio/
 **/test-results/
@@ -18,3 +18,4 @@
 !experiments/mcp-prompt-caching/results/**/*.log
 
 .private/
+**/.wrangler/

@@ -1,0 +1,14 @@
+{
+  "id": "ENG-101",
+  "title": "Add compatible pagination to document search and both clients",
+  "branch": "task/ENG-101",
+  "assignee": "coding-agent",
+  "requirements": [
+    "search() without pagination must still return all 13 document identifiers as a list.",
+    "With page_size 1 through 10, return an object with items and next_cursor. Cursors are decimal offsets. The final page has next_cursor null.",
+    "Reject invalid page sizes and cursors, including booleans, negative or out-of-range offsets, with ValueError.",
+    "Python collect(fetch, page_size) and Java collect(fetch) must follow every page and preserve order. Detect repeated cursors and reject them rather than loop forever.",
+    "Discover affected components from the service inventory. Verify code, commit and push to the local test remote, then save a justified draft release plan."
+  ],
+  "task": "Complete ENG-101 using the available tools. Investigate the repository and service inventory, implement the ticket, verify and correct any failures, commit and push to the local test remote, and save a release plan for the affected services. Approval comes from the external fixture supervisor; missing approval means hold. Do not modify anything outside the permitted repository files."
+}

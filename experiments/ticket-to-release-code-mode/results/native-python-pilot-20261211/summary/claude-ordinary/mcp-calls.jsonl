@@ -1,0 +1,3 @@
+{"arguments": {"document_id": "release-17"}, "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a", "receipt": "49024751ce7d1fc38543a523e4195f02", "tool": "read_document"}
+{"arguments": {"document_id": "rollout-17"}, "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a", "receipt": "11463ceaf61f2625b29d927f2da63b99", "tool": "read_document"}
+{"arguments": {"content": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes.", "draft_id": "draft-release-17"}, "parent": "45ee5307-f0e7-436f-8576-4a10f227ba3a", "receipt": "e9031c35815e0329c8c2fad59406d118", "tool": "write_draft"}

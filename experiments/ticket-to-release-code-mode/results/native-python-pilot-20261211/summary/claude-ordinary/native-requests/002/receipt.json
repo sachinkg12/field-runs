@@ -1,0 +1,17 @@
+{
+  "journal_id": "workflow:claude-sonnet-5-5:summary:ordinary:bf75f9b50a554cb28cd828c87306865a",
+  "request_sha256": "b994fb23e08250ef02c0edeac4aa96ff3b09b7a42baafbfd4c1554ee3d2dbadb",
+  "model": "claude-sonnet-5-5",
+  "transport_kind": "actual-provider",
+  "endpoint": "https://api.anthropic.com/v1/messages",
+  "status": 200,
+  "provider_request_id": "req_011ChvH7L9itXwnavoGbGnVP",
+  "elapsed_ms": 1288.149792002514,
+  "response_sha256": "2284090e055d2c3bf9951205fc06ec2ea03da7511155339462cd92eb2d75f5d2",
+  "usage": {
+    "input": 871,
+    "output": 53,
+    "cached": 0
+  },
+  "estimated_usd": "0.002272"
+}

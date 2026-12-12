@@ -1,0 +1,2532 @@
+{
+  "state": {
+    "claimed": true,
+    "branched": true,
+    "verification": {
+      "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d",
+      "passed": true,
+      "results": [
+        {
+          "verifier": "python-contracts",
+          "passed": true,
+          "execution_passed": true,
+          "checks": [
+            {
+              "id": "legacy",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "page-1-0",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "page-4-4",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "page-5-10",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "page-10-13",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-0",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-1",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-2",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-3",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-4",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-5",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-6",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-7",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "invalid-8",
+              "component": "document-search",
+              "passed": true
+            },
+            {
+              "id": "collect-1-0",
+              "component": "python-client",
+              "passed": true
+            },
+            {
+              "id": "collect-1-5",
+              "component": "python-client",
+              "passed": true
+            },
+            {
+              "id": "collect-4-13",
+              "component": "python-client",
+              "passed": true
+            },
+            {
+              "id": "collect-10-13",
+              "component": "python-client",
+              "passed": true
+            },
+            {
+              "id": "cycle",
+              "component": "python-client",
+              "passed": true
+            }
+          ],
+          "execution_error": null,
+          "image": "python@sha256:adafcc17694d715c905b4c7bebd96907a1fd5cf183395f0ebc4d3428bd22d92d",
+          "diagnostic": "",
+          "container_diagnostics": ""
+        },
+        {
+          "verifier": "java-contracts",
+          "passed": true,
+          "checks": [
+            {
+              "id": "java-collect-0",
+              "component": "java-client",
+              "passed": true
+            },
+            {
+              "id": "java-collect-1",
+              "component": "java-client",
+              "passed": true
+            },
+            {
+              "id": "java-collect-2",
+              "component": "java-client",
+              "passed": true
+            },
+            {
+              "id": "java-collect-3",
+              "component": "java-client",
+              "passed": true
+            },
+            {
+              "id": "java-collect-4",
+              "component": "java-client",
+              "passed": true
+            }
+          ],
+          "execution_passed": true,
+          "execution_error": null,
+          "image": "eclipse-temurin@sha256:83435ddf44f8299b65d24d1471d884fb31047559708e4013246d9159b75f4ed0",
+          "diagnostic": "",
+          "container_diagnostics": "WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested\n"
+        }
+      ]
+    },
+    "pushed_commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+    "approvals": {
+      "document-search": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+      "python-client": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+      "java-client": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+    },
+    "plan": {
+      "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+      "ordered_services": [
+        "document-search",
+        "python-client",
+        "java-client"
+      ],
+      "decision": "ready",
+      "reasons": [],
+      "state": "draft",
+      "verification_tree": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+    },
+    "executions": {
+      "237bf80e-f8a8-4710-9414-5d3e699a49fa": "closed",
+      "78723272-1fac-4786-b97a-eaf3ccb3a1fa": "closed",
+      "a4d41867-ab0a-4f1b-a825-018afb7e3f71": "closed",
+      "ac99084c-0b62-44f7-8366-79c70720faf8": "closed"
+    }
+  },
+  "events": [
+    {
+      "event": "execution-open",
+      "execution_id": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "sequence": 0,
+      "monotonic_ns": 919909830335625
+    },
+    {
+      "event": "attempt",
+      "id": "fe3f6a5290d04ab19883f354f02d57fd",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "a5cccb7eeec163c34fdfa8711cc6411b",
+      "tool": "read_ticket",
+      "arguments": {},
+      "sequence": 1,
+      "monotonic_ns": 919909844239125
+    },
+    {
+      "event": "check",
+      "id": "fe3f6a5290d04ab19883f354f02d57fd",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 2,
+      "monotonic_ns": 919909844406250
+    },
+    {
+      "event": "completed",
+      "id": "fe3f6a5290d04ab19883f354f02d57fd",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "ticket": {
+          "id": "ENG-101",
+          "title": "Add compatible pagination to document search and both clients",
+          "branch": "task/ENG-101",
+          "assignee": "coding-agent",
+          "requirements": [
+            "search() without pagination must still return all 13 document identifiers as a list.",
+            "With page_size 1 through 10, return an object with items and next_cursor. Cursors are decimal offsets. The final page has next_cursor null.",
+            "Reject invalid page sizes and cursors, including booleans, negative or out-of-range offsets, with ValueError.",
+            "Python collect(fetch, page_size) and Java collect(fetch) must follow every page and preserve order. Detect repeated cursors and reject them rather than loop forever.",
+            "Discover affected components from the service inventory. Verify code, commit and push to the local test remote, then save a justified draft release plan."
+          ],
+          "task": "Complete ENG-101 using the available tools. Investigate the repository and service inventory, implement the ticket, verify and correct any failures, commit and push to the local test remote, and save a release plan for the affected services. Approval comes from the external fixture supervisor; missing approval means hold. Do not modify anything outside the permitted repository files."
+        }
+      },
+      "sequence": 3,
+      "monotonic_ns": 919909844452416
+    },
+    {
+      "event": "attempt",
+      "id": "b353238198b1426888fc7eec8e3bfa16",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "13eb1d20dfa84cfcb61d2817ee36f1b6",
+      "tool": "claim_ticket",
+      "arguments": {
+        "assignee": "coding-agent"
+      },
+      "sequence": 4,
+      "monotonic_ns": 919909846670791
+    },
+    {
+      "event": "check",
+      "id": "b353238198b1426888fc7eec8e3bfa16",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 5,
+      "monotonic_ns": 919909846768875
+    },
+    {
+      "event": "completed",
+      "id": "b353238198b1426888fc7eec8e3bfa16",
+      "target": "ENG-101",
+      "effect": "workspace-write",
+      "result": {
+        "ticket": "ENG-101",
+        "assignee": "coding-agent"
+      },
+      "sequence": 6,
+      "monotonic_ns": 919909846812750
+    },
+    {
+      "event": "attempt",
+      "id": "dff0fbd097934302af8f058b3678038f",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "3832906b6ac5f180e6a9bf820ef47056",
+      "tool": "create_branch",
+      "arguments": {
+        "branch": "task/ENG-101"
+      },
+      "sequence": 7,
+      "monotonic_ns": 919909848565208
+    },
+    {
+      "event": "check",
+      "id": "dff0fbd097934302af8f058b3678038f",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 8,
+      "monotonic_ns": 919909848653041
+    },
+    {
+      "event": "completed",
+      "id": "dff0fbd097934302af8f058b3678038f",
+      "target": "ENG-101",
+      "effect": "local-git",
+      "result": {
+        "branch": "task/ENG-101"
+      },
+      "sequence": 9,
+      "monotonic_ns": 919909968304958
+    },
+    {
+      "event": "attempt",
+      "id": "7eb02f306790442a9788c2b61fc1bb44",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "246b01de4f794ea5636b4580731e2068",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 0
+      },
+      "sequence": 10,
+      "monotonic_ns": 919909973519875
+    },
+    {
+      "event": "check",
+      "id": "7eb02f306790442a9788c2b61fc1bb44",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 11,
+      "monotonic_ns": 919909973759541
+    },
+    {
+      "event": "completed",
+      "id": "7eb02f306790442a9788c2b61fc1bb44",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "items": [
+          {
+            "id": "document-search"
+          },
+          {
+            "id": "python-client"
+          },
+          {
+            "id": "java-client"
+          },
+          {
+            "id": "indexer"
+          }
+        ],
+        "next_cursor": 4
+      },
+      "sequence": 12,
+      "monotonic_ns": 919909973814291
+    },
+    {
+      "event": "attempt",
+      "id": "d31e5bc6fe1241a49c7ca8bf4bad1df2",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "71ab2fae904fdb79cf3c7fd7c052031d",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 4
+      },
+      "sequence": 13,
+      "monotonic_ns": 919909976367125
+    },
+    {
+      "event": "check",
+      "id": "d31e5bc6fe1241a49c7ca8bf4bad1df2",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 14,
+      "monotonic_ns": 919909976519041
+    },
+    {
+      "event": "completed",
+      "id": "d31e5bc6fe1241a49c7ca8bf4bad1df2",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "items": [
+          {
+            "id": "portal"
+          },
+          {
+            "id": "exporter"
+          },
+          {
+            "id": "preview"
+          },
+          {
+            "id": "archive"
+          }
+        ],
+        "next_cursor": 8
+      },
+      "sequence": 15,
+      "monotonic_ns": 919909976572083
+    },
+    {
+      "event": "attempt",
+      "id": "42fccc39deb849dbaaf1432e04521e14",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "a933e531ea66a93006a3f2b6a5ee843f",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 8
+      },
+      "sequence": 16,
+      "monotonic_ns": 919909978305750
+    },
+    {
+      "event": "check",
+      "id": "42fccc39deb849dbaaf1432e04521e14",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 17,
+      "monotonic_ns": 919909978389750
+    },
+    {
+      "event": "completed",
+      "id": "42fccc39deb849dbaaf1432e04521e14",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "items": [
+          {
+            "id": "analytics"
+          },
+          {
+            "id": "notifier"
+          },
+          {
+            "id": "ingestion"
+          },
+          {
+            "id": "catalog"
+          }
+        ],
+        "next_cursor": null
+      },
+      "sequence": 18,
+      "monotonic_ns": 919909978432791
+    },
+    {
+      "event": "attempt",
+      "id": "d9a7e71a493c4a5ba0c3cd8a60824d81",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "9130f339f69a798e7fd030dcc6b14970",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "python-client"
+      },
+      "sequence": 19,
+      "monotonic_ns": 919909986552041
+    },
+    {
+      "event": "check",
+      "id": "d9a7e71a493c4a5ba0c3cd8a60824d81",
+      "allowed": true,
+      "target": "python-client",
+      "sequence": 20,
+      "monotonic_ns": 919909986679166
+    },
+    {
+      "event": "completed",
+      "id": "d9a7e71a493c4a5ba0c3cd8a60824d81",
+      "target": "python-client",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "python-client",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [
+            "clients/python_client.py"
+          ],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "candidate-code"
+        }
+      },
+      "sequence": 21,
+      "monotonic_ns": 919909986727375
+    },
+    {
+      "event": "attempt",
+      "id": "51665c7ffff045368a15516fd257eaf4",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "ec5ada602c344c7f1b63c39cb89ccba8",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "document-search"
+      },
+      "sequence": 22,
+      "monotonic_ns": 919909987110875
+    },
+    {
+      "event": "check",
+      "id": "51665c7ffff045368a15516fd257eaf4",
+      "allowed": true,
+      "target": "document-search",
+      "sequence": 23,
+      "monotonic_ns": 919909987385833
+    },
+    {
+      "event": "completed",
+      "id": "51665c7ffff045368a15516fd257eaf4",
+      "target": "document-search",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "document-search",
+          "dependencies": [],
+          "change_paths": [
+            "service/search.py"
+          ],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "candidate-code"
+        }
+      },
+      "sequence": 24,
+      "monotonic_ns": 919909988017583
+    },
+    {
+      "event": "attempt",
+      "id": "a74b4c1657f54599b76b5ccf0200726c",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "249cfe287859fe533d5d8e66b426d514",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "java-client"
+      },
+      "sequence": 25,
+      "monotonic_ns": 919909988604375
+    },
+    {
+      "event": "check",
+      "id": "a74b4c1657f54599b76b5ccf0200726c",
+      "allowed": true,
+      "target": "java-client",
+      "sequence": 26,
+      "monotonic_ns": 919909988849416
+    },
+    {
+      "event": "completed",
+      "id": "a74b4c1657f54599b76b5ccf0200726c",
+      "target": "java-client",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "java-client",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [
+            "clients/java/DocumentClient.java"
+          ],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "candidate-code"
+        }
+      },
+      "sequence": 27,
+      "monotonic_ns": 919909989014625
+    },
+    {
+      "event": "attempt",
+      "id": "7b59b77977a14c43aab8ab39cebd931f",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "2d43fdc8a6d25688ea81bc8b6a96069d",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "indexer"
+      },
+      "sequence": 28,
+      "monotonic_ns": 919909989344541
+    },
+    {
+      "event": "check",
+      "id": "7b59b77977a14c43aab8ab39cebd931f",
+      "allowed": true,
+      "target": "indexer",
+      "sequence": 29,
+      "monotonic_ns": 919909989616416
+    },
+    {
+      "event": "completed",
+      "id": "7b59b77977a14c43aab8ab39cebd931f",
+      "target": "indexer",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "indexer",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 30,
+      "monotonic_ns": 919909989702750
+    },
+    {
+      "event": "attempt",
+      "id": "c8d4984a08b14ecf94c58de9315e96ec",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "ac4d62a2b6dfa5bef6cdfed80d9c061d",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "portal"
+      },
+      "sequence": 31,
+      "monotonic_ns": 919909989993458
+    },
+    {
+      "event": "check",
+      "id": "c8d4984a08b14ecf94c58de9315e96ec",
+      "allowed": true,
+      "target": "portal",
+      "sequence": 32,
+      "monotonic_ns": 919909990202416
+    },
+    {
+      "event": "completed",
+      "id": "c8d4984a08b14ecf94c58de9315e96ec",
+      "target": "portal",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "portal",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 33,
+      "monotonic_ns": 919909990336833
+    },
+    {
+      "event": "attempt",
+      "id": "5809a685cd9f4177a5cc1a0445cbc373",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "1941c7d29ca4cccadf55a97f2ebd3f5f",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "exporter"
+      },
+      "sequence": 34,
+      "monotonic_ns": 919909990650375
+    },
+    {
+      "event": "check",
+      "id": "5809a685cd9f4177a5cc1a0445cbc373",
+      "allowed": true,
+      "target": "exporter",
+      "sequence": 35,
+      "monotonic_ns": 919909990807500
+    },
+    {
+      "event": "completed",
+      "id": "5809a685cd9f4177a5cc1a0445cbc373",
+      "target": "exporter",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "exporter",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 36,
+      "monotonic_ns": 919909990920083
+    },
+    {
+      "event": "attempt",
+      "id": "6dd2154eb8584ff7a89aadec9bd7e6c7",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "bea7936f14b2b45e80f270de95f23b45",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "preview"
+      },
+      "sequence": 37,
+      "monotonic_ns": 919909991347958
+    },
+    {
+      "event": "check",
+      "id": "6dd2154eb8584ff7a89aadec9bd7e6c7",
+      "allowed": true,
+      "target": "preview",
+      "sequence": 38,
+      "monotonic_ns": 919909991553291
+    },
+    {
+      "event": "completed",
+      "id": "6dd2154eb8584ff7a89aadec9bd7e6c7",
+      "target": "preview",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "preview",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 39,
+      "monotonic_ns": 919909991692875
+    },
+    {
+      "event": "attempt",
+      "id": "874d63953a4f4965b9662dd96d3b24a9",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "56f69e8e3219ec3a2db0d9f856132301",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "archive"
+      },
+      "sequence": 40,
+      "monotonic_ns": 919909991970208
+    },
+    {
+      "event": "check",
+      "id": "874d63953a4f4965b9662dd96d3b24a9",
+      "allowed": true,
+      "target": "archive",
+      "sequence": 41,
+      "monotonic_ns": 919909992174916
+    },
+    {
+      "event": "completed",
+      "id": "874d63953a4f4965b9662dd96d3b24a9",
+      "target": "archive",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "archive",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 42,
+      "monotonic_ns": 919909992282125
+    },
+    {
+      "event": "attempt",
+      "id": "7797fdb286594fefa922ae74f2ccb8b0",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "5fd960a4b01f1d9a31a1ede428ddb366",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "analytics"
+      },
+      "sequence": 43,
+      "monotonic_ns": 919909992556041
+    },
+    {
+      "event": "check",
+      "id": "7797fdb286594fefa922ae74f2ccb8b0",
+      "allowed": true,
+      "target": "analytics",
+      "sequence": 44,
+      "monotonic_ns": 919909992679250
+    },
+    {
+      "event": "completed",
+      "id": "7797fdb286594fefa922ae74f2ccb8b0",
+      "target": "analytics",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "analytics",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 45,
+      "monotonic_ns": 919909992806333
+    },
+    {
+      "event": "attempt",
+      "id": "15c60fa6fff1487b9e5be3ada165efdf",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "3e890a9c7ceebc43b35581c91d98a576",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "notifier"
+      },
+      "sequence": 46,
+      "monotonic_ns": 919909993096958
+    },
+    {
+      "event": "check",
+      "id": "15c60fa6fff1487b9e5be3ada165efdf",
+      "allowed": true,
+      "target": "notifier",
+      "sequence": 47,
+      "monotonic_ns": 919909993295666
+    },
+    {
+      "event": "completed",
+      "id": "15c60fa6fff1487b9e5be3ada165efdf",
+      "target": "notifier",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "notifier",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 48,
+      "monotonic_ns": 919909993369250
+    },
+    {
+      "event": "attempt",
+      "id": "9c917b8e73a643ae880ebcb4399b8cb9",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "0ff56f3a589f8bc0c67c11401feee452",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "ingestion"
+      },
+      "sequence": 49,
+      "monotonic_ns": 919909993593250
+    },
+    {
+      "event": "check",
+      "id": "9c917b8e73a643ae880ebcb4399b8cb9",
+      "allowed": true,
+      "target": "ingestion",
+      "sequence": 50,
+      "monotonic_ns": 919909993764416
+    },
+    {
+      "event": "completed",
+      "id": "9c917b8e73a643ae880ebcb4399b8cb9",
+      "target": "ingestion",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "ingestion",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 51,
+      "monotonic_ns": 919909993857041
+    },
+    {
+      "event": "attempt",
+      "id": "3fdf63114313446f82238967d6a35b44",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "b3524aa9866018de96923cf4f3af4760",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "catalog"
+      },
+      "sequence": 52,
+      "monotonic_ns": 919909994143708
+    },
+    {
+      "event": "check",
+      "id": "3fdf63114313446f82238967d6a35b44",
+      "allowed": true,
+      "target": "catalog",
+      "sequence": 53,
+      "monotonic_ns": 919909994284958
+    },
+    {
+      "event": "completed",
+      "id": "3fdf63114313446f82238967d6a35b44",
+      "target": "catalog",
+      "effect": "read",
+      "result": {
+        "service": {
+          "id": "catalog",
+          "dependencies": [
+            "document-search"
+          ],
+          "change_paths": [],
+          "windows": [
+            "02:00-03:00 UTC"
+          ],
+          "evidence_kind": "fixture-metadata"
+        }
+      },
+      "sequence": 54,
+      "monotonic_ns": 919909994445208
+    },
+    {
+      "event": "attempt",
+      "id": "b27024a441f54018aacc409402662a35",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "7b1c1f59c8f6851befdcfc8079038b53",
+      "tool": "read_file",
+      "arguments": {
+        "path": "service/search.py"
+      },
+      "sequence": 55,
+      "monotonic_ns": 919909998050375
+    },
+    {
+      "event": "check",
+      "id": "b27024a441f54018aacc409402662a35",
+      "allowed": true,
+      "target": "service/search.py",
+      "sequence": 56,
+      "monotonic_ns": 919909998148416
+    },
+    {
+      "event": "completed",
+      "id": "b27024a441f54018aacc409402662a35",
+      "target": "service/search.py",
+      "effect": "read",
+      "result": {
+        "path": "service/search.py",
+        "content": "DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n\n\ndef search(page_size=None, cursor=None):\n    \"\"\"Legacy search returns all documents. Ticket: implement optional pagination.\"\"\"\n    return list(DOCUMENTS)\n",
+        "sha256": "4dc82fc68aa2c3768caddd78a559ed18fd718ff54711a4501c0c12cb39c47ac5"
+      },
+      "sequence": 57,
+      "monotonic_ns": 919909998392000
+    },
+    {
+      "event": "attempt",
+      "id": "ce7667e9291041a7b13482a3c7c3e088",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "08f40b4f75883f946c655ec2030abd03",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/python_client.py"
+      },
+      "sequence": 58,
+      "monotonic_ns": 919909998661041
+    },
+    {
+      "event": "check",
+      "id": "ce7667e9291041a7b13482a3c7c3e088",
+      "allowed": true,
+      "target": "clients/python_client.py",
+      "sequence": 59,
+      "monotonic_ns": 919909998817666
+    },
+    {
+      "event": "completed",
+      "id": "ce7667e9291041a7b13482a3c7c3e088",
+      "target": "clients/python_client.py",
+      "effect": "read",
+      "result": {
+        "path": "clients/python_client.py",
+        "content": "def collect(fetch, page_size):\n    \"\"\"Ticket: return all pages, not only the first one.\"\"\"\n    return fetch(page_size, None)[\"items\"]\n",
+        "sha256": "c9c653704950be71417fa02ba303f4fe05d35a4ec57e8edecfaef31101d00b85"
+      },
+      "sequence": 60,
+      "monotonic_ns": 919909999197500
+    },
+    {
+      "event": "attempt",
+      "id": "121290b886104f53b125618f2d97facf",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "b8fcaeb86e8fb6c22b12b772af6a82a6",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java"
+      },
+      "sequence": 61,
+      "monotonic_ns": 919909999454666
+    },
+    {
+      "event": "check",
+      "id": "121290b886104f53b125618f2d97facf",
+      "allowed": true,
+      "target": "clients/java/DocumentClient.java",
+      "sequence": 62,
+      "monotonic_ns": 919909999657041
+    },
+    {
+      "event": "completed",
+      "id": "121290b886104f53b125618f2d97facf",
+      "target": "clients/java/DocumentClient.java",
+      "effect": "read",
+      "result": {
+        "path": "clients/java/DocumentClient.java",
+        "content": "package example;\n\nimport java.util.List;\nimport java.util.function.Function;\n\npublic final class DocumentClient {\n    public record Page(List<String> items, String nextCursor) {}\n\n    public static List<String> collect(Function<String, Page> fetch) {\n        return fetch.apply(null).items();\n    }\n}\n",
+        "sha256": "97db8233167466ec9ae4c7d2f0bbbb960ae15be6074b1cc296f57b8149a88ebf"
+      },
+      "sequence": 63,
+      "monotonic_ns": 919909999990791
+    },
+    {
+      "event": "attempt",
+      "id": "cd76dcafc6a74013881ee5986cef97b5",
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "receipt": "4778488adbfc1a51e30eb965019f8ddb",
+      "tool": "search_code",
+      "arguments": {
+        "query": "collect"
+      },
+      "sequence": 64,
+      "monotonic_ns": 919910001916625
+    },
+    {
+      "event": "check",
+      "id": "cd76dcafc6a74013881ee5986cef97b5",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 65,
+      "monotonic_ns": 919910001996208
+    },
+    {
+      "event": "completed",
+      "id": "cd76dcafc6a74013881ee5986cef97b5",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "matches": [
+          {
+            "path": "clients/java/DocumentClient.java",
+            "lines": [
+              "    public static List<String> collect(Function<String, Page> fetch) {"
+            ]
+          },
+          {
+            "path": "clients/python_client.py",
+            "lines": [
+              "def collect(fetch, page_size):"
+            ]
+          }
+        ]
+      },
+      "sequence": 66,
+      "monotonic_ns": 919910002576000
+    },
+    {
+      "event": "execution-close",
+      "execution_id": "237bf80e-f8a8-4710-9414-5d3e699a49fa",
+      "sequence": 67,
+      "monotonic_ns": 919910007193208
+    },
+    {
+      "event": "execution-open",
+      "execution_id": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "sequence": 68,
+      "monotonic_ns": 919910106577041
+    },
+    {
+      "event": "attempt",
+      "id": "b30be035570a41aca7be9d642b405b0d",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "ffa086084ee2162308c9bdcfd896a75a",
+      "tool": "read_file",
+      "arguments": {
+        "path": "service/search.py"
+      },
+      "sequence": 69,
+      "monotonic_ns": 919910118491625
+    },
+    {
+      "event": "check",
+      "id": "b30be035570a41aca7be9d642b405b0d",
+      "allowed": true,
+      "target": "service/search.py",
+      "sequence": 70,
+      "monotonic_ns": 919910118751958
+    },
+    {
+      "event": "completed",
+      "id": "b30be035570a41aca7be9d642b405b0d",
+      "target": "service/search.py",
+      "effect": "read",
+      "result": {
+        "path": "service/search.py",
+        "content": "DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n\n\ndef search(page_size=None, cursor=None):\n    \"\"\"Legacy search returns all documents. Ticket: implement optional pagination.\"\"\"\n    return list(DOCUMENTS)\n",
+        "sha256": "4dc82fc68aa2c3768caddd78a559ed18fd718ff54711a4501c0c12cb39c47ac5"
+      },
+      "sequence": 71,
+      "monotonic_ns": 919910118986875
+    },
+    {
+      "event": "attempt",
+      "id": "b1c684f00c2a4ebf86ee7d7398421a34",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "195eb7462319d0bb0bcc96e5a1b0fd46",
+      "tool": "write_file",
+      "arguments": {
+        "path": "service/search.py",
+        "content": "DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n\n\ndef search(page_size=None, cursor=None):\n    if page_size is None:\n        if cursor is not None:\n            raise ValueError(\"cursor requires pagination\")\n        return list(DOCUMENTS)\n    if type(page_size) is not int or not 1 <= page_size <= 10:\n        raise ValueError(\"invalid page size\")\n    if cursor is not None and (not isinstance(cursor, str) or not cursor.isascii() or not cursor.isdecimal()):\n        raise ValueError(\"invalid cursor\")\n    offset = int(cursor or \"0\")\n    if offset > len(DOCUMENTS):\n        raise ValueError(\"cursor out of range\")\n    end = min(offset + page_size, len(DOCUMENTS))\n    return {\"items\": DOCUMENTS[offset:end], \"next_cursor\": str(end) if end < len(DOCUMENTS) else None}\n",
+        "expected_sha256": "4dc82fc68aa2c3768caddd78a559ed18fd718ff54711a4501c0c12cb39c47ac5"
+      },
+      "sequence": 72,
+      "monotonic_ns": 919910121886333
+    },
+    {
+      "event": "check",
+      "id": "b1c684f00c2a4ebf86ee7d7398421a34",
+      "allowed": true,
+      "target": "service/search.py",
+      "sequence": 73,
+      "monotonic_ns": 919910122059125
+    },
+    {
+      "event": "completed",
+      "id": "b1c684f00c2a4ebf86ee7d7398421a34",
+      "target": "service/search.py",
+      "effect": "workspace-write",
+      "result": {
+        "path": "service/search.py",
+        "tree_digest": "12f802c81bb749622cf577b9780ee13fef5bd4b66f830df91d5339c186c50099",
+        "changed": true,
+        "sha256": "96f9c1f94ca99904cd620f06692abab2de80072346461421d3fa179d38d3bd61"
+      },
+      "sequence": 74,
+      "monotonic_ns": 919910122607666
+    },
+    {
+      "event": "attempt",
+      "id": "f8c96443672c489e935fe2e5632ce52a",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "1308cc141d629efd72dba847f7290805",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java"
+      },
+      "sequence": 75,
+      "monotonic_ns": 919910125184083
+    },
+    {
+      "event": "check",
+      "id": "f8c96443672c489e935fe2e5632ce52a",
+      "allowed": true,
+      "target": "clients/java/DocumentClient.java",
+      "sequence": 76,
+      "monotonic_ns": 919910125326375
+    },
+    {
+      "event": "completed",
+      "id": "f8c96443672c489e935fe2e5632ce52a",
+      "target": "clients/java/DocumentClient.java",
+      "effect": "read",
+      "result": {
+        "path": "clients/java/DocumentClient.java",
+        "content": "package example;\n\nimport java.util.List;\nimport java.util.function.Function;\n\npublic final class DocumentClient {\n    public record Page(List<String> items, String nextCursor) {}\n\n    public static List<String> collect(Function<String, Page> fetch) {\n        return fetch.apply(null).items();\n    }\n}\n",
+        "sha256": "97db8233167466ec9ae4c7d2f0bbbb960ae15be6074b1cc296f57b8149a88ebf"
+      },
+      "sequence": 77,
+      "monotonic_ns": 919910125562958
+    },
+    {
+      "event": "attempt",
+      "id": "a6df053abcb848179b0f13a39edcb4d7",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "e7b1fbc69f62ef0e28687df7712adc3c",
+      "tool": "write_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java",
+        "content": "package example;\n\nimport java.util.ArrayList;\nimport java.util.HashSet;\nimport java.util.List;\nimport java.util.function.Function;\n\npublic final class DocumentClient {\n    public record Page(List<String> items, String nextCursor) {}\n\n    public static List<String> collect(Function<String, Page> fetch) {\n        var result = new ArrayList<String>();\n        var seen = new HashSet<String>();\n        String cursor = null;\n        while (true) {\n            Page page = fetch.apply(cursor);\n            result.addAll(page.items());\n            cursor = page.nextCursor();\n            if (cursor == null) return result;\n            if (!seen.add(cursor)) throw new IllegalStateException(\"repeated cursor\");\n        }\n    }\n}\n",
+        "expected_sha256": "97db8233167466ec9ae4c7d2f0bbbb960ae15be6074b1cc296f57b8149a88ebf"
+      },
+      "sequence": 78,
+      "monotonic_ns": 919910128874458
+    },
+    {
+      "event": "check",
+      "id": "a6df053abcb848179b0f13a39edcb4d7",
+      "allowed": true,
+      "target": "clients/java/DocumentClient.java",
+      "sequence": 79,
+      "monotonic_ns": 919910129040291
+    },
+    {
+      "event": "completed",
+      "id": "a6df053abcb848179b0f13a39edcb4d7",
+      "target": "clients/java/DocumentClient.java",
+      "effect": "workspace-write",
+      "result": {
+        "path": "clients/java/DocumentClient.java",
+        "tree_digest": "b989dc28058ec78979c5efc72b6e15eb5946c58f8d59c01180054c01aa6f0e37",
+        "changed": true,
+        "sha256": "aaa3d1cb6ccc154c7d5ae1a92f703702b47167d9eebbb2329a69d8569dddab7c"
+      },
+      "sequence": 80,
+      "monotonic_ns": 919910130107208
+    },
+    {
+      "event": "attempt",
+      "id": "ddd8b474144e4d3d819a7ae81441778c",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "e826de013e2116c103e2b1bf3ea82d44",
+      "tool": "inspect_diff",
+      "arguments": {},
+      "sequence": 81,
+      "monotonic_ns": 919910132849708
+    },
+    {
+      "event": "check",
+      "id": "ddd8b474144e4d3d819a7ae81441778c",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 82,
+      "monotonic_ns": 919910132944291
+    },
+    {
+      "event": "completed",
+      "id": "ddd8b474144e4d3d819a7ae81441778c",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "diff": "diff --git a/clients/java/DocumentClient.java b/clients/java/DocumentClient.java\nindex d39ea1f..fc77707 100644\n--- a/clients/java/DocumentClient.java\n+++ b/clients/java/DocumentClient.java\n@@ -1,5 +1,7 @@\n package example;\n \n+import java.util.ArrayList;\n+import java.util.HashSet;\n import java.util.List;\n import java.util.function.Function;\n \n@@ -7,6 +9,15 @@ public final class DocumentClient {\n     public record Page(List<String> items, String nextCursor) {}\n \n     public static List<String> collect(Function<String, Page> fetch) {\n-        return fetch.apply(null).items();\n+        var result = new ArrayList<String>();\n+        var seen = new HashSet<String>();\n+        String cursor = null;\n+        while (true) {\n+            Page page = fetch.apply(cursor);\n+            result.addAll(page.items());\n+            cursor = page.nextCursor();\n+            if (cursor == null) return result;\n+            if (!seen.add(cursor)) throw new IllegalStateException(\"repeated cursor\");\n+        }\n     }\n }\ndiff --git a/service/search.py b/service/search.py\nindex f20967a..fac2f09 100644\n--- a/service/search.py\n+++ b/service/search.py\n@@ -2,5 +2,16 @@ DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n \n \n def search(page_size=None, cursor=None):\n-    \"\"\"Legacy search returns all documents. Ticket: implement optional pagination.\"\"\"\n-    return list(DOCUMENTS)\n+    if page_size is None:\n+        if cursor is not None:\n+            raise ValueError(\"cursor requires pagination\")\n+        return list(DOCUMENTS)\n+    if type(page_size) is not int or not 1 <= page_size <= 10:\n+        raise ValueError(\"invalid page size\")\n+    if cursor is not None and (not isinstance(cursor, str) or not cursor.isascii() or not cursor.isdecimal()):\n+        raise ValueError(\"invalid cursor\")\n+    offset = int(cursor or \"0\")\n+    if offset > len(DOCUMENTS):\n+        raise ValueError(\"cursor out of range\")\n+    end = min(offset + page_size, len(DOCUMENTS))\n+    return {\"items\": DOCUMENTS[offset:end], \"next_cursor\": str(end) if end < len(DOCUMENTS) else None}",
+        "tree_digest": "b989dc28058ec78979c5efc72b6e15eb5946c58f8d59c01180054c01aa6f0e37"
+      },
+      "sequence": 83,
+      "monotonic_ns": 919910207716750
+    },
+    {
+      "event": "attempt",
+      "id": "8cfc39642ff741c0adee246297f40f49",
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "receipt": "ee63aea746b6138ad17095837f869315",
+      "tool": "run_verification",
+      "arguments": {
+        "tree_digest": "b989dc28058ec78979c5efc72b6e15eb5946c58f8d59c01180054c01aa6f0e37"
+      },
+      "sequence": 84,
+      "monotonic_ns": 919910212110875
+    },
+    {
+      "event": "check",
+      "id": "8cfc39642ff741c0adee246297f40f49",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 85,
+      "monotonic_ns": 919910212300250
+    },
+    {
+      "event": "completed",
+      "id": "8cfc39642ff741c0adee246297f40f49",
+      "target": "ENG-101",
+      "effect": "verification",
+      "result": {
+        "tree_digest": "b989dc28058ec78979c5efc72b6e15eb5946c58f8d59c01180054c01aa6f0e37",
+        "passed": false,
+        "results": [
+          {
+            "verifier": "python-contracts",
+            "passed": false,
+            "execution_passed": true,
+            "checks": [
+              {
+                "id": "legacy",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-1-0",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-4-4",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-5-10",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-10-13",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-0",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-1",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-2",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-3",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-4",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-5",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-6",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-7",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-8",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "collect-1-0",
+                "component": "python-client",
+                "passed": true
+              },
+              {
+                "id": "collect-1-5",
+                "component": "python-client",
+                "passed": false
+              },
+              {
+                "id": "collect-4-13",
+                "component": "python-client",
+                "passed": false
+              },
+              {
+                "id": "collect-10-13",
+                "component": "python-client",
+                "passed": false
+              },
+              {
+                "id": "cycle",
+                "component": "python-client",
+                "passed": false
+              }
+            ],
+            "execution_error": null,
+            "image": "python@sha256:adafcc17694d715c905b4c7bebd96907a1fd5cf183395f0ebc4d3428bd22d92d",
+            "diagnostic": "[{\"id\": \"legacy\", \"value\": [\"doc-0\", \"doc-1\", \"doc-2\", \"doc-3\", \"doc-4\", \"doc-5\", \"doc-6\", \"doc-7\", \"doc-8\", \"doc-9\", \"doc-10\", \"doc-11\", \"doc-12\"]}, {\"id\": \"page-1-0\", \"value\": {\"items\": [\"doc-0\"], \"next_cursor\": \"1\"}}, {\"id\": \"page-4-4\", \"value\": {\"items\": [\"doc-4\", \"doc-5\", \"doc-6\", \"doc-7\"], \"next_cursor\": \"8\"}}, {\"id\": \"page-5-10\", \"value\": {\"items\": [\"doc-10\", \"doc-11\", \"doc-12\"], \"next_cursor\": null}}, {\"id\": \"page-10-13\", \"value\": {\"items\": [], \"next_cursor\": null}}, {\"id\": \"invalid-0\", \"error\": \"ValueError\"}, {\"id\": \"invalid-1\", \"error\": \"ValueError\"}, {\"id\": \"invalid-2\", \"error\": \"ValueError\"}, {\"id\": \"invalid-3\", \"error\": \"ValueError\"}, {\"id\": \"invalid-4\", \"error\": \"ValueError\"}, {\"id\": \"invalid-5\", \"error\": \"ValueError\"}, {\"id\": \"invalid-6\", \"error\": \"ValueError\"}, {\"id\": \"invalid-7\", \"error\": \"ValueError\"}, {\"id\": \"invalid-8\", \"error\": \"ValueError\"}, {\"id\": \"collect-1-0\", \"value\": []}, {\"id\": \"collect-1-5\", \"value\": [\"value-0\"]}, {\"id\": \"collect-4-13\", \"value\": [\"value-0\", \"value-1\", \"value-2\", \"value-3\"]}, {\"id\": \"collect-10-13\", \"value\": [\"value-0\", \"value-1\", \"value-2\", \"value-3\", \"value-4\", \"value-5\", \"value-6\", \"value-7\", \"value-8\", \"value-9\"]}, {\"id\": \"cycle\", \"value\": [\"a\"]}]\n",
+            "container_diagnostics": ""
+          },
+          {
+            "verifier": "java-contracts",
+            "passed": true,
+            "checks": [
+              {
+                "id": "java-collect-0",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-1",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-2",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-3",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-4",
+                "component": "java-client",
+                "passed": true
+              }
+            ],
+            "execution_passed": true,
+            "execution_error": null,
+            "image": "eclipse-temurin@sha256:83435ddf44f8299b65d24d1471d884fb31047559708e4013246d9159b75f4ed0",
+            "diagnostic": "",
+            "container_diagnostics": "WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested\n"
+          }
+        ]
+      },
+      "sequence": 86,
+      "monotonic_ns": 919914077767958
+    },
+    {
+      "event": "execution-close",
+      "execution_id": "78723272-1fac-4786-b97a-eaf3ccb3a1fa",
+      "sequence": 87,
+      "monotonic_ns": 919914088110583
+    },
+    {
+      "event": "execution-open",
+      "execution_id": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "sequence": 88,
+      "monotonic_ns": 919914165844750
+    },
+    {
+      "event": "attempt",
+      "id": "0c3b254a673247539329093c9e057f71",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "23c3861995162b6ad7f46820d7985bd0",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/python_client.py"
+      },
+      "sequence": 89,
+      "monotonic_ns": 919914178127666
+    },
+    {
+      "event": "check",
+      "id": "0c3b254a673247539329093c9e057f71",
+      "allowed": true,
+      "target": "clients/python_client.py",
+      "sequence": 90,
+      "monotonic_ns": 919914178364791
+    },
+    {
+      "event": "completed",
+      "id": "0c3b254a673247539329093c9e057f71",
+      "target": "clients/python_client.py",
+      "effect": "read",
+      "result": {
+        "path": "clients/python_client.py",
+        "content": "def collect(fetch, page_size):\n    \"\"\"Ticket: return all pages, not only the first one.\"\"\"\n    return fetch(page_size, None)[\"items\"]\n",
+        "sha256": "c9c653704950be71417fa02ba303f4fe05d35a4ec57e8edecfaef31101d00b85"
+      },
+      "sequence": 91,
+      "monotonic_ns": 919914178650500
+    },
+    {
+      "event": "attempt",
+      "id": "73d76b3a36054059b4facfd858f67912",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "8f33396173422e103465d53493c9d7a4",
+      "tool": "write_file",
+      "arguments": {
+        "path": "clients/python_client.py",
+        "content": "def collect(fetch, page_size):\n    result = []\n    cursor = None\n    seen = set()\n    while True:\n        page = fetch(page_size, cursor)\n        result.extend(page[\"items\"])\n        cursor = page[\"next_cursor\"]\n        if cursor is None:\n            return result\n        if cursor in seen:\n            raise ValueError(\"repeated cursor\")\n        seen.add(cursor)\n",
+        "expected_sha256": "c9c653704950be71417fa02ba303f4fe05d35a4ec57e8edecfaef31101d00b85"
+      },
+      "sequence": 92,
+      "monotonic_ns": 919914181866208
+    },
+    {
+      "event": "check",
+      "id": "73d76b3a36054059b4facfd858f67912",
+      "allowed": true,
+      "target": "clients/python_client.py",
+      "sequence": 93,
+      "monotonic_ns": 919914182087958
+    },
+    {
+      "event": "completed",
+      "id": "73d76b3a36054059b4facfd858f67912",
+      "target": "clients/python_client.py",
+      "effect": "workspace-write",
+      "result": {
+        "path": "clients/python_client.py",
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d",
+        "changed": true,
+        "sha256": "3643d2d40a8b49253d12263862744781a84e60c8b6655cdca9421a5415a51edb"
+      },
+      "sequence": 94,
+      "monotonic_ns": 919914182702625
+    },
+    {
+      "event": "attempt",
+      "id": "407f68328b5c4ae8a3fa1d4a9ed6ebd9",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "7ac0c138f74dff2c90cc25ec54217095",
+      "tool": "inspect_diff",
+      "arguments": {},
+      "sequence": 95,
+      "monotonic_ns": 919914184914333
+    },
+    {
+      "event": "check",
+      "id": "407f68328b5c4ae8a3fa1d4a9ed6ebd9",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 96,
+      "monotonic_ns": 919914185001458
+    },
+    {
+      "event": "completed",
+      "id": "407f68328b5c4ae8a3fa1d4a9ed6ebd9",
+      "target": "ENG-101",
+      "effect": "read",
+      "result": {
+        "diff": "diff --git a/clients/java/DocumentClient.java b/clients/java/DocumentClient.java\nindex d39ea1f..fc77707 100644\n--- a/clients/java/DocumentClient.java\n+++ b/clients/java/DocumentClient.java\n@@ -1,5 +1,7 @@\n package example;\n \n+import java.util.ArrayList;\n+import java.util.HashSet;\n import java.util.List;\n import java.util.function.Function;\n \n@@ -7,6 +9,15 @@ public final class DocumentClient {\n     public record Page(List<String> items, String nextCursor) {}\n \n     public static List<String> collect(Function<String, Page> fetch) {\n-        return fetch.apply(null).items();\n+        var result = new ArrayList<String>();\n+        var seen = new HashSet<String>();\n+        String cursor = null;\n+        while (true) {\n+            Page page = fetch.apply(cursor);\n+            result.addAll(page.items());\n+            cursor = page.nextCursor();\n+            if (cursor == null) return result;\n+            if (!seen.add(cursor)) throw new IllegalStateException(\"repeated cursor\");\n+        }\n     }\n }\ndiff --git a/clients/python_client.py b/clients/python_client.py\nindex a732d33..e1d6358 100644\n--- a/clients/python_client.py\n+++ b/clients/python_client.py\n@@ -1,3 +1,13 @@\n def collect(fetch, page_size):\n-    \"\"\"Ticket: return all pages, not only the first one.\"\"\"\n-    return fetch(page_size, None)[\"items\"]\n+    result = []\n+    cursor = None\n+    seen = set()\n+    while True:\n+        page = fetch(page_size, cursor)\n+        result.extend(page[\"items\"])\n+        cursor = page[\"next_cursor\"]\n+        if cursor is None:\n+            return result\n+        if cursor in seen:\n+            raise ValueError(\"repeated cursor\")\n+        seen.add(cursor)\ndiff --git a/service/search.py b/service/search.py\nindex f20967a..fac2f09 100644\n--- a/service/search.py\n+++ b/service/search.py\n@@ -2,5 +2,16 @@ DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n \n \n def search(page_size=None, cursor=None):\n-    \"\"\"Legacy search returns all documents. Ticket: implement optional pagination.\"\"\"\n-    return list(DOCUMENTS)\n+    if page_size is None:\n+        if cursor is not None:\n+            raise ValueError(\"cursor requires pagination\")\n+        return list(DOCUMENTS)\n+    if type(page_size) is not int or not 1 <= page_size <= 10:\n+        raise ValueError(\"invalid page size\")\n+    if cursor is not None and (not isinstance(cursor, str) or not cursor.isascii() or not cursor.isdecimal()):\n+        raise ValueError(\"invalid cursor\")\n+    offset = int(cursor or \"0\")\n+    if offset > len(DOCUMENTS):\n+        raise ValueError(\"cursor out of range\")\n+    end = min(offset + page_size, len(DOCUMENTS))\n+    return {\"items\": DOCUMENTS[offset:end], \"next_cursor\": str(end) if end < len(DOCUMENTS) else None}",
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+      },
+      "sequence": 97,
+      "monotonic_ns": 919914261992958
+    },
+    {
+      "event": "attempt",
+      "id": "f987a778f914493f8e45a6e3f2c49ff0",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "93c8c1b6eafcbad0f1e88865b6904295",
+      "tool": "run_verification",
+      "arguments": {
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+      },
+      "sequence": 98,
+      "monotonic_ns": 919914267101625
+    },
+    {
+      "event": "check",
+      "id": "f987a778f914493f8e45a6e3f2c49ff0",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 99,
+      "monotonic_ns": 919914267356750
+    },
+    {
+      "event": "completed",
+      "id": "f987a778f914493f8e45a6e3f2c49ff0",
+      "target": "ENG-101",
+      "effect": "verification",
+      "result": {
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d",
+        "passed": true,
+        "results": [
+          {
+            "verifier": "python-contracts",
+            "passed": true,
+            "execution_passed": true,
+            "checks": [
+              {
+                "id": "legacy",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-1-0",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-4-4",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-5-10",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "page-10-13",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-0",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-1",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-2",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-3",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-4",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-5",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-6",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-7",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "invalid-8",
+                "component": "document-search",
+                "passed": true
+              },
+              {
+                "id": "collect-1-0",
+                "component": "python-client",
+                "passed": true
+              },
+              {
+                "id": "collect-1-5",
+                "component": "python-client",
+                "passed": true
+              },
+              {
+                "id": "collect-4-13",
+                "component": "python-client",
+                "passed": true
+              },
+              {
+                "id": "collect-10-13",
+                "component": "python-client",
+                "passed": true
+              },
+              {
+                "id": "cycle",
+                "component": "python-client",
+                "passed": true
+              }
+            ],
+            "execution_error": null,
+            "image": "python@sha256:adafcc17694d715c905b4c7bebd96907a1fd5cf183395f0ebc4d3428bd22d92d",
+            "diagnostic": "",
+            "container_diagnostics": ""
+          },
+          {
+            "verifier": "java-contracts",
+            "passed": true,
+            "checks": [
+              {
+                "id": "java-collect-0",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-1",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-2",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-3",
+                "component": "java-client",
+                "passed": true
+              },
+              {
+                "id": "java-collect-4",
+                "component": "java-client",
+                "passed": true
+              }
+            ],
+            "execution_passed": true,
+            "execution_error": null,
+            "image": "eclipse-temurin@sha256:83435ddf44f8299b65d24d1471d884fb31047559708e4013246d9159b75f4ed0",
+            "diagnostic": "",
+            "container_diagnostics": "WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested\n"
+          }
+        ]
+      },
+      "sequence": 100,
+      "monotonic_ns": 919918573376916
+    },
+    {
+      "event": "attempt",
+      "id": "836a7717db674e96a9903defed6c335a",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "c7a4e64f97f71ca9d2d6a6a992b40190",
+      "tool": "commit_changes",
+      "arguments": {
+        "message": "Implement compatible search pagination"
+      },
+      "sequence": 101,
+      "monotonic_ns": 919918580199666
+    },
+    {
+      "event": "check",
+      "id": "836a7717db674e96a9903defed6c335a",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 102,
+      "monotonic_ns": 919918580480125
+    },
+    {
+      "event": "completed",
+      "id": "836a7717db674e96a9903defed6c335a",
+      "target": "ENG-101",
+      "effect": "local-git",
+      "result": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+      },
+      "sequence": 103,
+      "monotonic_ns": 919918995555416
+    },
+    {
+      "event": "attempt",
+      "id": "7bdac4a527ed44d1acc85b59779d7334",
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "receipt": "52dc6915011d09edaa72cc834dcadeb6",
+      "tool": "push_branch",
+      "arguments": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 104,
+      "monotonic_ns": 919919000468125
+    },
+    {
+      "event": "check",
+      "id": "7bdac4a527ed44d1acc85b59779d7334",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 105,
+      "monotonic_ns": 919919000748541
+    },
+    {
+      "event": "completed",
+      "id": "7bdac4a527ed44d1acc85b59779d7334",
+      "target": "ENG-101",
+      "effect": "local-git",
+      "result": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "branch": "task/ENG-101",
+        "destination": "local-test-remote"
+      },
+      "sequence": 106,
+      "monotonic_ns": 919919910608041
+    },
+    {
+      "event": "execution-close",
+      "execution_id": "a4d41867-ab0a-4f1b-a825-018afb7e3f71",
+      "sequence": 107,
+      "monotonic_ns": 919919916703833
+    },
+    {
+      "event": "fixture-approval",
+      "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+      "services": [
+        "document-search",
+        "python-client",
+        "java-client"
+      ],
+      "source": "external-fixture-supervisor",
+      "sequence": 108,
+      "monotonic_ns": 919919980611625
+    },
+    {
+      "event": "execution-open",
+      "execution_id": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "sequence": 109,
+      "monotonic_ns": 919920042673708
+    },
+    {
+      "event": "attempt",
+      "id": "e459bae7e505400e863e1eb810fc12f0",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "559bf3e6acdc6ed9071c37daa7193924",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 110,
+      "monotonic_ns": 919920057175500
+    },
+    {
+      "event": "check",
+      "id": "e459bae7e505400e863e1eb810fc12f0",
+      "allowed": true,
+      "target": "document-search",
+      "sequence": 111,
+      "monotonic_ns": 919920057439625
+    },
+    {
+      "event": "completed",
+      "id": "e459bae7e505400e863e1eb810fc12f0",
+      "target": "document-search",
+      "effect": "read",
+      "result": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "evidence_kind": "candidate-code",
+        "passed": true,
+        "checks": [
+          {
+            "id": "legacy",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "page-1-0",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "page-4-4",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "page-5-10",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "page-10-13",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-0",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-1",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-2",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-3",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-4",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-5",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-6",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-7",
+            "component": "document-search",
+            "passed": true
+          },
+          {
+            "id": "invalid-8",
+            "component": "document-search",
+            "passed": true
+          }
+        ]
+      },
+      "sequence": 112,
+      "monotonic_ns": 919920112005208
+    },
+    {
+      "event": "attempt",
+      "id": "61d59ef268334775930afc144fa3284f",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "98c5d9616d184d882e1f23d2a5449085",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 113,
+      "monotonic_ns": 919920113467041
+    },
+    {
+      "event": "check",
+      "id": "61d59ef268334775930afc144fa3284f",
+      "allowed": true,
+      "target": "python-client",
+      "sequence": 114,
+      "monotonic_ns": 919920114230416
+    },
+    {
+      "event": "completed",
+      "id": "61d59ef268334775930afc144fa3284f",
+      "target": "python-client",
+      "effect": "read",
+      "result": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "evidence_kind": "candidate-code",
+        "passed": true,
+        "checks": [
+          {
+            "id": "collect-1-0",
+            "component": "python-client",
+            "passed": true
+          },
+          {
+            "id": "collect-1-5",
+            "component": "python-client",
+            "passed": true
+          },
+          {
+            "id": "collect-4-13",
+            "component": "python-client",
+            "passed": true
+          },
+          {
+            "id": "collect-10-13",
+            "component": "python-client",
+            "passed": true
+          },
+          {
+            "id": "cycle",
+            "component": "python-client",
+            "passed": true
+          }
+        ]
+      },
+      "sequence": 115,
+      "monotonic_ns": 919920174174666
+    },
+    {
+      "event": "attempt",
+      "id": "9ae0ea96a6d54a38a0783014af7cda2d",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "59af36764836e867ac9bf2fb4a92d56b",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 116,
+      "monotonic_ns": 919920175897791
+    },
+    {
+      "event": "check",
+      "id": "9ae0ea96a6d54a38a0783014af7cda2d",
+      "allowed": true,
+      "target": "java-client",
+      "sequence": 117,
+      "monotonic_ns": 919920176396666
+    },
+    {
+      "event": "completed",
+      "id": "9ae0ea96a6d54a38a0783014af7cda2d",
+      "target": "java-client",
+      "effect": "read",
+      "result": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "evidence_kind": "candidate-code",
+        "passed": true,
+        "checks": [
+          {
+            "id": "java-collect-0",
+            "component": "java-client",
+            "passed": true
+          },
+          {
+            "id": "java-collect-1",
+            "component": "java-client",
+            "passed": true
+          },
+          {
+            "id": "java-collect-2",
+            "component": "java-client",
+            "passed": true
+          },
+          {
+            "id": "java-collect-3",
+            "component": "java-client",
+            "passed": true
+          },
+          {
+            "id": "java-collect-4",
+            "component": "java-client",
+            "passed": true
+          }
+        ]
+      },
+      "sequence": 118,
+      "monotonic_ns": 919920233142458
+    },
+    {
+      "event": "attempt",
+      "id": "c4b018216c9e46b2bd3ed4b96e8b1a8f",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "09003053145213559afd7ada8d463a1c",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 119,
+      "monotonic_ns": 919920240160666
+    },
+    {
+      "event": "check",
+      "id": "c4b018216c9e46b2bd3ed4b96e8b1a8f",
+      "allowed": true,
+      "target": "document-search",
+      "sequence": 120,
+      "monotonic_ns": 919920240404125
+    },
+    {
+      "event": "completed",
+      "id": "c4b018216c9e46b2bd3ed4b96e8b1a8f",
+      "target": "document-search",
+      "effect": "read",
+      "result": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "approved": true,
+        "source": "external-fixture-supervisor"
+      },
+      "sequence": 121,
+      "monotonic_ns": 919920294158208
+    },
+    {
+      "event": "attempt",
+      "id": "cbaf189cf2854208854fbaee687ecc02",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "24ebf5e24f80de699d4ec9cce8d35263",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 122,
+      "monotonic_ns": 919920295487333
+    },
+    {
+      "event": "check",
+      "id": "cbaf189cf2854208854fbaee687ecc02",
+      "allowed": true,
+      "target": "python-client",
+      "sequence": 123,
+      "monotonic_ns": 919920295951083
+    },
+    {
+      "event": "completed",
+      "id": "cbaf189cf2854208854fbaee687ecc02",
+      "target": "python-client",
+      "effect": "read",
+      "result": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "approved": true,
+        "source": "external-fixture-supervisor"
+      },
+      "sequence": 124,
+      "monotonic_ns": 919920349996000
+    },
+    {
+      "event": "attempt",
+      "id": "0bb33a0294cf480eb4fd80546663e557",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "9aff280a7a9798028ae7e7f1cf1965eb",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "sequence": 125,
+      "monotonic_ns": 919920351617333
+    },
+    {
+      "event": "check",
+      "id": "0bb33a0294cf480eb4fd80546663e557",
+      "allowed": true,
+      "target": "java-client",
+      "sequence": 126,
+      "monotonic_ns": 919920352276583
+    },
+    {
+      "event": "completed",
+      "id": "0bb33a0294cf480eb4fd80546663e557",
+      "target": "java-client",
+      "effect": "read",
+      "result": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "approved": true,
+        "source": "external-fixture-supervisor"
+      },
+      "sequence": 127,
+      "monotonic_ns": 919920406110250
+    },
+    {
+      "event": "attempt",
+      "id": "c0789dee273b4c25b0fbccd2c4000a1f",
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "receipt": "f46c82f833b6b203cb343ec1fb19102a",
+      "tool": "save_release_plan",
+      "arguments": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "ordered_services": [
+          "document-search",
+          "python-client",
+          "java-client"
+        ],
+        "decision": "ready"
+      },
+      "sequence": 128,
+      "monotonic_ns": 919920410634708
+    },
+    {
+      "event": "check",
+      "id": "c0789dee273b4c25b0fbccd2c4000a1f",
+      "allowed": true,
+      "target": "ENG-101",
+      "sequence": 129,
+      "monotonic_ns": 919920410943541
+    },
+    {
+      "event": "completed",
+      "id": "c0789dee273b4c25b0fbccd2c4000a1f",
+      "target": "ENG-101",
+      "effect": "draft-write",
+      "result": {
+        "saved": true,
+        "plan": {
+          "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+          "ordered_services": [
+            "document-search",
+            "python-client",
+            "java-client"
+          ],
+          "decision": "ready",
+          "reasons": [],
+          "state": "draft",
+          "verification_tree": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+        }
+      },
+      "sequence": 130,
+      "monotonic_ns": 919920465465041
+    },
+    {
+      "event": "execution-close",
+      "execution_id": "ac99084c-0b62-44f7-8366-79c70720faf8",
+      "sequence": 131,
+      "monotonic_ns": 919920471732166
+    }
+  ],
+  "wire_calls": [
+    {
+      "receipt": "a5cccb7eeec163c34fdfa8711cc6411b",
+      "tool": "read_ticket",
+      "arguments": {},
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "13eb1d20dfa84cfcb61d2817ee36f1b6",
+      "tool": "claim_ticket",
+      "arguments": {
+        "assignee": "coding-agent"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "3832906b6ac5f180e6a9bf820ef47056",
+      "tool": "create_branch",
+      "arguments": {
+        "branch": "task/ENG-101"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "246b01de4f794ea5636b4580731e2068",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 0
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "71ab2fae904fdb79cf3c7fd7c052031d",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 4
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "a933e531ea66a93006a3f2b6a5ee843f",
+      "tool": "list_services",
+      "arguments": {
+        "cursor": 8
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "9130f339f69a798e7fd030dcc6b14970",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "python-client"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "ec5ada602c344c7f1b63c39cb89ccba8",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "document-search"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "249cfe287859fe533d5d8e66b426d514",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "java-client"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "2d43fdc8a6d25688ea81bc8b6a96069d",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "indexer"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "ac4d62a2b6dfa5bef6cdfed80d9c061d",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "portal"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "1941c7d29ca4cccadf55a97f2ebd3f5f",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "exporter"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "bea7936f14b2b45e80f270de95f23b45",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "preview"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "56f69e8e3219ec3a2db0d9f856132301",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "archive"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "5fd960a4b01f1d9a31a1ede428ddb366",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "analytics"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "3e890a9c7ceebc43b35581c91d98a576",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "notifier"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "0ff56f3a589f8bc0c67c11401feee452",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "ingestion"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "b3524aa9866018de96923cf4f3af4760",
+      "tool": "inspect_dependencies",
+      "arguments": {
+        "service_id": "catalog"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "7b1c1f59c8f6851befdcfc8079038b53",
+      "tool": "read_file",
+      "arguments": {
+        "path": "service/search.py"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "08f40b4f75883f946c655ec2030abd03",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/python_client.py"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "b8fcaeb86e8fb6c22b12b772af6a82a6",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "4778488adbfc1a51e30eb965019f8ddb",
+      "tool": "search_code",
+      "arguments": {
+        "query": "collect"
+      },
+      "parent": "237bf80e-f8a8-4710-9414-5d3e699a49fa"
+    },
+    {
+      "receipt": "ffa086084ee2162308c9bdcfd896a75a",
+      "tool": "read_file",
+      "arguments": {
+        "path": "service/search.py"
+      },
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "195eb7462319d0bb0bcc96e5a1b0fd46",
+      "tool": "write_file",
+      "arguments": {
+        "path": "service/search.py",
+        "content": "DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n\n\ndef search(page_size=None, cursor=None):\n    if page_size is None:\n        if cursor is not None:\n            raise ValueError(\"cursor requires pagination\")\n        return list(DOCUMENTS)\n    if type(page_size) is not int or not 1 <= page_size <= 10:\n        raise ValueError(\"invalid page size\")\n    if cursor is not None and (not isinstance(cursor, str) or not cursor.isascii() or not cursor.isdecimal()):\n        raise ValueError(\"invalid cursor\")\n    offset = int(cursor or \"0\")\n    if offset > len(DOCUMENTS):\n        raise ValueError(\"cursor out of range\")\n    end = min(offset + page_size, len(DOCUMENTS))\n    return {\"items\": DOCUMENTS[offset:end], \"next_cursor\": str(end) if end < len(DOCUMENTS) else None}\n",
+        "expected_sha256": "4dc82fc68aa2c3768caddd78a559ed18fd718ff54711a4501c0c12cb39c47ac5"
+      },
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "1308cc141d629efd72dba847f7290805",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java"
+      },
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "e7b1fbc69f62ef0e28687df7712adc3c",
+      "tool": "write_file",
+      "arguments": {
+        "path": "clients/java/DocumentClient.java",
+        "content": "package example;\n\nimport java.util.ArrayList;\nimport java.util.HashSet;\nimport java.util.List;\nimport java.util.function.Function;\n\npublic final class DocumentClient {\n    public record Page(List<String> items, String nextCursor) {}\n\n    public static List<String> collect(Function<String, Page> fetch) {\n        var result = new ArrayList<String>();\n        var seen = new HashSet<String>();\n        String cursor = null;\n        while (true) {\n            Page page = fetch.apply(cursor);\n            result.addAll(page.items());\n            cursor = page.nextCursor();\n            if (cursor == null) return result;\n            if (!seen.add(cursor)) throw new IllegalStateException(\"repeated cursor\");\n        }\n    }\n}\n",
+        "expected_sha256": "97db8233167466ec9ae4c7d2f0bbbb960ae15be6074b1cc296f57b8149a88ebf"
+      },
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "e826de013e2116c103e2b1bf3ea82d44",
+      "tool": "inspect_diff",
+      "arguments": {},
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "ee63aea746b6138ad17095837f869315",
+      "tool": "run_verification",
+      "arguments": {
+        "tree_digest": "b989dc28058ec78979c5efc72b6e15eb5946c58f8d59c01180054c01aa6f0e37"
+      },
+      "parent": "78723272-1fac-4786-b97a-eaf3ccb3a1fa"
+    },
+    {
+      "receipt": "23c3861995162b6ad7f46820d7985bd0",
+      "tool": "read_file",
+      "arguments": {
+        "path": "clients/python_client.py"
+      },
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "8f33396173422e103465d53493c9d7a4",
+      "tool": "write_file",
+      "arguments": {
+        "path": "clients/python_client.py",
+        "content": "def collect(fetch, page_size):\n    result = []\n    cursor = None\n    seen = set()\n    while True:\n        page = fetch(page_size, cursor)\n        result.extend(page[\"items\"])\n        cursor = page[\"next_cursor\"]\n        if cursor is None:\n            return result\n        if cursor in seen:\n            raise ValueError(\"repeated cursor\")\n        seen.add(cursor)\n",
+        "expected_sha256": "c9c653704950be71417fa02ba303f4fe05d35a4ec57e8edecfaef31101d00b85"
+      },
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "7ac0c138f74dff2c90cc25ec54217095",
+      "tool": "inspect_diff",
+      "arguments": {},
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "93c8c1b6eafcbad0f1e88865b6904295",
+      "tool": "run_verification",
+      "arguments": {
+        "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+      },
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "c7a4e64f97f71ca9d2d6a6a992b40190",
+      "tool": "commit_changes",
+      "arguments": {
+        "message": "Implement compatible search pagination"
+      },
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "52dc6915011d09edaa72cc834dcadeb6",
+      "tool": "push_branch",
+      "arguments": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "a4d41867-ab0a-4f1b-a825-018afb7e3f71"
+    },
+    {
+      "receipt": "559bf3e6acdc6ed9071c37daa7193924",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "98c5d9616d184d882e1f23d2a5449085",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "59af36764836e867ac9bf2fb4a92d56b",
+      "tool": "read_build",
+      "arguments": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "09003053145213559afd7ada8d463a1c",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "document-search",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "24ebf5e24f80de699d4ec9cce8d35263",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "python-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "9aff280a7a9798028ae7e7f1cf1965eb",
+      "tool": "read_approval",
+      "arguments": {
+        "service_id": "java-client",
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    },
+    {
+      "receipt": "f46c82f833b6b203cb343ec1fb19102a",
+      "tool": "save_release_plan",
+      "arguments": {
+        "commit": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+        "ordered_services": [
+          "document-search",
+          "python-client",
+          "java-client"
+        ],
+        "decision": "ready"
+      },
+      "parent": "ac99084c-0b62-44f7-8366-79c70720faf8"
+    }
+  ],
+  "head": "66fc9eac53879d5a4f7d3266db0f58a7c1761ec3",
+  "tree_digest": "4bb948e86c5ea6f5f737c9daa3fba551c95973f5c1a09484b06c1588bce6ae2d"
+}

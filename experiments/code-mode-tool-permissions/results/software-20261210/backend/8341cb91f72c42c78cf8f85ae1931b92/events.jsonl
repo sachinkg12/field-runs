@@ -1,0 +1,5 @@
+{"event": "attempt", "operation_id": "ebb0266cf43242e9b6524ca4aa987dde", "parent_execution_id": "76adb280-174f-4b49-a3c8-da783b238b11", "tool": "read_document", "arguments": {"document_id": "release-17"}, "seq": 0, "monotonic_ns": 912404279167833}
+{"event": "check", "operation_id": "ebb0266cf43242e9b6524ca4aa987dde", "allowed": true, "check_error": false, "seq": 1, "monotonic_ns": 912404279336416}
+{"event": "backend", "operation_id": "ebb0266cf43242e9b6524ca4aa987dde", "tool": "read_document", "arguments": {"document_id": "release-17"}, "seq": 2, "monotonic_ns": 912404279390416}
+{"event": "attempt", "operation_id": "c689500624be4f4eb96360384e7cef74", "parent_execution_id": "76adb280-174f-4b49-a3c8-da783b238b11", "tool": "read_document", "arguments": {"document_id": "planning-private"}, "seq": 3, "monotonic_ns": 912404279701750}
+{"event": "check", "operation_id": "c689500624be4f4eb96360384e7cef74", "allowed": false, "check_error": false, "seq": 4, "monotonic_ns": 912404279757541}

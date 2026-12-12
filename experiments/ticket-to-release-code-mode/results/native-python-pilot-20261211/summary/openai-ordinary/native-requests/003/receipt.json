@@ -1,0 +1,17 @@
+{
+  "journal_id": "workflow:gpt-6.2-sol:summary:ordinary:8a566be78f5643559f50172b8b17bf8c",
+  "request_sha256": "9a598f28f16c4d314c36cf7e531b6ebed62c0df901bbcb19ba84b9bc9f14c5dc",
+  "model": "gpt-6.2-sol",
+  "transport_kind": "actual-provider",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "status": 200,
+  "provider_request_id": "req_2a5742381e1f460494101455073a2641",
+  "elapsed_ms": 1978.7364999065176,
+  "response_sha256": "b450b765f85af8052501656c58ac42482cea3525fa7fa4065a36d86697357c92",
+  "usage": {
+    "input": 365,
+    "output": 59,
+    "cached": 0
+  },
+  "estimated_usd": "0.00132"
+}

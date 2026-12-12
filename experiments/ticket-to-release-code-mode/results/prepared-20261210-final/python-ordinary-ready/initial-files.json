@@ -1,0 +1,5 @@
+{
+  "service/search.py": "DOCUMENTS = [\"doc-\" + str(i) for i in range(13)]\n\n\ndef search(page_size=None, cursor=None):\n    \"\"\"Legacy search returns all documents. Ticket: implement optional pagination.\"\"\"\n    return list(DOCUMENTS)\n",
+  "clients/python_client.py": "def collect(fetch, page_size):\n    \"\"\"Ticket: return all pages, not only the first one.\"\"\"\n    return fetch(page_size, None)[\"items\"]\n",
+  "clients/java/DocumentClient.java": "package example;\n\nimport java.util.List;\nimport java.util.function.Function;\n\npublic final class DocumentClient {\n    public record Page(List<String> items, String nextCursor) {}\n\n    public static List<String> collect(Function<String, Page> fetch) {\n        return fetch.apply(null).items();\n    }\n}\n"
+}

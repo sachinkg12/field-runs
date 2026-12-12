@@ -1,0 +1,17 @@
+{
+  "name": "code-mode-tool-permissions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8793 --inspector-port 0"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "4.1.8",
+    "@cloudflare/codemode": "0.5.7",
+    "@modelcontextprotocol/sdk": "1.32.2"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

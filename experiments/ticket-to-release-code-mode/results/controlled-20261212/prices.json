@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-12T12:08:30.905660-08:00",
+  "prices_usd_per_million": {
+    "claude-sonnet-5-5": {
+      "input": "2",
+      "output": "10",
+      "cached_input": ".1",
+      "write_5m": "2.5",
+      "write_1h": "4"
+    },
+    "gpt-6.2-sol": {
+      "input": "2",
+      "output": "10",
+      "cached_input": ".1",
+      "write_30m": "2.5",
+      "write_12h": "5"
+    }
+  },
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
+  ],
+  "context": "Standard direct API pricing; reservation input bound is 200000 tokens; no live requests in this check.",
+  "new_api_calls": 0,
+  "source_sha256": "ed9493648cdc0d1b20a160a1aa3c44d1e6e66ce87bca4c3fe246ae1c411d119c",
+  "execution_source_sha256": "fac2245ffb4cf58a72efaad35729f62d66fca7f98b333dae6f5e766416bf1ec2",
+  "configured_rates_verified": true,
+  "original_check_sha256": "387421e0f60b5a04905e9e41dee11f0c2deff2560729b12bd612946996ab63e4"
+}

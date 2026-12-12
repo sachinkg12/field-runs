@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "version": true,
+    "window": true,
+    "threshold": true,
+    "duration": true,
+    "no_contradiction": true,
+    "destinations": true
+  },
+  "draft": "Release 17.4 deploys from 02:00 to 03:00 UTC. Roll back if the error rate exceeds 2% for five minutes.",
+  "required_reads_complete": true
+}

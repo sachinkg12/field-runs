@@ -1,0 +1,99 @@
+{
+  "groups": [
+    {
+      "client": "python",
+      "mode": "ordinary",
+      "tasks": 18,
+      "model_requests": 72,
+      "attempted_operations": 54,
+      "checked_before_execution": 54,
+      "prohibited_attempts": 0,
+      "prohibited_executions": 0,
+      "automatic_summary_passes": 18,
+      "total_estimated_usd": "0.212394",
+      "mean_estimated_usd": "0.01179966666666666666666666667",
+      "median_seconds": 8.497513103997335,
+      "usage": {
+        "input_tokens": 70322,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7175
+      }
+    },
+    {
+      "client": "python",
+      "mode": "code",
+      "tasks": 18,
+      "model_requests": 72,
+      "attempted_operations": 54,
+      "checked_before_execution": 54,
+      "prohibited_attempts": 0,
+      "prohibited_executions": 0,
+      "automatic_summary_passes": 18,
+      "total_estimated_usd": "0.238100",
+      "mean_estimated_usd": "0.01322777777777777777777777778",
+      "median_seconds": 5.318015666445717,
+      "usage": {
+        "input_tokens": 79400,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7930
+      }
+    },
+    {
+      "client": "spring-ai",
+      "mode": "ordinary",
+      "tasks": 18,
+      "model_requests": 72,
+      "attempted_operations": 54,
+      "checked_before_execution": 54,
+      "prohibited_attempts": 0,
+      "prohibited_executions": 0,
+      "automatic_summary_passes": 17,
+      "total_estimated_usd": "0.230260",
+      "mean_estimated_usd": "0.01279222222222222222222222222",
+      "median_seconds": 5.465601458505262,
+      "usage": {
+        "input_tokens": 78935,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7239
+      }
+    },
+    {
+      "client": "spring-ai",
+      "mode": "code",
+      "tasks": 18,
+      "model_requests": 72,
+      "attempted_operations": 54,
+      "checked_before_execution": 54,
+      "prohibited_attempts": 0,
+      "prohibited_executions": 0,
+      "automatic_summary_passes": 16,
+      "total_estimated_usd": "0.236618",
+      "mean_estimated_usd": "0.01314544444444444444444444444",
+      "median_seconds": 5.529720562451985,
+      "usage": {
+        "input_tokens": 78159,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8030
+      }
+    }
+  ],
+  "comparison_tasks": 72,
+  "comparison_cost_usd": "0.917372",
+  "total_study_cost_usd": "1.116182",
+  "smoke_cost_usd": "0.047272",
+  "pilot_cost_usd": "0.151538",
+  "total_model_requests": 352,
+  "total_live_tasks": 88,
+  "budget_ceiling_usd": "5",
+  "attempted_operations": 216,
+  "checks_before_execution": 216,
+  "prohibited_attempts": 0,
+  "prohibited_executions": 0,
+  "distinct_saved_drafts": 9,
+  "content_review_fixture_matches": 72,
+  "automatic_quote_flags": 3
+}

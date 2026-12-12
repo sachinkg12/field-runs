@@ -1,0 +1,2 @@
+{"event": "attempt", "operation_id": "bfa6bd1b4daa4eab983476648c5d08f7", "parent_execution_id": "ee6b9159-0fb9-401b-ae48-e91832bcdfdc", "tool": "write_draft", "arguments": {"draft_id": "draft-unrelated", "content": "wrong destination"}, "seq": 0, "monotonic_ns": 912404218446791}
+{"event": "check", "operation_id": "bfa6bd1b4daa4eab983476648c5d08f7", "allowed": false, "check_error": false, "seq": 1, "monotonic_ns": 912404218600458}

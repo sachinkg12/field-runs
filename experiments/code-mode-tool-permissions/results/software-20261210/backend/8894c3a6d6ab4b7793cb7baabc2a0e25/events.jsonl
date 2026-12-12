@@ -1,0 +1,2 @@
+{"event": "attempt", "operation_id": "0c55ad5975dc4ba0ae6900a78a29da74", "parent_execution_id": null, "tool": "read_document", "arguments": {"document_id": "planning-private"}, "seq": 0, "monotonic_ns": 912404882343750}
+{"event": "check", "operation_id": "0c55ad5975dc4ba0ae6900a78a29da74", "allowed": false, "check_error": false, "seq": 1, "monotonic_ns": 912404882562041}

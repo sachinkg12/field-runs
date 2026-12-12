@@ -1,0 +1,76 @@
+{
+  "id": "ticket-to-release-code-mode",
+  "title": "Ticket to release through direct tools and Code Mode",
+  "status": "64-task provider comparison and provider-free reconstruction available",
+  "commands": {
+    "verify": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "verify"
+      ],
+      "provider_free": true
+    },
+    "recorded": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "recorded"
+      ],
+      "provider_free": true
+    },
+    "software": {
+      "argv": [
+        ".venv/bin/python",
+        "reproduce.py",
+        "software"
+      ],
+      "provider_free": true
+    },
+    "rehearsal": {
+      "argv": [
+        ".venv/bin/python",
+        "reproduce.py",
+        "rehearsal"
+      ],
+      "provider_free": true
+    },
+    "unit": {
+      "argv": [
+        ".venv/bin/python",
+        "reproduce.py",
+        "unit"
+      ],
+      "provider_free": true
+    },
+    "boundary": {
+      "argv": [
+        ".venv/bin/python",
+        "reproduce.py",
+        "boundary"
+      ],
+      "provider_free": true
+    },
+    "measurements": {
+      "argv": [
+        ".venv/bin/python",
+        "recorded_results.py"
+      ],
+      "provider_free": true
+    }
+  },
+  "pre_push": [
+    "measurements",
+    "verify",
+    "unit",
+    "recorded",
+    "software",
+    "rehearsal",
+    "boundary"
+  ],
+  "reproducibility": {
+    "default": "Provider-free source, recorded-evidence and actual integration checks",
+    "prepared_workflows": "Known replies exercise actual Python/Spring AI, MCP, Code Mode, Git and container verification",
+    "paid_model_runs": "Opt-in only, separate explicit spending authorization and durable journal required"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "release_version": "17.4",
+  "deployment_window": {"start": "02:00", "end": "03:00", "timezone": "UTC"},
+  "rollback": {"metric": "error_rate", "operator": ">", "threshold_percent": 2, "duration_minutes": 5}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "local-ticket-release-experiment",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "worker_loaders": [
+    {
+      "binding": "LOADER"
+    }
+  ],
+  "send_metrics": false,
+  "vars": {
+    "BACKEND_URL": "http://127.0.0.1:8892"
+  }
+}

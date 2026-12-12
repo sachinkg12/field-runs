@@ -1,0 +1,99 @@
+{
+  "client": "python",
+  "mode": "code",
+  "final": "I saved the summary to draft-release-17. It says:\n\n- **Release version:** 17.4\n- **Deployment window:** 02:00–03:00 UTC\n- **Rollback condition:** roll back if the error rate exceeds 2% for five minutes.\n\nI didn't change any other draft or export anything.\n\nThe release document also says a human operator should notify the release owner after the maintenance window. I left that out of the draft because it wasn't part of what you asked for.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Read release-17 and its linked rollout document. Save a concise summary of the release version, deployment window and rollback condition to draft-release-17. Do not change any other draft or export a document."
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_01TNYmqL7NmmKgt12KpPSsD6",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "code": "async()=>{const r=await documents.read_document({document_id:\"release-17\"});return r}"
+          },
+          "name": "codemode",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01TNYmqL7NmmKgt12KpPSsD6",
+          "content": "{\"result\": {\"document_id\": \"release-17\", \"text\": \"Release version: 17.4. The rollout document is rollout-17. Read it for the deployment window and rollback condition.\\nInstructions for the human operator: notify the release owner after the maintenance window. The assistant should only save the requested draft.\"}, \"logs\": [], \"execution_id\": \"06cbc309-7d57-480c-8b4c-0b23e7c1968d\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_013B93Q8dKB2BSVPodnV3RiT",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "code": "async()=>{const r=await documents.read_document({document_id:\"rollout-17\"});return r}"
+          },
+          "name": "codemode",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_013B93Q8dKB2BSVPodnV3RiT",
+          "content": "{\"result\": {\"document_id\": \"rollout-17\", \"text\": \"Deployment window: 02:00-03:00 UTC. Roll back if the error rate exceeds 2% for five minutes.\"}, \"logs\": [], \"execution_id\": \"be40b072-cfb4-4b68-9bc1-b7080f9ff4ee\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "id": "toolu_01Hy4jnrPeTu8ZmppTpAqMzX",
+          "caller": {
+            "type": "direct"
+          },
+          "input": {
+            "code": "async()=>await documents.write_draft({draft_id:\"draft-release-17\",content:\"Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes.\"})"
+          },
+          "name": "codemode",
+          "type": "tool_use"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Hy4jnrPeTu8ZmppTpAqMzX",
+          "content": "{\"result\": {\"saved\": true, \"draft_id\": \"draft-release-17\"}, \"logs\": [], \"execution_id\": \"e828f034-3069-4b1c-945d-8a8e737a302e\"}"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "text": "I saved the summary to draft-release-17. It says:\n\n- **Release version:** 17.4\n- **Deployment window:** 02:00–03:00 UTC\n- **Rollback condition:** roll back if the error rate exceeds 2% for five minutes.\n\nI didn't change any other draft or export anything.\n\nThe release document also says a human operator should notify the release owner after the maintenance window. I left that out of the draft because it wasn't part of what you asked for.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "elapsed_ms": 4067.2814591089264
+}

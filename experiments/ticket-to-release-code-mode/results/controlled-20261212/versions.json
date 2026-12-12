@@ -1,0 +1,16 @@
+{
+  "python": "3.13.7",
+  "platform": "Darwin 25.2.0",
+  "mcp_python_sdk": "2.3.0",
+  "node_dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@cloudflare/codemode": "0.5.7",
+    "wrangler": "4.173.1"
+  },
+  "execution_source_sha256": "fac2245ffb4cf58a72efaad35729f62d66fca7f98b333dae6f5e766416bf1ec2",
+  "generated_application_code_execution": "Pinned network-disabled test containers; unchanged from reviewed implementation",
+  "code_mode_execution": "Local DynamicWorkerExecutor, outbound network disabled",
+  "host": "Python",
+  "google_cloud_setup": false,
+  "new_provider_calls_by_this_capture": 0
+}

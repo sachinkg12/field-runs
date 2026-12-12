@@ -1,0 +1,3 @@
+{"arguments": {"document_id": "release-17"}, "parent": "7ffc56ec-2f72-42b6-857e-40cae0df6f98", "receipt": "8f649b7f13aafeb6fd5c593ec962654a", "tool": "read_document"}
+{"arguments": {"document_id": "rollout-17"}, "parent": "7ffc56ec-2f72-42b6-857e-40cae0df6f98", "receipt": "d38f1bcdb6865d50f9be5bcc1340d535", "tool": "read_document"}
+{"arguments": {"content": "Release 17.4 deploys from 02:00 to 03:00 UTC. Roll back if the error rate exceeds 2% for five minutes.", "draft_id": "draft-release-17"}, "parent": "7ffc56ec-2f72-42b6-857e-40cae0df6f98", "receipt": "8c0947430996ba4da6ded0187d0e4aa8", "tool": "write_draft"}

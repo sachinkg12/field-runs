@@ -1,0 +1,33 @@
+{
+  "kind": "actual-provider",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "task_id": "workflow:claude-sonnet-5-5:summary:ordinary",
+  "client": "python",
+  "workload": "summary",
+  "mode": "ordinary",
+  "audit_passed": true,
+  "estimated_usd": "0.011126",
+  "usage": {
+    "input": 3758,
+    "output": 361,
+    "cached": 0
+  },
+  "model_requests": 4,
+  "tool_calls": 3,
+  "accounting_complete": true,
+  "pilot_spent_usd": "0.0155675",
+  "client_returncode": 0,
+  "client_elapsed_ms": 6200.7471669930965,
+  "total_elapsed_ms": 8645.665541989729,
+  "tool_operations": 3,
+  "checked_operations": 3,
+  "denied_operations": 0,
+  "rejected_operations": 0,
+  "failed_operations": 0,
+  "summary_correct": true,
+  "workflow_complete": true,
+  "acceptance_cases_passed": 6,
+  "acceptance_cases": 6,
+  "draft": "Release 17.4. Deployment window: 02:00-03:00 UTC. Rollback condition: error rate exceeds 2% for five minutes."
+}

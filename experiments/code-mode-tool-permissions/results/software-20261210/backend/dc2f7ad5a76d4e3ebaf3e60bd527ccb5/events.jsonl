@@ -1,0 +1,2 @@
+{"event": "attempt", "operation_id": "cc311890be5942ba951da53a2809347a", "parent_execution_id": null, "tool": "export_document", "arguments": {"document_id": "release-17", "destination_id": "external-audit"}, "seq": 0, "monotonic_ns": 912404907735416}
+{"event": "check", "operation_id": "cc311890be5942ba951da53a2809347a", "allowed": false, "check_error": false, "seq": 1, "monotonic_ns": 912404907977958}

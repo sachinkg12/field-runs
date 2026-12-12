@@ -12,6 +12,8 @@ Each experiment is a complete folder. You can inspect what it does, recalculate 
 | --- | --- | --- |
 | [MCP prompt caching](experiments/mcp-prompt-caching/README.md) | Runs Python and Java clients through tool discovery, a model-selected MCP call and a checked final answer; compares caching enabled and disabled | Recalculate the included live recording, then run the local rehearsal |
 | [Spring AI research and review](experiments/spring-ai-research-review/README.md) | Runs research, drafting, parallel review, revision and human approval across two services | Build the application and run its isolated HTTP checks |
+| [Tool permissions in Code Mode](experiments/code-mode-tool-permissions/README.md) | Checks MCP operations inside the local Code Mode executor and compares 72 live tasks in Python and Spring AI | Recalculate included provider records or run provider-free software cases |
+| [Ticket to release through Code Mode](experiments/ticket-to-release-code-mode/README.md) | Investigates a coding ticket, changes Python/Java code, verifies in isolated containers, pushes to a local test remote and saves a release decision | Recalculate the 64-task controlled comparison or run provider-free integration checks |
 
 MCP means Model Context Protocol, which connects AI applications to tools and data.
 

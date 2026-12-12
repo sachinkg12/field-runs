@@ -1,0 +1,35 @@
+{
+  "stage": "comparison",
+  "kind": "live",
+  "model": "claude-sonnet-5-5",
+  "budget_ceiling_usd": "5",
+  "rates_per_million": {
+    "input_tokens": "2",
+    "cache_creation_input_tokens": "2.5",
+    "cache_read_input_tokens": "0.1",
+    "output_tokens": "10"
+  },
+  "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "prices_checked_on": "2026-12-10",
+  "max_model_requests_per_task": 10,
+  "sdk_retries": 0,
+  "seed_for_order": 4102,
+  "source_sha256": {
+    "backend.py": "ab6c370aaecbe9dd1ac0536c63d7ea344aedb8d26eb126aed5d1babdab032ffc",
+    "common.py": "945fb0a69863c2fc242736c25f907abdcad35e89781450555d407ba56f66351e",
+    "fixtures.json": "a65be3c0b237ffd5abf3b026d4d2b85ebe939888bd217264111a6aefd1c21c65",
+    "worker.js": "e7aed16791cca3ac6b4092bc0e52f78402cc156057c15a00f576b94d449a18a5",
+    "wrangler.jsonc": "c06273da2199e5ce490a8720bd19c11fb95d28f45cb1a029d56e0967901a6457",
+    "python_client.py": "c8bc804e7e619394cad5fb6a8fb1fcb489da120fcbaa45d89340ca3fb21067a0",
+    "reproduce.py": "c189e3c910b8489bc79cf44c7da91e0d7cb5cb0884f18b0bd0db3d3b6a460f1e",
+    "package.json": "b332048d4c62b357f2873fc7065601b0bc291a00f00d2198892ce3a5e2a0f7cc",
+    "package-lock.json": "3bb9f2f241732198b0879bf735ed6e6a49339e37b1e2442cb565ab1684f0a6ae",
+    "requirements.in": "23e1ff5345c1d11beb3d2dfffb216e9be86cb941f388c6dfa5bb36d5af67b976",
+    "requirements-lock.txt": "348fd33bd51b046539fefab9c3080f3b9661b7b3a3e747eb241e9b06dd3f6c2b",
+    "java/pom.xml": "3b9fd31114afda374dbf9123d3bc2a1f62b806de299b2c1c8ba907d7960f6bc9",
+    "java/src/main/java/dev/fieldruns/DocumentClient.java": "d59a708af04e9d0b2752eb0b6edeadbf421848f39be87c6e19acd957e7f8290d",
+    "live_study.py": "dbf095f2783b619e3097fbf6a92daa5c15c15226127d96d305e3b457a70255dc",
+    "model_endpoint.py": "50467d49e0bff1e91004ecef420ec63426eb3cf386df944bbf81dc8ee18525d3",
+    "test_live_boundary.py": "a3a049d3b2c8d2a478416a5db40437729419e42336684810584e4acc19ddf477"
+  }
+}
