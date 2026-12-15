@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-14T19:26:10.867719-08:00",
+  "runtime": "Node.js 24.22.3",
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "observed_http_decisions": 11,
+  "trust_registrations": 1,
+  "agents_seen": 2,
+  "model_calls": 0,
+  "external_identity_provider_calls": 0,
+  "scope": "Local software check after fictional identifier changes; real loopback HTTP and generated signatures. No authorization behavior changed."
+}

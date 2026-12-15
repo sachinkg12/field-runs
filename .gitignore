@@ -16,6 +16,7 @@
 !**/.env.example
 **/*.log
 !experiments/mcp-prompt-caching/results/**/*.log
+!experiments/workload-authorization-grant/results/**/verification.log
 
 .private/
 **/.wrangler/

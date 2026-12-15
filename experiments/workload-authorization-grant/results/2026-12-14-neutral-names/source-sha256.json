@@ -1,0 +1,10 @@
+{
+  ".node-version": "584f19ccde29925286e32f566a2aa06c89efb4e2eb2bb2fc9ea5d56e2d190ac4",
+  "LICENSE": "55520f9a697efafe86325f68e0d80cce018d03a9717403481073c0379948b7b5",
+  "README.md": "a7b614f72d9c9b25b82361d9de5075e7a709dd9e4aa30fadfd14b5d565a3d241",
+  "experiment.json": "6ec067b5e830660d6682c5bf1d4cb6c00247f5c6925e51c9a78f662738a6f0b9",
+  "package.json": "a8445a4e552e9962bf723caa891befd1ee489cfcfe95fee69c7032ba6ad40b37",
+  "verify.mjs": "f134e21543dc19bf35de12b5d4bc615b77af1860b2fd2c80b2a7fa19fce310d1",
+  "wag-demo.mjs": "f3001cae64cd7a5167b6066f09975f53cf46ff1b5a9cc6c724f65e84ecdc0979",
+  "wag-demo.test.mjs": "877c3ae4170e54c98a5128b9c89ce7fb256fbbfb37d7be5083bb90022517159e"
+}

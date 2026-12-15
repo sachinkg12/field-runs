@@ -17,6 +17,10 @@
     {
       "id": "ticket-to-release-code-mode",
       "path": "experiments/ticket-to-release-code-mode"
+    },
+    {
+      "id": "workload-authorization-grant",
+      "path": "experiments/workload-authorization-grant"
     }
   ]
 }

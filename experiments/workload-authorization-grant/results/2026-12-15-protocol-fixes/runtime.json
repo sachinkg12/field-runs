@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-15T14:41:24-08:00",
+  "scope": "Local HTTP protocol regression checks and the unchanged eleven-decision walkthrough; no vendor integration or security guarantee",
+  "runtimes": [
+    {
+      "version": "v20.20.2",
+      "tests_passed": 17,
+      "tests_failed": 0,
+      "observed_decisions": 11
+    },
+    {
+      "version": "v22.23.3",
+      "tests_passed": 17,
+      "tests_failed": 0,
+      "observed_decisions": 11
+    },
+    {
+      "version": "v24.21.0",
+      "tests_passed": 17,
+      "tests_failed": 0,
+      "observed_decisions": 11
+    },
+    {
+      "version": "v24.24.0",
+      "tests_passed": 17,
+      "tests_failed": 0,
+      "observed_decisions": 11
+    }
+  ],
+  "source_snapshot": "source/",
+  "model_calls": 0,
+  "external_identity_provider_calls": 0,
+  "expected_http_statuses": [
+    200,
+    200,
+    200,
+    403,
+    400,
+    400,
+    400,
+    400,
+    200,
+    200,
+    401
+  ],
+  "original_results_preserved": true
+}

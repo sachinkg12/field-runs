@@ -1,0 +1,28 @@
+{
+  "id": "workload-authorization-grant",
+  "title": "Workload Authorization Grant with a local document service",
+  "commands": {
+    "verify": {
+      "argv": [
+        "node",
+        "verify.mjs"
+      ],
+      "provider_free": true
+    },
+    "demo": {
+      "argv": [
+        "node",
+        "wag-demo.mjs"
+      ],
+      "provider_free": true
+    }
+  },
+  "pre_push": [
+    "verify"
+  ],
+  "reproducibility": {
+    "local_software": "Actual HTTP exchanges, signatures and checked authorization decisions; random credentials and ports vary",
+    "live_provider_measurements": "None; no model or external identity provider is called"
+  },
+  "workflow": ".github/workflows/workload-authorization.yml"
+}

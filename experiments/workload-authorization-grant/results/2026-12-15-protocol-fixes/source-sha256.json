@@ -1,0 +1,12 @@
+{
+  ".node-version": "2a4a3fac7ea8694f168266bd3a930b3fc5faa6e503d577d99c024f74582e4cb5",
+  "LICENSE": "55520f9a697efafe86325f68e0d80cce018d03a9717403481073c0379948b7b5",
+  "README.md": "e6e9b404b446cc917d9bc744c887571a62190d3d9f76adeb850a1efcdf84f639",
+  "experiment.json": "6ec067b5e830660d6682c5bf1d4cb6c00247f5c6925e51c9a78f662738a6f0b9",
+  "package.json": "4fbf027ab96c60186c0ebe1ca58a42754b7bd5eeb18ba8588a00aca97e545e6f",
+  "protocol.test.mjs": "d4c9db3dac7713fa80128c01b45d72d8d19bf73ecbdc02d40ec227e0025beb88",
+  "recorded-files.sha256": "8090d04d4c06ffea662e2fca92511b42847abbd8cf9421829b85615285008445",
+  "verify.mjs": "3b4377f50d91818a9c03ab7b8aee310aac4286d9979b5a219afdad690642f964",
+  "wag-demo.mjs": "beaa491d12d6f8a3200fb17f4afddf387ace22decf9c788dbd7a9d9a7bac5d40",
+  "wag-demo.test.mjs": "877c3ae4170e54c98a5128b9c89ce7fb256fbbfb37d7be5083bb90022517159e"
+}

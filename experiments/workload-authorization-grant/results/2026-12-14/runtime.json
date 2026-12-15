@@ -1,0 +1,10 @@
+{
+  "runtime": "Node.js 24.22.3",
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "observed_http_decisions": 11,
+  "portable_copy_verified": true,
+  "model_calls": 0,
+  "external_identity_provider_calls": 0,
+  "scope": "Local software behavior with generated in-memory credentials and actual loopback HTTP. Random values and timings vary."
+}

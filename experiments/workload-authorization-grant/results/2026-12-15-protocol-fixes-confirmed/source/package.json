@@ -1,0 +1,14 @@
+{
+  "name": "workload-authorization-grant-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node wag-demo.mjs",
+    "test": "node --test wag-demo.test.mjs protocol.test.mjs",
+    "verify": "node verify.mjs"
+  }
+}

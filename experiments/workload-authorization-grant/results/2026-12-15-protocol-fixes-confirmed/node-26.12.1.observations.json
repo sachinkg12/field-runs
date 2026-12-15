@@ -1,0 +1,60 @@
+{
+  "setup": "Fictional local services. Real ES256 signatures and HTTP. No LLM or cloud calls.",
+  "trust_registrations": 1,
+  "agents_seen": 2,
+  "checks": [
+    {
+      "action": "First agent obtains token without per-agent registration",
+      "status": 200,
+      "scope": "docs:read"
+    },
+    {
+      "action": "Second new agent obtains token under the same policy",
+      "status": 200,
+      "scope": "docs:read"
+    },
+    {
+      "action": "Read a document",
+      "status": 200,
+      "actor": "agent/7f3d"
+    },
+    {
+      "action": "Delete a document",
+      "status": 403,
+      "error": "insufficient_scope"
+    },
+    {
+      "action": "Reuse an accepted grant",
+      "status": 400,
+      "error": "invalid_grant"
+    },
+    {
+      "action": "Present grant to wrong audience",
+      "status": 400,
+      "error": "invalid_grant"
+    },
+    {
+      "action": "Present expired grant",
+      "status": 400,
+      "error": "invalid_grant"
+    },
+    {
+      "action": "Blocked first agent requests a new token",
+      "status": 400,
+      "error": "invalid_grant"
+    },
+    {
+      "action": "Second agent still requests a new token",
+      "status": 200
+    },
+    {
+      "action": "Previously issued first-agent token before expiry",
+      "status": 200
+    },
+    {
+      "action": "Previously issued first-agent token after expiry",
+      "status": 401,
+      "error": "invalid_token"
+    }
+  ]
+}

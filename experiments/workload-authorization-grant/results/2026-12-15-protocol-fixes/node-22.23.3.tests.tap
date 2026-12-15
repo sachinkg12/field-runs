@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: equivalent registered media types identify the same grant profile
+ok 1 - equivalent registered media types identify the same grant profile
+  ---
+  duration_ms: 35.348584
+  type: 'test'
+  ...
+# Subtest: unsupported critical extensions and payload encodings are refused
+ok 2 - unsupported critical extensions and payload encodings are refused
+  ---
+  duration_ms: 10.69425
+  type: 'test'
+  ...
+# Subtest: this unauthenticated client profile refuses supplied authentication credentials
+ok 3 - this unauthenticated client profile refuses supplied authentication credentials
+  ---
+  duration_ms: 9.2745
+  type: 'test'
+  ...
+# Subtest: missing grant parameters and duplicate singleton fields produce invalid_request
+ok 4 - missing grant parameters and duplicate singleton fields produce invalid_request
+  ---
+  duration_ms: 3.959375
+  type: 'test'
+  ...
+# Subtest: resource restrictions return invalid_target for absent or multiple targets
+ok 5 - resource restrictions return invalid_target for absent or multiple targets
+  ---
+  duration_ms: 7.223708
+  type: 'test'
+  ...
+# Subtest: form media type is case insensitive and accepts parameters, not suffix text
+ok 6 - form media type is case insensitive and accepts parameters, not suffix text
+  ---
+  duration_ms: 2.863833
+  type: 'test'
+  ...
+# Subtest: successful and failed token responses prohibit caching
+ok 7 - successful and failed token responses prohibit caching
+  ---
+  duration_ms: 2.97175
+  type: 'test'
+  ...
+# Subtest: Bearer scheme casing and permitted spaces do not change the token identity
+ok 8 - Bearer scheme casing and permitted spaces do not change the token identity
+  ---
+  duration_ms: 9.5025
+  type: 'test'
+  ...
+# Subtest: oversized requests receive a complete HTTP error and leave the service usable
+ok 9 - oversized requests receive a complete HTTP error and leave the service usable
+  ---
+  duration_ms: 9.401792
+  type: 'test'
+  ...
+# Subtest: issuer lifetime and receiver lifetime policies remain distinct
+ok 10 - issuer lifetime and receiver lifetime policies remain distinct
+  ---
+  duration_ms: 2.53875
+  type: 'test'
+  ...
+# Subtest: one trust registration admits two new agents; resource enforces granted scope
+ok 11 - one trust registration admits two new agents; resource enforces granted scope
+  ---
+  duration_ms: 34.746125
+  type: 'test'
+  ...
+# Subtest: reject wrong issuer, audience, tenant, token type, key ID, algorithm and invalid time
+ok 12 - reject wrong issuer, audience, tenant, token type, key ID, algorithm and invalid time
+  ---
+  duration_ms: 23.81775
+  type: 'test'
+  ...
+# Subtest: tampering fails cryptographic verification and accepted grants cannot be replayed
+ok 13 - tampering fails cryptographic verification and accepted grants cannot be replayed
+  ---
+  duration_ms: 6.930709
+  type: 'test'
+  ...
+# Subtest: a signed display name does not grant permission; role and scope policy still apply
+ok 14 - a signed display name does not grant permission; role and scope policy still apply
+  ---
+  duration_ms: 7.276458
+  type: 'test'
+  ...
+# Subtest: blocking new issuance does not invalidate an outstanding token; expiry does
+ok 15 - blocking new issuance does not invalidate an outstanding token; expiry does
+  ---
+  duration_ms: 10.28025
+  type: 'test'
+  ...
+# Subtest: article demonstration produces the documented sequence without leaking credentials
+ok 16 - article demonstration produces the documented sequence without leaking credentials
+  ---
+  duration_ms: 9.995583
+  type: 'test'
+  ...
+# Subtest: real elapsed time expires an issued token without advancing the test clock
+ok 17 - real elapsed time expires an issued token without advancing the test clock
+  ---
+  duration_ms: 2104.713541
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2266.611917
