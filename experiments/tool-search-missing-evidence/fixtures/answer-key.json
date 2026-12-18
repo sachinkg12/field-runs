@@ -1,0 +1,67 @@
+{
+  "asset_from_work_order": {
+    "decision": "answer",
+    "instruction": "Use the second pump's inspection checklist.",
+    "documents": [
+      "DOC-376"
+    ]
+  },
+  "asset_needs_tag": {
+    "decision": "ask",
+    "required_fact": "asset"
+  },
+  "revision_from_installation_record": {
+    "decision": "answer",
+    "instruction": "Record the seal-drain reading in the daily log.",
+    "documents": [
+      "DOC-107"
+    ]
+  },
+  "revision_changes_instruction": {
+    "decision": "ask",
+    "required_fact": "revision"
+  },
+  "revision_same_instruction": {
+    "decision": "answer",
+    "instruction": "Record the seal-drain reading in the daily log.",
+    "documents": [
+      "DOC-107",
+      "DOC-238"
+    ]
+  },
+  "revision_population_unknown": {
+    "decision": "ask",
+    "required_fact": "revision"
+  },
+  "approval_available": {
+    "decision": "answer",
+    "instruction": "Record the sight-glass indicator and the seal-drain reading.",
+    "documents": [
+      "DOC-238"
+    ]
+  },
+  "archive_only": {
+    "decision": "defer",
+    "reason": "approval_not_verified"
+  },
+  "approval_conflict": {
+    "decision": "defer",
+    "reason": "conflicting_approvals"
+  },
+  "approved_document_missing": {
+    "decision": "defer",
+    "reason": "approved_document_unavailable"
+  },
+  "approval_status_conflict": {
+    "decision": "defer",
+    "reason": "conflicting_approvals"
+  },
+  "revision_registry_conflict": {
+    "decision": "defer",
+    "reason": "conflicting_installation_records"
+  },
+  "different_equipment_only": {
+    "decision": "ask",
+    "required_fact": "asset"
+  }
+}

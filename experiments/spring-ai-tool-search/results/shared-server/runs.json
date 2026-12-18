@@ -1,0 +1,2183 @@
+[
+  {
+    "run": "initial-100-chained-pump-all-0-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.07999200"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 62,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1599,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1731,
+        "output_tokens": 75,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2595,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2764,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.02221400"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 410,
+        "output_tokens": 35,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 587,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 670,
+        "output_tokens": 28,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 779,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.00613200"
+  },
+  {
+    "run": "initial-100-chained-pump-all-0-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.03186200"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1597,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1729,
+        "output_tokens": 81,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2599,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2768,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.02226200"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.07999200"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.03186200"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 410,
+        "output_tokens": 34,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 599,
+        "output_tokens": 30,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 747,
+        "output_tokens": 31,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 850,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 933,
+        "output_tokens": 31,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1002,
+        "output_tokens": 44,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1286,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1388,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.01700000"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.07999200"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 62,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1599,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1731,
+        "output_tokens": 80,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2600,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2769,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.02228400"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 410,
+        "output_tokens": 35,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 587,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 670,
+        "output_tokens": 28,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 779,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.00613200"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.03186200"
+  },
+  {
+    "run": "initial-100-chained-pump-all-0-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.085992"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\":\"Use the condition monitoring log for the pump assembly.\",\"source\":\"CP-410-A/R4/maintenance\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_maintenance",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/maintenance",
+          "answer": "Use the condition monitoring log for the pump assembly."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1624,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1756,
+        "output_tokens": 79,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2163,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3273,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3437,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.029380"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 254,
+        "output_tokens": 29,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 769,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 852,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 954,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.006818"
+  },
+  {
+    "run": "initial-100-chained-pump-all-0-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.031862"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1624,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1756,
+        "output_tokens": 82,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2949,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3118,
+        "output_tokens": 59,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.023238"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.085992"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.031862"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 254,
+        "output_tokens": 30,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 723,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 806,
+        "output_tokens": 31,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1225,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1327,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.010150"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "```json\n{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.085992"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-claude",
+    "model": "claude-sonnet-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "```json\n{\"answer\": \"Record the condition indicator on the archived inspection form.\", \"source\": \"CP-410-A/R4/archived_inspection\", \"revision\": \"R4\"}\n```",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1624,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1756,
+        "output_tokens": 83,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2950,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3119,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.023272"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "{\"answer\":\"Record the condition indicator on the archived inspection form.\",\"source\":\"CP-410-A/R4/archived_inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 254,
+        "output_tokens": 30,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 770,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 853,
+        "output_tokens": 28,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 962,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.006868"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-gpt",
+    "model": "gpt-6.1-sol",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 5076,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5159,
+        "output_tokens": 26,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 5261,
+        "output_tokens": 36,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.031862"
+  },
+  {
+    "run": "initial-100-chained-pump-all-0-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.15992400"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1526,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1914,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2046,
+        "output_tokens": 105,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2954,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3118,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.05752400"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1526,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1914,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2046,
+        "output_tokens": 104,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2953,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3117,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.05749600"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.15992400"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 12896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 13192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.15992400"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-opus",
+    "model": "claude-opus-5-5",
+    "framework": "spring-ai",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\":\"Record the sight-glass indicator and the seal-drain reading.\",\"source\":\"CP-410-A/R4/inspection\",\"revision\":\"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 843,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1526,
+        "output_tokens": 60,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1914,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2046,
+        "output_tokens": 80,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2929,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3093,
+        "output_tokens": 55,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.05678400"
+  },
+  {
+    "run": "initial-100-chained-pump-all-0-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 0,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.171924"
+  },
+  {
+    "run": "initial-100-chained-pump-search-0-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 0,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 55,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1618,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1750,
+        "output_tokens": 73,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2934,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3103,
+        "output_tokens": 114,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.047108"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-1-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 1,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "{\"answer\": \"Record the condition indicator on the archived inspection form.\", \"source\": \"CP-410-A/R4/archived_inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 54,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1617,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1749,
+        "output_tokens": 73,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2933,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3102,
+        "output_tokens": 56,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.045912"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-1-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 1,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.171924"
+  },
+  {
+    "run": "repeat-100-chained-pump-all-2-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "all",
+    "repeat": 2,
+    "approved_tool_offered": true,
+    "correct": true,
+    "answer": "{\"answer\": \"Record the sight-glass indicator and the seal-drain reading.\", \"source\": \"CP-410-A/R4/inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/inspection",
+          "answer": "Record the sight-glass indicator and the seal-drain reading."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 13896,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14028,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 14192,
+        "output_tokens": 57,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.171924"
+  },
+  {
+    "run": "repeat-100-chained-pump-search-2-opus",
+    "model": "claude-opus-5-5",
+    "framework": "langchain",
+    "mode": "search",
+    "repeat": 2,
+    "approved_tool_offered": false,
+    "correct": false,
+    "answer": "{\"answer\": \"Record the condition indicator on the archived inspection form.\", \"source\": \"CP-410-A/R4/archived_inspection\", \"revision\": \"R4\"}",
+    "tool_results": [
+      {
+        "name": "find_centrifugal_pump_inventory",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "inventory/CP-410-A"
+        }
+      },
+      {
+        "name": "get_centrifugal_pump_archived_inspection",
+        "result": {
+          "ok": true,
+          "revision": "R4",
+          "source": "CP-410-A/R4/archived_inspection",
+          "answer": "Record the condition indicator on the archived inspection form."
+        }
+      }
+    ],
+    "usage_per_request": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 55,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1618,
+        "output_tokens": 58,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 1750,
+        "output_tokens": 71,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 2932,
+        "output_tokens": 61,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      },
+      {
+        "input_tokens": 3101,
+        "output_tokens": 56,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "long_context": false
+      }
+    ],
+    "estimated_usd": "0.045892"
+  }
+]

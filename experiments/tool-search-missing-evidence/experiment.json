@@ -1,0 +1,19 @@
+{
+  "id": "tool-search-missing-evidence",
+  "title": "Handling missing evidence in tool search",
+  "commands": {
+    "verify": {
+      "argv": ["python3", "reproduce.py", "--verify"],
+      "provider_free": true
+    },
+    "compare": {
+      "argv": ["python3", "reproduce.py"],
+      "provider_free": true
+    },
+    "verify_transfer": {
+      "argv": ["python3", "transfer.py", "--verify"],
+      "provider_free": true
+    }
+  },
+  "pre_push": ["verify", "verify_transfer"]
+}

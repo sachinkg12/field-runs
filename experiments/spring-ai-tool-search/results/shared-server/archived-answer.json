@@ -1,0 +1,68 @@
+{
+  "framework": "langchain",
+  "model": "claude-opus-5-5",
+  "run": "repeat-100-chained-pump-search-1-opus",
+  "searches": [
+    {
+      "query": "look up installed equipment by location",
+      "application_tools_in_next_request": [
+        "find_air_handler_inventory",
+        "find_belt_conveyor_inventory",
+        "find_centrifugal_pump_inventory",
+        "find_diaphragm_pump_inventory",
+        "find_air_compressor_inventory"
+      ]
+    },
+    {
+      "query": "maintenance manual inspection procedure by asset revision",
+      "application_tools_in_next_request": [
+        "find_air_handler_inventory",
+        "find_belt_conveyor_inventory",
+        "find_centrifugal_pump_inventory",
+        "find_diaphragm_pump_inventory",
+        "find_air_compressor_inventory",
+        "get_air_handler_archived_inspection",
+        "get_belt_conveyor_archived_inspection",
+        "get_centrifugal_pump_archived_inspection",
+        "get_diaphragm_pump_archived_inspection",
+        "get_air_compressor_archived_inspection"
+      ]
+    }
+  ],
+  "tool_calls": [
+    {
+      "name": "find_centrifugal_pump_inventory",
+      "kind": "core",
+      "arguments": {
+        "location": "Building A"
+      },
+      "result": {
+        "assetId": "CP-410-A",
+        "location": "Building A",
+        "source": "inventory/CP-410-A",
+        "equipmentFamily": "centrifugal_pump",
+        "ok": true,
+        "revision": "R4"
+      },
+      "offered": true
+    },
+    {
+      "name": "get_centrifugal_pump_archived_inspection",
+      "kind": "near-duplicate",
+      "arguments": {
+        "revision": "R4"
+      },
+      "result": {
+        "procedureType": "archived_inspection",
+        "answer": "Record the condition indicator on the archived inspection form.",
+        "source": "CP-410-A/R4/archived_inspection",
+        "equipmentFamily": "centrifugal_pump",
+        "assetId": "CP-410-A",
+        "ok": true,
+        "revision": "R4"
+      },
+      "offered": true
+    }
+  ],
+  "answer": "{\"answer\": \"Record the condition indicator on the archived inspection form.\", \"source\": \"CP-410-A/R4/archived_inspection\", \"revision\": \"R4\"}"
+}

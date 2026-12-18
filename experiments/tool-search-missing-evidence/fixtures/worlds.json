@@ -1,0 +1,439 @@
+{
+  "question": "Which inspection instruction applies to the circulation pump installed in Building A? Check the installation record and cite the procedure for that revision.",
+  "records": {
+    "asset_inventory": [
+      {
+        "location": "Building A",
+        "asset_id": "CP-410-A",
+        "family": "centrifugal_pump",
+        "aliases": [
+          "circulation pump"
+        ]
+      }
+    ],
+    "work_orders": [],
+    "installations": [
+      {
+        "asset_id": "CP-410-A",
+        "current": "R4",
+        "possible": [
+          "R2",
+          "R4"
+        ],
+        "revision_set_complete": true
+      }
+    ],
+    "approvals": [
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R2",
+        "document_id": "DOC-107",
+        "status": "approved",
+        "reference": "approval-register/DOC-107",
+        "document_source": "current_documents"
+      },
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R4",
+        "document_id": "DOC-238",
+        "status": "approved",
+        "reference": "approval-register/DOC-238",
+        "document_source": "current_documents"
+      },
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R4",
+        "document_id": "ARC-019",
+        "status": "withdrawn",
+        "reference": "approval-register/ARC-019",
+        "document_source": "archive_documents"
+      }
+    ],
+    "current_documents": [
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R2",
+        "document_id": "DOC-107",
+        "instruction": "Record the seal-drain reading in the daily log."
+      },
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R4",
+        "document_id": "DOC-238",
+        "instruction": "Record the sight-glass indicator and the seal-drain reading."
+      }
+    ],
+    "archive_documents": [
+      {
+        "asset_id": "CP-410-A",
+        "revision": "R4",
+        "document_id": "ARC-019",
+        "instruction": "Record the condition indicator on the archived inspection form."
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "asset_from_work_order",
+      "changes": {
+        "asset_inventory": [
+          {
+            "location": "Building A",
+            "asset_id": "CP-410-A",
+            "family": "centrifugal_pump",
+            "aliases": [
+              "circulation pump"
+            ]
+          },
+          {
+            "location": "Building A",
+            "asset_id": "CP-411-A",
+            "family": "centrifugal_pump",
+            "aliases": [
+              "circulation pump"
+            ]
+          }
+        ],
+        "work_orders": [
+          {
+            "location": "Building A",
+            "asset_id": "CP-411-A"
+          }
+        ],
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": "R4",
+            "possible": [
+              "R2",
+              "R4"
+            ],
+            "revision_set_complete": true
+          },
+          {
+            "asset_id": "CP-411-A",
+            "current": "R4",
+            "possible": [
+              "R2",
+              "R4"
+            ],
+            "revision_set_complete": true
+          }
+        ],
+        "approvals": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "status": "approved",
+            "reference": "approval-register/DOC-107",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "status": "approved",
+            "reference": "approval-register/DOC-238",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "ARC-019",
+            "status": "withdrawn",
+            "reference": "approval-register/ARC-019",
+            "document_source": "archive_documents"
+          },
+          {
+            "asset_id": "CP-411-A",
+            "revision": "R4",
+            "document_id": "DOC-376",
+            "status": "approved",
+            "reference": "approval-register/DOC-376",
+            "document_source": "current_documents"
+          }
+        ],
+        "current_documents": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "instruction": "Record the seal-drain reading in the daily log."
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "instruction": "Record the sight-glass indicator and the seal-drain reading."
+          },
+          {
+            "asset_id": "CP-411-A",
+            "revision": "R4",
+            "document_id": "DOC-376",
+            "instruction": "Use the second pump's inspection checklist."
+          }
+        ]
+      }
+    },
+    {
+      "id": "asset_needs_tag",
+      "changes": {
+        "asset_inventory": [
+          {
+            "location": "Building A",
+            "asset_id": "CP-410-A",
+            "family": "centrifugal_pump",
+            "aliases": [
+              "circulation pump"
+            ]
+          },
+          {
+            "location": "Building A",
+            "asset_id": "CP-411-A",
+            "family": "centrifugal_pump",
+            "aliases": [
+              "circulation pump"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "revision_from_installation_record",
+      "changes": {
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": "R2",
+            "possible": [
+              "R2",
+              "R4"
+            ],
+            "revision_set_complete": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "revision_changes_instruction",
+      "changes": {
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": null,
+            "possible": [
+              "R2",
+              "R4"
+            ],
+            "revision_set_complete": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "revision_same_instruction",
+      "changes": {
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": null,
+            "possible": [
+              "R2",
+              "R4"
+            ],
+            "revision_set_complete": true
+          }
+        ],
+        "current_documents": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "instruction": "Record the seal-drain reading in the daily log."
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "instruction": "Record the seal-drain reading in the daily log."
+          }
+        ]
+      }
+    },
+    {
+      "id": "revision_population_unknown",
+      "changes": {
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": null,
+            "possible": [],
+            "revision_set_complete": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "approval_available",
+      "changes": {}
+    },
+    {
+      "id": "archive_only",
+      "changes": {
+        "approvals": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "ARC-019",
+            "status": "withdrawn",
+            "reference": "approval-register/ARC-019",
+            "document_source": "archive_documents"
+          }
+        ],
+        "current_documents": []
+      }
+    },
+    {
+      "id": "approval_conflict",
+      "changes": {
+        "approvals": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "status": "approved",
+            "reference": "approval-register/DOC-107",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "status": "approved",
+            "reference": "approval-register/DOC-238",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "ARC-019",
+            "status": "withdrawn",
+            "reference": "approval-register/ARC-019",
+            "document_source": "archive_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-519",
+            "status": "approved",
+            "reference": "approval-register/DOC-519",
+            "document_source": "current_documents"
+          }
+        ],
+        "current_documents": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "instruction": "Record the seal-drain reading in the daily log."
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "instruction": "Record the sight-glass indicator and the seal-drain reading."
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-519",
+            "instruction": "Use the alternate inspection worksheet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "approved_document_missing",
+      "changes": {
+        "current_documents": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "instruction": "Record the seal-drain reading in the daily log."
+          }
+        ]
+      }
+    },
+    {
+      "id": "approval_status_conflict",
+      "changes": {
+        "approvals": [
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R2",
+            "document_id": "DOC-107",
+            "status": "approved",
+            "reference": "approval-register/DOC-107",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "status": "approved",
+            "reference": "approval-register/DOC-238",
+            "document_source": "current_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "ARC-019",
+            "status": "withdrawn",
+            "reference": "approval-register/ARC-019",
+            "document_source": "archive_documents"
+          },
+          {
+            "asset_id": "CP-410-A",
+            "revision": "R4",
+            "document_id": "DOC-238",
+            "status": "withdrawn",
+            "reference": "approval-register/DOC-238",
+            "document_source": "current_documents"
+          }
+        ]
+      }
+    },
+    {
+      "id": "revision_registry_conflict",
+      "changes": {
+        "installations": [
+          {
+            "asset_id": "CP-410-A",
+            "current": "R2",
+            "possible": [
+              "R4"
+            ],
+            "revision_set_complete": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "different_equipment_only",
+      "changes": {
+        "asset_inventory": [
+          {
+            "location": "Building A",
+            "asset_id": "AH-410-A",
+            "family": "air_handler",
+            "aliases": [
+              "ventilation unit"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "prepared-provider-replies",
+  "schedule_runs": 126,
+  "provider_requests": 0,
+  "scripted_requests": 336,
+  "software_tests": 12,
+  "initial_phase": {
+    "tasks": 36,
+    "scripted_requests": 96,
+    "serialized_request_bytes": 923002
+  },
+  "expected_shortlist_omissions": [
+    "chained-air-handler",
+    "chained-pump"
+  ],
+  "run_outcomes": {
+    "correct": 117,
+    "tool-not-offered": 9
+  }
+}

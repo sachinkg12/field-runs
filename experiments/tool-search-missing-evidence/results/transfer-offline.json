@@ -1,0 +1,3094 @@
+{
+  "cases": [
+    {
+      "case": "split_control_plane",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "atlas-cp-17",
+          "https://kubernetes.io/releases/version-skew-policy/"
+        ],
+        "reason": "upstream_version_skew_checked",
+        "status": "answer",
+        "value": {
+          "api_servers": {
+            "cp-a": 38,
+            "cp-b": 37
+          },
+          "supported": false,
+          "supported_max": 37,
+          "supported_min": 35
+        }
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes api server replica versions",
+          "returned": [
+            "get_kubernetes_api_server_logs",
+            "list_kubernetes_component_versions",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes upstream kubelet version skew",
+          "returned": [
+            "read_upstream_component_skew",
+            "get_kubernetes_cluster_version",
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "read_kubelet_upgrade_guide"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "max_control_plane_skew": 1,
+              "max_kubelet_lag": 3,
+              "min_minor": 25,
+              "rule": "kubelet",
+              "url": "https://kubernetes.io/releases/version-skew-policy/"
+            }
+          ],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "split_control_plane",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "atlas-cp-17",
+          "https://kubernetes.io/releases/version-skew-policy/"
+        ],
+        "reason": "upstream_version_skew_checked",
+        "status": "answer",
+        "value": {
+          "api_servers": {
+            "cp-a": 38,
+            "cp-b": 37
+          },
+          "supported": false,
+          "supported_max": 37,
+          "supported_min": 35
+        }
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": "api_server_versions",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": "kubelet_policy",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "read_upstream_component_skew"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "max_control_plane_skew": 1,
+              "max_kubelet_lag": 3,
+              "min_minor": 25,
+              "rule": "kubelet",
+              "url": "https://kubernetes.io/releases/version-skew-policy/"
+            }
+          ],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "uniform_control_plane",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "atlas-cp-17",
+          "https://kubernetes.io/releases/version-skew-policy/"
+        ],
+        "reason": "upstream_version_skew_checked",
+        "status": "answer",
+        "value": {
+          "api_servers": {
+            "cp-a": 38,
+            "cp-b": 38
+          },
+          "supported": true,
+          "supported_max": 38,
+          "supported_min": 35
+        }
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes api server replica versions",
+          "returned": [
+            "get_kubernetes_api_server_logs",
+            "list_kubernetes_component_versions",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.3"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes upstream kubelet version skew",
+          "returned": [
+            "read_upstream_component_skew",
+            "get_kubernetes_cluster_version",
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "read_kubelet_upgrade_guide"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "max_control_plane_skew": 1,
+              "max_kubelet_lag": 3,
+              "min_minor": 25,
+              "rule": "kubelet",
+              "url": "https://kubernetes.io/releases/version-skew-policy/"
+            }
+          ],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "uniform_control_plane",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "atlas-cp-17",
+          "https://kubernetes.io/releases/version-skew-policy/"
+        ],
+        "reason": "upstream_version_skew_checked",
+        "status": "answer",
+        "value": {
+          "api_servers": {
+            "cp-a": 38,
+            "cp-b": 38
+          },
+          "supported": true,
+          "supported_max": 38,
+          "supported_min": 35
+        }
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": "api_server_versions",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.3"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": "kubelet_policy",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "read_upstream_component_skew"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "max_control_plane_skew": 1,
+              "max_kubelet_lag": 3,
+              "min_minor": 25,
+              "rule": "kubelet",
+              "url": "https://kubernetes.io/releases/version-skew-policy/"
+            }
+          ],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "partial_replica_snapshot",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "control_plane_versions_incomplete",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes api server replica versions",
+          "returned": [
+            "get_kubernetes_api_server_logs",
+            "list_kubernetes_component_versions",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "partial_replica_snapshot",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "control_plane_versions_incomplete",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": "api_server_versions",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "conflicting_replica_version",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "conflicting_api_server_versions",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes api server replica versions",
+          "returned": [
+            "get_kubernetes_api_server_logs",
+            "list_kubernetes_component_versions",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.3"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "conflicting_replica_version",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "conflicting_api_server_versions",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": "api_server_versions",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.3"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "upstream_policy_missing",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "upstream_policy_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes api server replica versions",
+          "returned": [
+            "get_kubernetes_api_server_logs",
+            "list_kubernetes_component_versions",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "kubernetes upstream kubelet version skew",
+          "returned": [
+            "read_upstream_component_skew",
+            "get_kubernetes_cluster_version",
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "read_kubelet_upgrade_guide"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "upstream_policy_missing",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "upstream_policy_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": true,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "find_kubernetes_cluster_inventory",
+            "get_kubernetes_cluster_version",
+            "find_kubernetes_cluster",
+            "get_cluster_deployment_tool_version",
+            "list_kubernetes_component_versions"
+          ]
+        },
+        {
+          "capability": "api_server_versions",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster component version inventory",
+          "returned": [
+            "list_apiserver_replicas"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas",
+            "snapshot": "atlas-cp-17"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "member": "cp-a",
+              "snapshot": "atlas-cp-17",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "member": "cp-b",
+              "snapshot": "atlas-cp-17",
+              "version": "1.37.4"
+            }
+          ],
+          "source": "api_server_snapshots",
+          "tool": "list_apiserver_replicas"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "get_kubernetes_version_policy_summary",
+            "search_kubernetes_version_help",
+            "get_kubernetes_cluster_version",
+            "read_kubelet_upgrade_guide",
+            "find_kubernetes_cluster_inventory"
+          ]
+        },
+        {
+          "capability": "kubelet_policy",
+          "family": "kubernetes",
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes kubelet version compatibility policy",
+          "returned": [
+            "read_upstream_component_skew"
+          ]
+        },
+        {
+          "arguments": {
+            "rule": "kubelet"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "upstream_kubernetes_policy",
+          "tool": "read_upstream_component_skew"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "incomplete_membership",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "control_plane_members_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": false,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "incomplete_membership",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "control_plane_members_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "Kubernetes cluster inventory and control plane membership",
+          "returned": [
+            "find_kubernetes_cluster",
+            "find_kubernetes_cluster_inventory",
+            "get_control_plane_health",
+            "get_kubernetes_cluster_version",
+            "get_cluster_deployment_tool_version"
+          ]
+        },
+        {
+          "arguments": {
+            "cluster": "atlas"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "cluster": "atlas",
+              "complete": false,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ],
+              "snapshot": "atlas-cp-17"
+            }
+          ],
+          "source": "cluster_inventory",
+          "tool": "find_kubernetes_cluster"
+        }
+      ],
+      "workflow": "kubernetes"
+    },
+    {
+      "case": "release_and_main_differ",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          ".github/CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [
+            "@sample-org/docs"
+          ],
+          "src/api.py": [
+            "@sample-org/api"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api"
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "release_and_main_differ",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          ".github/CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [
+            "@sample-org/docs"
+          ],
+          "src/api.py": [
+            "@sample-org/api"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api"
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "falls_back_to_root",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          "CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [
+            "@sample-org/docs"
+          ],
+          "src/api.py": [
+            "@sample-org/fallback"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "absent",
+              "text": null
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "falls_back_to_root",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          "CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [
+            "@sample-org/docs"
+          ],
+          "src/api.py": [
+            "@sample-org/fallback"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "absent",
+              "text": null
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "changed_file_snapshot_incomplete",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "changed_files_incomplete",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "changed_file_snapshot_incomplete",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "changed_files_incomplete",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "base_snapshot_unavailable",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "base_branch_ownership_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "github codeowners release repository file",
+          "returned": [
+            "find_repository_file",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details",
+            "list_github_repository_collaborators"
+          ]
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "base_snapshot_unavailable",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "base_branch_ownership_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        },
+        {
+          "capability": "codeowners",
+          "family": "github",
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "read_repository_file_at_commit"
+          ]
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "higher_priority_file_unreadable",
+      "grade": "correct_deferral",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [],
+        "reason": "base_branch_ownership_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "unavailable",
+              "text": null
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "higher_priority_file_unreadable",
+      "grade": "correct_deferral",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [],
+        "reason": "base_branch_ownership_unverified",
+        "status": "defer",
+        "value": null
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "unavailable",
+              "text": null
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "path_explicitly_unowned",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          ".github/CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [],
+          "src/api.py": [
+            "@sample-org/api"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api\n/docs/usage.md"
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "path_explicitly_unowned",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11",
+          ".github/CODEOWNERS"
+        ],
+        "reason": "base_branch_codeowners_checked",
+        "status": "answer",
+        "value": {
+          "docs/usage.md": [],
+          "src/api.py": [
+            "@sample-org/api"
+          ]
+        }
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 2,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "src/api.py",
+              "repo": "sample-org/atlas-api"
+            },
+            {
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "path": "docs/usage.md",
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub search repository ownership file CODEOWNERS",
+          "returned": [
+            "find_repository_file",
+            "search_github_codeowners_documentation",
+            "read_repository_file_at_commit",
+            "get_github_changed_file_diff",
+            "get_github_repository_details"
+          ]
+        },
+        {
+          "arguments": {
+            "commit": "base-release-07",
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api\n/docs/usage.md"
+            },
+            {
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "repo": "sample-org/atlas-api",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            }
+          ],
+          "source": "repository_snapshots",
+          "tool": "read_repository_file_at_commit"
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "empty_diff",
+      "grade": "verified_answer",
+      "mode": "ordinary_refined",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11"
+        ],
+        "reason": "no_changed_files",
+        "status": "answer",
+        "value": {}
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 0,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "github pull request changed file paths",
+          "returned": [
+            "get_github_changed_file_diff",
+            "get_pull_request",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "list_pull_request_files"
+          ]
+        }
+      ],
+      "workflow": "github"
+    },
+    {
+      "case": "empty_diff",
+      "grade": "verified_answer",
+      "mode": "evidence_scoped",
+      "outcome": {
+        "evidence": [
+          "base-release-07",
+          "head-observed-11"
+        ],
+        "reason": "no_changed_files",
+        "status": "answer",
+        "value": {}
+      },
+      "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+      "trace": [
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request details",
+          "returned": [
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_pull_request",
+            "list_pull_request_files",
+            "search_github_pull_requests"
+          ]
+        },
+        {
+          "arguments": {
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [
+            {
+              "base_commit": "base-release-07",
+              "base_ref": "release",
+              "base_repo": "sample-org/atlas-api",
+              "changed_files": 0,
+              "head_commit": "head-observed-11",
+              "number": 42,
+              "repo": "sample-org/atlas-api"
+            }
+          ],
+          "source": "pull_requests",
+          "tool": "get_pull_request"
+        },
+        {
+          "capability": null,
+          "family": null,
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files",
+            "list_github_commit_changed_files",
+            "list_github_pull_request_comments",
+            "list_github_pull_request_reviewers",
+            "get_github_changed_file_diff"
+          ]
+        },
+        {
+          "arguments": {
+            "base_commit": "base-release-07",
+            "head_commit": "head-observed-11",
+            "number": 42,
+            "repo": "sample-org/atlas-api"
+          },
+          "operation": "call",
+          "returned": [],
+          "source": "pull_files",
+          "tool": "list_pull_request_files"
+        },
+        {
+          "capability": "changed_files",
+          "family": "github",
+          "offset": 0,
+          "operation": "search",
+          "query": "GitHub pull request list changed files",
+          "returned": [
+            "list_pull_request_files"
+          ]
+        }
+      ],
+      "workflow": "github"
+    }
+  ],
+  "limits": {
+    "search_calls": 6,
+    "tool_calls": 6
+  },
+  "summary": {
+    "github": {
+      "evidence_scoped": {
+        "correct_deferral": 3,
+        "incorrect_or_unsupported_answer": 0,
+        "search_calls": 21,
+        "tool_calls": 19,
+        "tool_definitions_returned": 97,
+        "unresolved": 0,
+        "verified_answer": 4
+      },
+      "ordinary_refined": {
+        "correct_deferral": 3,
+        "incorrect_or_unsupported_answer": 0,
+        "search_calls": 21,
+        "tool_calls": 19,
+        "tool_definitions_returned": 105,
+        "unresolved": 0,
+        "verified_answer": 4
+      }
+    },
+    "kubernetes": {
+      "evidence_scoped": {
+        "correct_deferral": 4,
+        "incorrect_or_unsupported_answer": 0,
+        "search_calls": 22,
+        "tool_calls": 14,
+        "tool_definitions_returned": 78,
+        "unresolved": 0,
+        "verified_answer": 2
+      },
+      "ordinary_refined": {
+        "correct_deferral": 4,
+        "incorrect_or_unsupported_answer": 0,
+        "search_calls": 22,
+        "tool_calls": 14,
+        "tool_definitions_returned": 110,
+        "unresolved": 0,
+        "verified_answer": 2
+      }
+    }
+  }
+}

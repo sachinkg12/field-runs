@@ -15,6 +15,8 @@ Each experiment is a complete folder. You can inspect what it does, recalculate 
 | [Tool permissions in Code Mode](experiments/code-mode-tool-permissions/README.md) | Checks MCP operations inside the local Code Mode executor and compares 72 live tasks in Python and Spring AI | Recalculate included provider records or run provider-free software cases |
 | [Ticket to release through Code Mode](experiments/ticket-to-release-code-mode/README.md) | Investigates a coding ticket, changes Python/Java code, verifies in isolated containers, pushes to a local test remote and saves a release decision | Recalculate the 64-task controlled comparison or run provider-free integration checks |
 | [Workload Authorization Grant](experiments/workload-authorization-grant/README.md) | Uses signed grants and local HTTP to admit two agents through one trust registration, allow reading and deny deletion | Run the walkthrough and all 17 tests; no credentials needed |
+| [Spring AI tool search](experiments/spring-ai-tool-search/README.md) | Compares model costs and answers with full tool definitions or model-led search | Recalculate 36 recorded runs or run the local rehearsal |
+| [Handling missing evidence in tool search](experiments/tool-search-missing-evidence/README.md) | Checks when a maintenance assistant should answer, ask, or defer after a tool lookup | Rebuild the saved traces with Python |
 
 MCP means Model Context Protocol, which connects AI applications to tools and data.
 

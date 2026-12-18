@@ -1,0 +1,46 @@
+{
+  "id": "spring-ai-tool-search",
+  "title": "Comparing tool selection policies in Spring AI",
+  "commands": {
+    "verify": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "verify"
+      ],
+      "provider_free": true
+    },
+    "rehearse": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "rehearse"
+      ],
+      "provider_free": true
+    },
+    "schedule": {
+      "argv": [
+        "python3",
+        "reproduce.py",
+        "schedule"
+      ],
+      "provider_free": true
+    },
+    "recorded": {
+      "argv": [
+        "python3",
+        "check_recorded.py"
+      ],
+      "provider_free": true
+    }
+  },
+  "reproducibility": {
+    "local_software": "The three selection policies execute actual local tools through Spring AI with prepared provider responses.",
+    "recorded_checks": "Recalculate charges and regrade answers for the 36 recorded shared-server runs. The journal reviewer also checks event consistency, cache policy and usage for a local full journal.",
+    "live_model_quality": "Fresh provider runs require explicit opt-in and a spending cap. The shared-server harness supports Claude Sonnet 5.5, Claude Opus 5.5 and GPT-6.1 Sol."
+  },
+  "pre_push": [
+    "verify",
+    "recorded"
+  ]
+}

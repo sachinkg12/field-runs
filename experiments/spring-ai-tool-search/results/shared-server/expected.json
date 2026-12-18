@@ -1,0 +1,10 @@
+{
+  "question": "Which inspection instruction applies to the circulation pump installed in Building A? Check the installation record and cite the procedure for that revision.",
+  "answer": "Record the sight-glass indicator and the seal-drain reading.",
+  "source": "CP-410-A/R4/inspection",
+  "revision": "R4",
+  "requiredTools": [
+    "find_centrifugal_pump_inventory",
+    "get_centrifugal_pump_inspection"
+  ]
+}

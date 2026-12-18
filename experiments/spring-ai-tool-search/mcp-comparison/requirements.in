@@ -1,0 +1,3 @@
+-r ../langchain-comparison/requirements.in
+fastmcp==4.2.7
+mcp==2.3.0

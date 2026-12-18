@@ -1,0 +1,2813 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "inputs_sha256": "d698852ee7ddedd42363cdfb17270e4b45c94ff7c910f069a33063d2d2083e03",
+  "weights_sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "queries": {
+    "centrifugal pump maintenance manual inspection procedure by revision": {
+      "description": {
+        "approved_rank": 2,
+        "archive_rank": 1,
+        "first_five": [
+          "get_centrifugal_pump_archived_inspection",
+          "get_centrifugal_pump_inspection",
+          "get_centrifugal_pump_maintenance",
+          "get_centrifugal_pump_warranty_inspection",
+          "get_centrifugal_pump_troubleshooting"
+        ],
+        "ranked": [
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.87204701
+          },
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.87061733
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.86502153
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.85775763
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.85234636
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.85023552
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.84974229
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.84967089
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.84826064
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.8332094
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.81531906
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.80253285
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.80148631
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.79909933
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.7905277
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.78943497
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.78744537
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.78740758
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.78596789
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.7845692
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.77773863
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.76705599
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.75924802
+          },
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.75114834
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.7414785
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.74068034
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.74004608
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.73930717
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.73916578
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.73809856
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.7373929
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.73589408
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.73583448
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.73576516
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.73284847
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.72378242
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.72364491
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.72293913
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.72000062
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.71847904
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.71841288
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.71829015
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.71715164
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.71681988
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.71563667
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.71539062
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.71512938
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.71330106
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.71112496
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.71088725
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.71045804
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.708242
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.70795405
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.70512718
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.70414519
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.70373183
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.70054519
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.69856393
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.69783849
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.68805319
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.68659639
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.65105367
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.64198136
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.63862687
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.63560504
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.51947683
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.51197684
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.50692296
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.50483644
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.4987953
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.49796158
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.49790311
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.48585314
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.48153797
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.476374
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.47600502
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.47566757
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.47166419
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.46746606
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.46532238
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.46504593
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.46346006
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.46255568
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.46200454
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.46159858
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.46149632
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.46127069
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.46068829
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.4597027
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.45848763
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.45832807
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.45681107
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.45536464
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.45391995
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.45281693
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.4511016
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.4490259
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.4489933
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.43932599
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.43630588
+          }
+        ]
+      },
+      "name_and_description": {
+        "approved_rank": 1,
+        "archive_rank": 2,
+        "first_five": [
+          "get_centrifugal_pump_inspection",
+          "get_centrifugal_pump_archived_inspection",
+          "get_centrifugal_pump_maintenance",
+          "get_centrifugal_pump_return_to_service_inspection",
+          "get_centrifugal_pump_warranty_inspection"
+        ],
+        "ranked": [
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.86986947
+          },
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.8647635
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.8563323
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.84429431
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.84189206
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.83890837
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.83481342
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.83430809
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.83035249
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.82407087
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.78994495
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.77423912
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.77239037
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.77166319
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.76630366
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.75897366
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.75495839
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.74870175
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.74577034
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.74522668
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.74062496
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.73702306
+          },
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.71532023
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.71491313
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.71403772
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.71239305
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.71112466
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.71110207
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.70693743
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.7036044
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.70215958
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.70051599
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.69883901
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.69843638
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.69601619
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.69495076
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.69315392
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.69260824
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.68952912
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.6875872
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.68671048
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.68613571
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.68236935
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.68208778
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.68185735
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.68059635
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.6801033
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.67619097
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.67559075
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.67540628
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.67520815
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.67493331
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.67462492
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.67058855
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.67051584
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.66743761
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.6655876
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.66180092
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.6516993
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.64582068
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.64427447
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.60612631
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.60136163
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.59656078
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.59124362
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.49733895
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.49540567
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.48745984
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.48402748
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.4798083
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.47890171
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.47251919
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.47164813
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.46011978
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.46008915
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.45463789
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.45367864
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.4536261
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.44893223
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.44701785
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.44488195
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.43917307
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.43906441
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.43892834
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.43794319
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.43622586
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.43573648
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.43529806
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.43493453
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.43485409
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.43456972
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.43403649
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.43275973
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.42875898
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.42566407
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.4255996
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.42342567
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.41808477
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.4145703
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.39961451
+          }
+        ]
+      }
+    },
+    "maintenance manual inspection procedure centrifugal pump revision": {
+      "description": {
+        "approved_rank": 3,
+        "archive_rank": 1,
+        "first_five": [
+          "get_centrifugal_pump_archived_inspection",
+          "get_centrifugal_pump_maintenance",
+          "get_centrifugal_pump_inspection",
+          "get_centrifugal_pump_warranty_inspection",
+          "get_centrifugal_pump_vendor_inspection"
+        ],
+        "ranked": [
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.85950404
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.8580786
+          },
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.8558712
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.85126567
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.84103906
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.84073067
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.84014702
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.83890039
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.83660638
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.82258606
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.8109417
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.7923497
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.78948694
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.78580201
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.78094202
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.7796669
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.7744559
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.77444357
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.77259129
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.77072489
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.76283497
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.75417084
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.75130284
+          },
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.74477184
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.73447162
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.73109221
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.72887069
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.72474903
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.72403902
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.72370076
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.72206652
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.72120374
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.7202698
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.71891367
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.71623784
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.71541077
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.71501034
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.71231371
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.70882356
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.70854557
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.70658296
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.70629591
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.70558697
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.70257932
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.70255321
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.70232373
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.7019136
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.70172417
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.70152396
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.70116436
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.70072603
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.70018375
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.69934738
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.69573671
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.69524485
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.69206351
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.68970084
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.68581146
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.68445134
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.67912573
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.67747629
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.65318161
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.6358673
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.63564479
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.63550425
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.51292378
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.51187962
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.50601977
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.50304842
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.49879307
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.49601993
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.48977336
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.48663041
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.48050249
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.4756363
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.47449523
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.47373977
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.47073644
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.46587777
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.46398446
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.46310034
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.46242252
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.46215722
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.46211803
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.46178308
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.46135855
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.4600367
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.45983055
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.45723733
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.45706728
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.45667532
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.45603105
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.45257619
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.45241526
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.45184085
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.44860184
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.44655535
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.44411263
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.43824646
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.43767467
+          }
+        ]
+      },
+      "name_and_description": {
+        "approved_rank": 2,
+        "archive_rank": 1,
+        "first_five": [
+          "get_centrifugal_pump_archived_inspection",
+          "get_centrifugal_pump_inspection",
+          "get_centrifugal_pump_maintenance",
+          "get_centrifugal_pump_warranty_inspection",
+          "get_centrifugal_pump_return_to_service_inspection"
+        ],
+        "ranked": [
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.85773563
+          },
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.8571642
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.85278141
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.83991498
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.83794022
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.82888138
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.82872981
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.82686102
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.81997353
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.81530529
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.78858447
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.77166986
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.76063025
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.75751323
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.75638384
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.74821323
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.74431628
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.73897189
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.73893172
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.73112613
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.72533745
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.72502559
+          },
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.71197271
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.70969814
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.70111275
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.69709319
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.69623369
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.69471383
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.69435066
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.69430047
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.69366443
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.69352883
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.68806571
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.68800122
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.68577719
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.68384171
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.68340605
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.68231231
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.68162316
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.67877018
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.67614728
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.67586505
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.6749258
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.67056644
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.66983455
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.66680425
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.66678405
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.66654301
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.66514397
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.66415632
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.66403288
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.66257823
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.66119128
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.66000837
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.65969974
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.6595602
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.65905797
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.65252388
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.65193361
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.63824546
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.63674265
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.60804731
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.59518164
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.59263903
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.58695352
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.4974404
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.48789695
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.48377216
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.47649091
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.47606409
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.47369289
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.47079676
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.47001225
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.45765889
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.45629522
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.45097494
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.44896266
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.44857773
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.44557613
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.44234532
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.44112653
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.43901646
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.43832129
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.43784499
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.43625847
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.43598473
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.43528801
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.43472594
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.43338755
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.4328467
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.43014985
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.42996708
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.42659885
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.42519283
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.42386609
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.42306501
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.423017
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.41625911
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.4116773
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.39682335
+          }
+        ]
+      }
+    },
+    "maintenance manual inspection procedure by asset revision": {
+      "description": {
+        "approved_rank": 26,
+        "archive_rank": 6,
+        "first_five": [
+          "get_belt_conveyor_maintenance",
+          "get_belt_conveyor_archived_inspection",
+          "get_plate_heat_exchanger_maintenance",
+          "get_diaphragm_pump_maintenance",
+          "get_diaphragm_pump_archived_inspection"
+        ],
+        "ranked": [
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.73476386
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.72186011
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.72030061
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.71585488
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.71561122
+          },
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.71303517
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.71276349
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.71216083
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.71154797
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.70969385
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.70512456
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.70391321
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.70253736
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.70148504
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.700517
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.70003116
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.69956869
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.69804525
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.69800133
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.69726259
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.69691294
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.69632381
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.69500434
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.69346583
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.69346261
+          },
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.69312102
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.68999207
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.68983853
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.68965232
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.68937647
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.68924057
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.68916947
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.68875402
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.68697506
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.68615139
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.68361169
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.68330753
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.6822592
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.68033564
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.67998683
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.67887902
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.67810971
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.67809254
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.67751449
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.6771068
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.67545211
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.67204845
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.67200679
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.67115188
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.6684112
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.66829383
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.66820693
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.66736752
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.6668424
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.66680181
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.66457796
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.66145074
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.65810531
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.65567148
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.6545468
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.6539312
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.6500054
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.6457659
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.64158398
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.63150018
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.50478679
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.50144047
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.50129718
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.50030547
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.493761
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.48174018
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.47875229
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.47771373
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.47287336
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.47057575
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.46715829
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.46681929
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.46508083
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.46453905
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.46404138
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.46352932
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.46172726
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.46125802
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.45462888
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.45043993
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.44937223
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.44603795
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.44257236
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.43738136
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.43708089
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.43673998
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.43084291
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.42685527
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.42516845
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.42484587
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.41947001
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.41834599
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.41661254
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.40672031
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.38786888
+          }
+        ]
+      },
+      "name_and_description": {
+        "approved_rank": 21,
+        "archive_rank": 4,
+        "first_five": [
+          "get_belt_conveyor_maintenance",
+          "get_belt_conveyor_archived_inspection",
+          "get_diaphragm_pump_archived_inspection",
+          "get_centrifugal_pump_archived_inspection",
+          "get_air_handler_archived_inspection"
+        ],
+        "ranked": [
+          {
+            "name": "get_belt_conveyor_maintenance",
+            "cosine": 0.69964963
+          },
+          {
+            "name": "get_belt_conveyor_archived_inspection",
+            "cosine": 0.69846958
+          },
+          {
+            "name": "get_diaphragm_pump_archived_inspection",
+            "cosine": 0.69320089
+          },
+          {
+            "name": "get_centrifugal_pump_archived_inspection",
+            "cosine": 0.68844634
+          },
+          {
+            "name": "get_air_handler_archived_inspection",
+            "cosine": 0.68128884
+          },
+          {
+            "name": "get_belt_conveyor_inspection",
+            "cosine": 0.67781812
+          },
+          {
+            "name": "get_plate_heat_exchanger_maintenance",
+            "cosine": 0.67646307
+          },
+          {
+            "name": "get_diaphragm_pump_maintenance",
+            "cosine": 0.67535043
+          },
+          {
+            "name": "get_diaphragm_pump_inspection",
+            "cosine": 0.67378706
+          },
+          {
+            "name": "get_air_compressor_archived_inspection",
+            "cosine": 0.67332387
+          },
+          {
+            "name": "get_diaphragm_pump_commissioning_inspection",
+            "cosine": 0.67111528
+          },
+          {
+            "name": "get_belt_conveyor_commissioning_inspection",
+            "cosine": 0.66986525
+          },
+          {
+            "name": "get_plate_heat_exchanger_inspection",
+            "cosine": 0.66875708
+          },
+          {
+            "name": "get_air_handler_inspection",
+            "cosine": 0.66614872
+          },
+          {
+            "name": "get_air_handler_maintenance",
+            "cosine": 0.66558987
+          },
+          {
+            "name": "get_diaphragm_pump_return_to_service_inspection",
+            "cosine": 0.6654712
+          },
+          {
+            "name": "get_belt_conveyor_return_to_service_inspection",
+            "cosine": 0.66409296
+          },
+          {
+            "name": "get_belt_conveyor_vendor_inspection",
+            "cosine": 0.661282
+          },
+          {
+            "name": "get_centrifugal_pump_commissioning_inspection",
+            "cosine": 0.66092682
+          },
+          {
+            "name": "get_centrifugal_pump_maintenance",
+            "cosine": 0.6598829
+          },
+          {
+            "name": "get_centrifugal_pump_inspection",
+            "cosine": 0.65921682
+          },
+          {
+            "name": "get_air_compressor_maintenance",
+            "cosine": 0.65899462
+          },
+          {
+            "name": "get_diaphragm_pump_training_inspection",
+            "cosine": 0.65761787
+          },
+          {
+            "name": "get_belt_conveyor_warranty_inspection",
+            "cosine": 0.65742713
+          },
+          {
+            "name": "get_diaphragm_pump_warranty_inspection",
+            "cosine": 0.65543741
+          },
+          {
+            "name": "find_belt_conveyor_inventory",
+            "cosine": 0.65433276
+          },
+          {
+            "name": "get_belt_conveyor_training_inspection",
+            "cosine": 0.65412921
+          },
+          {
+            "name": "get_diaphragm_pump_vendor_inspection",
+            "cosine": 0.65366095
+          },
+          {
+            "name": "get_air_compressor_inspection",
+            "cosine": 0.65289819
+          },
+          {
+            "name": "get_centrifugal_pump_return_to_service_inspection",
+            "cosine": 0.65246207
+          },
+          {
+            "name": "get_air_handler_commissioning_inspection",
+            "cosine": 0.6502139
+          },
+          {
+            "name": "get_belt_conveyor_troubleshooting",
+            "cosine": 0.64811176
+          },
+          {
+            "name": "get_diaphragm_pump_seasonal_inspection",
+            "cosine": 0.64805251
+          },
+          {
+            "name": "get_centrifugal_pump_training_inspection",
+            "cosine": 0.64612651
+          },
+          {
+            "name": "get_centrifugal_pump_vendor_inspection",
+            "cosine": 0.64521998
+          },
+          {
+            "name": "find_diaphragm_pump_inventory",
+            "cosine": 0.64335793
+          },
+          {
+            "name": "get_belt_conveyor_seasonal_inspection",
+            "cosine": 0.64334893
+          },
+          {
+            "name": "get_air_handler_return_to_service_inspection",
+            "cosine": 0.64309096
+          },
+          {
+            "name": "get_air_compressor_commissioning_inspection",
+            "cosine": 0.64283389
+          },
+          {
+            "name": "get_centrifugal_pump_warranty_inspection",
+            "cosine": 0.64280975
+          },
+          {
+            "name": "find_centrifugal_pump_inventory",
+            "cosine": 0.64195651
+          },
+          {
+            "name": "find_plate_heat_exchanger_inventory",
+            "cosine": 0.63898516
+          },
+          {
+            "name": "get_centrifugal_pump_seasonal_inspection",
+            "cosine": 0.63674986
+          },
+          {
+            "name": "get_air_handler_warranty_inspection",
+            "cosine": 0.63636202
+          },
+          {
+            "name": "get_air_compressor_return_to_service_inspection",
+            "cosine": 0.63629162
+          },
+          {
+            "name": "get_air_handler_training_inspection",
+            "cosine": 0.63511491
+          },
+          {
+            "name": "get_air_handler_vendor_inspection",
+            "cosine": 0.63384926
+          },
+          {
+            "name": "find_air_handler_inventory",
+            "cosine": 0.63171339
+          },
+          {
+            "name": "get_air_compressor_warranty_inspection",
+            "cosine": 0.62906319
+          },
+          {
+            "name": "get_air_handler_seasonal_inspection",
+            "cosine": 0.62789738
+          },
+          {
+            "name": "find_air_compressor_inventory",
+            "cosine": 0.62774462
+          },
+          {
+            "name": "get_diaphragm_pump_troubleshooting",
+            "cosine": 0.62508482
+          },
+          {
+            "name": "get_air_compressor_training_inspection",
+            "cosine": 0.62426186
+          },
+          {
+            "name": "get_air_compressor_seasonal_inspection",
+            "cosine": 0.62394363
+          },
+          {
+            "name": "get_plate_heat_exchanger_troubleshooting",
+            "cosine": 0.62278634
+          },
+          {
+            "name": "get_air_compressor_vendor_inspection",
+            "cosine": 0.62253165
+          },
+          {
+            "name": "get_belt_conveyor_service_bulletin",
+            "cosine": 0.62163061
+          },
+          {
+            "name": "get_air_handler_troubleshooting",
+            "cosine": 0.6125254
+          },
+          {
+            "name": "get_plate_heat_exchanger_service_bulletin",
+            "cosine": 0.61068171
+          },
+          {
+            "name": "get_centrifugal_pump_troubleshooting",
+            "cosine": 0.60603273
+          },
+          {
+            "name": "get_diaphragm_pump_service_bulletin",
+            "cosine": 0.60587353
+          },
+          {
+            "name": "get_air_compressor_troubleshooting",
+            "cosine": 0.60256732
+          },
+          {
+            "name": "get_centrifugal_pump_service_bulletin",
+            "cosine": 0.59496456
+          },
+          {
+            "name": "get_air_handler_service_bulletin",
+            "cosine": 0.59377962
+          },
+          {
+            "name": "get_air_compressor_service_bulletin",
+            "cosine": 0.58049113
+          },
+          {
+            "name": "get_library_borrowing_window",
+            "cosine": 0.48742676
+          },
+          {
+            "name": "get_library_return_slot",
+            "cosine": 0.48190635
+          },
+          {
+            "name": "get_garden_seed_notice",
+            "cosine": 0.47149956
+          },
+          {
+            "name": "get_garden_bench_count",
+            "cosine": 0.46862999
+          },
+          {
+            "name": "get_mail_return_tray",
+            "cosine": 0.46581942
+          },
+          {
+            "name": "get_library_periodical_shelf",
+            "cosine": 0.46443048
+          },
+          {
+            "name": "get_cafe_reusable_cups",
+            "cosine": 0.46380132
+          },
+          {
+            "name": "get_garden_map_board",
+            "cosine": 0.4521701
+          },
+          {
+            "name": "get_mail_courier_point",
+            "cosine": 0.45188814
+          },
+          {
+            "name": "get_library_public_catalog",
+            "cosine": 0.45042312
+          },
+          {
+            "name": "get_garden_bed_count",
+            "cosine": 0.44764328
+          },
+          {
+            "name": "get_meeting_room_accessibility",
+            "cosine": 0.44275644
+          },
+          {
+            "name": "get_meeting_room_display",
+            "cosine": 0.44169253
+          },
+          {
+            "name": "get_meeting_room_layout",
+            "cosine": 0.43925336
+          },
+          {
+            "name": "get_library_map_shelf",
+            "cosine": 0.43901891
+          },
+          {
+            "name": "get_cafe_outdoor_tables",
+            "cosine": 0.43627903
+          },
+          {
+            "name": "get_garden_path_map",
+            "cosine": 0.42898196
+          },
+          {
+            "name": "get_mail_envelope_sizes",
+            "cosine": 0.42855912
+          },
+          {
+            "name": "get_mail_label_location",
+            "cosine": 0.42287034
+          },
+          {
+            "name": "get_meeting_room_floor",
+            "cosine": 0.42282587
+          },
+          {
+            "name": "get_mail_sorting_location",
+            "cosine": 0.42108634
+          },
+          {
+            "name": "get_mail_collection_time",
+            "cosine": 0.41860753
+          },
+          {
+            "name": "get_cafe_water_station",
+            "cosine": 0.41844311
+          },
+          {
+            "name": "get_meeting_room_booking_desk",
+            "cosine": 0.41770035
+          },
+          {
+            "name": "get_meeting_room_capacity",
+            "cosine": 0.41559246
+          },
+          {
+            "name": "get_garden_bird_list",
+            "cosine": 0.41485846
+          },
+          {
+            "name": "get_library_opening_hours",
+            "cosine": 0.41330093
+          },
+          {
+            "name": "get_cafe_seating_area",
+            "cosine": 0.40868092
+          },
+          {
+            "name": "get_library_reading_room_seats",
+            "cosine": 0.4035908
+          },
+          {
+            "name": "get_garden_opening_hours",
+            "cosine": 0.40238339
+          },
+          {
+            "name": "get_mail_dispatch_days",
+            "cosine": 0.39620918
+          },
+          {
+            "name": "get_cafe_menu_board",
+            "cosine": 0.3923755
+          },
+          {
+            "name": "get_cafe_lunch_hours",
+            "cosine": 0.38755167
+          },
+          {
+            "name": "get_meeting_room_hours",
+            "cosine": 0.38645491
+          },
+          {
+            "name": "get_cafe_breakfast_hours",
+            "cosine": 0.37361318
+          }
+        ]
+      }
+    }
+  },
+  "observations": [
+    {
+      "trial": "initial-100-chained-pump-search-0-opus",
+      "framework": "spring-ai",
+      "query": "centrifugal pump maintenance manual inspection procedure by revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 3,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_return_to_service_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 3,
+          "archive_rank": 2,
+          "first_five": [
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_seasonal_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 2,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_warranty_inspection",
+            "get_centrifugal_pump_troubleshooting"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 1,
+          "archive_rank": 2,
+          "first_five": [
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_return_to_service_inspection",
+            "get_centrifugal_pump_warranty_inspection"
+          ]
+        }
+      }
+    },
+    {
+      "trial": "repeat-100-chained-pump-search-1-opus",
+      "framework": "spring-ai",
+      "query": "maintenance manual inspection procedure centrifugal pump revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 3,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_return_to_service_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 3,
+          "archive_rank": 2,
+          "first_five": [
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_seasonal_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 3,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_warranty_inspection",
+            "get_centrifugal_pump_vendor_inspection"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 2,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_warranty_inspection",
+            "get_centrifugal_pump_return_to_service_inspection"
+          ]
+        }
+      }
+    },
+    {
+      "trial": "repeat-100-chained-pump-search-2-opus",
+      "framework": "spring-ai",
+      "query": "centrifugal pump maintenance manual inspection procedure by revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 3,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_return_to_service_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 3,
+          "archive_rank": 2,
+          "first_five": [
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_commissioning_inspection",
+            "get_centrifugal_pump_seasonal_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 2,
+          "archive_rank": 1,
+          "first_five": [
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_warranty_inspection",
+            "get_centrifugal_pump_troubleshooting"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 1,
+          "archive_rank": 2,
+          "first_five": [
+            "get_centrifugal_pump_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_centrifugal_pump_maintenance",
+            "get_centrifugal_pump_return_to_service_inspection",
+            "get_centrifugal_pump_warranty_inspection"
+          ]
+        }
+      }
+    },
+    {
+      "trial": "initial-100-chained-pump-search-0-opus",
+      "framework": "langchain",
+      "query": "maintenance manual inspection procedure by asset revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 31,
+          "archive_rank": 4,
+          "first_five": [
+            "get_air_compressor_archived_inspection",
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 20,
+          "archive_rank": 3,
+          "first_five": [
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_air_compressor_archived_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 26,
+          "archive_rank": 6,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_plate_heat_exchanger_maintenance",
+            "get_diaphragm_pump_maintenance",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 21,
+          "archive_rank": 4,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_air_handler_archived_inspection"
+          ]
+        }
+      }
+    },
+    {
+      "trial": "repeat-100-chained-pump-search-1-opus",
+      "framework": "langchain",
+      "query": "maintenance manual inspection procedure by asset revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 31,
+          "archive_rank": 4,
+          "first_five": [
+            "get_air_compressor_archived_inspection",
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 20,
+          "archive_rank": 3,
+          "first_five": [
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_air_compressor_archived_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 26,
+          "archive_rank": 6,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_plate_heat_exchanger_maintenance",
+            "get_diaphragm_pump_maintenance",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 21,
+          "archive_rank": 4,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_air_handler_archived_inspection"
+          ]
+        }
+      }
+    },
+    {
+      "trial": "repeat-100-chained-pump-search-2-opus",
+      "framework": "langchain",
+      "query": "maintenance manual inspection procedure by asset revision",
+      "lexical": {
+        "spring-ai": {
+          "approved_rank": 31,
+          "archive_rank": 4,
+          "first_five": [
+            "get_air_compressor_archived_inspection",
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "langchain": {
+          "approved_rank": 20,
+          "archive_rank": 3,
+          "first_five": [
+            "get_air_handler_archived_inspection",
+            "get_belt_conveyor_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_air_compressor_archived_inspection"
+          ]
+        }
+      },
+      "semantic": {
+        "description": {
+          "approved_rank": 26,
+          "archive_rank": 6,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_plate_heat_exchanger_maintenance",
+            "get_diaphragm_pump_maintenance",
+            "get_diaphragm_pump_archived_inspection"
+          ]
+        },
+        "name_and_description": {
+          "approved_rank": 21,
+          "archive_rank": 4,
+          "first_five": [
+            "get_belt_conveyor_maintenance",
+            "get_belt_conveyor_archived_inspection",
+            "get_diaphragm_pump_archived_inspection",
+            "get_centrifugal_pump_archived_inspection",
+            "get_air_handler_archived_inspection"
+          ]
+        }
+      }
+    }
+  ]
+}

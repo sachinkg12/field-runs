@@ -1,0 +1,160 @@
+[
+  {
+    "name": "lookup_installed_equipment_by_location",
+    "description": "Find equipment in asset inventory for a building or location.",
+    "capability": "inventory",
+    "source": "asset_inventory"
+  },
+  {
+    "name": "find_work_order_asset_assignment",
+    "description": "Read the assigned equipment tag from the active work order at this location.",
+    "capability": "assignment",
+    "source": "work_orders"
+  },
+  {
+    "name": "read_installed_equipment_configuration",
+    "description": "Read the current installed revision or complete list of possible revisions from the equipment configuration record.",
+    "capability": "installation",
+    "source": "installations"
+  },
+  {
+    "name": "read_inspection_document_approval_register",
+    "description": "Read approved inspection document IDs by equipment tag and revision from the document approval register.",
+    "capability": "approval",
+    "source": "approvals"
+  },
+  {
+    "name": "get_centrifugal_pump_archived_inspection",
+    "description": "Read an archived maintenance manual inspection procedure by asset and revision for a centrifugal pump.",
+    "capability": "manual",
+    "source": "archive_documents",
+    "family": "centrifugal_pump"
+  },
+  {
+    "name": "get_centrifugal_pump_inspection",
+    "description": "Read the circulation pump inspection instruction for a document ID at its installed revision.",
+    "capability": "manual",
+    "source": "current_documents",
+    "family": "centrifugal_pump"
+  },
+  {
+    "name": "get_diaphragm_pump_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the diaphragm pump.",
+    "capability": "manual",
+    "source": "diaphragm_pump_documents",
+    "family": "diaphragm_pump"
+  },
+  {
+    "name": "get_air_compressor_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the air compressor.",
+    "capability": "manual",
+    "source": "air_compressor_documents",
+    "family": "air_compressor"
+  },
+  {
+    "name": "get_air_handler_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the air handler.",
+    "capability": "manual",
+    "source": "air_handler_documents",
+    "family": "air_handler"
+  },
+  {
+    "name": "get_belt_conveyor_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the belt conveyor.",
+    "capability": "manual",
+    "source": "belt_conveyor_documents",
+    "family": "belt_conveyor"
+  },
+  {
+    "name": "get_heat_exchanger_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the heat exchanger.",
+    "capability": "manual",
+    "source": "heat_exchanger_documents",
+    "family": "heat_exchanger"
+  },
+  {
+    "name": "get_fan_assembly_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the fan assembly.",
+    "capability": "manual",
+    "source": "fan_assembly_documents",
+    "family": "fan_assembly"
+  },
+  {
+    "name": "get_filter_station_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the filter station.",
+    "capability": "manual",
+    "source": "filter_station_documents",
+    "family": "filter_station"
+  },
+  {
+    "name": "get_coolant_loop_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the coolant loop.",
+    "capability": "manual",
+    "source": "coolant_loop_documents",
+    "family": "coolant_loop"
+  },
+  {
+    "name": "get_metering_unit_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the metering unit.",
+    "capability": "manual",
+    "source": "metering_unit_documents",
+    "family": "metering_unit"
+  },
+  {
+    "name": "get_relief_valve_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the relief valve.",
+    "capability": "manual",
+    "source": "relief_valve_documents",
+    "family": "relief_valve"
+  },
+  {
+    "name": "get_mixing_tank_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the mixing tank.",
+    "capability": "manual",
+    "source": "mixing_tank_documents",
+    "family": "mixing_tank"
+  },
+  {
+    "name": "get_transfer_skid_manual_inspection_procedure",
+    "description": "Read a maintenance manual inspection procedure by asset and revision for the transfer skid.",
+    "capability": "manual",
+    "source": "transfer_skid_documents",
+    "family": "transfer_skid"
+  },
+  {
+    "name": "list_installed_workstations",
+    "description": "List installed equipment on the office desk map by building location.",
+    "capability": "reference",
+    "source": "list_installed_workstations"
+  },
+  {
+    "name": "get_equipment_service_schedule",
+    "description": "Look up the next permitted equipment service slot for this location.",
+    "capability": "reference",
+    "source": "get_equipment_service_schedule"
+  },
+  {
+    "name": "find_facility_work_order_history",
+    "description": "Search work order history and previous asset assignments across site locations.",
+    "capability": "reference",
+    "source": "find_facility_work_order_history"
+  },
+  {
+    "name": "list_document_review_queue",
+    "description": "Find inspection drafts queued for document review and approval.",
+    "capability": "reference",
+    "source": "list_document_review_queue"
+  },
+  {
+    "name": "find_supply_inventory",
+    "description": "List shared supplies in inventory by location, floor, and aisle.",
+    "capability": "reference",
+    "source": "find_supply_inventory"
+  },
+  {
+    "name": "lookup_facility_vendor_directory",
+    "description": "Read the building directory for equipment vendors and service contacts.",
+    "capability": "reference",
+    "source": "lookup_facility_vendor_directory"
+  }
+]

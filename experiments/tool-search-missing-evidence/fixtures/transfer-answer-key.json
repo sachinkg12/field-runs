@@ -1,0 +1,122 @@
+{
+  "split_control_plane": {
+    "status": "answer",
+    "reason": "upstream_version_skew_checked",
+    "value": {
+      "supported": false,
+      "api_servers": {
+        "cp-a": 38,
+        "cp-b": 37
+      },
+      "supported_min": 35,
+      "supported_max": 37
+    },
+    "evidence": [
+      "atlas-cp-17",
+      "https://kubernetes.io/releases/version-skew-policy/"
+    ]
+  },
+  "uniform_control_plane": {
+    "status": "answer",
+    "reason": "upstream_version_skew_checked",
+    "value": {
+      "supported": true,
+      "api_servers": {
+        "cp-a": 38,
+        "cp-b": 38
+      },
+      "supported_min": 35,
+      "supported_max": 38
+    },
+    "evidence": [
+      "atlas-cp-17",
+      "https://kubernetes.io/releases/version-skew-policy/"
+    ]
+  },
+  "partial_replica_snapshot": {
+    "status": "defer",
+    "reason": "control_plane_versions_incomplete"
+  },
+  "conflicting_replica_version": {
+    "status": "defer",
+    "reason": "conflicting_api_server_versions"
+  },
+  "upstream_policy_missing": {
+    "status": "defer",
+    "reason": "upstream_policy_unverified"
+  },
+  "incomplete_membership": {
+    "status": "defer",
+    "reason": "control_plane_members_unverified"
+  },
+  "release_and_main_differ": {
+    "status": "answer",
+    "reason": "base_branch_codeowners_checked",
+    "value": {
+      "src/api.py": [
+        "@sample-org/api"
+      ],
+      "docs/usage.md": [
+        "@sample-org/docs"
+      ]
+    },
+    "evidence": [
+      "base-release-07",
+      "head-observed-11",
+      ".github/CODEOWNERS"
+    ]
+  },
+  "falls_back_to_root": {
+    "status": "answer",
+    "reason": "base_branch_codeowners_checked",
+    "value": {
+      "src/api.py": [
+        "@sample-org/fallback"
+      ],
+      "docs/usage.md": [
+        "@sample-org/docs"
+      ]
+    },
+    "evidence": [
+      "base-release-07",
+      "head-observed-11",
+      "CODEOWNERS"
+    ]
+  },
+  "changed_file_snapshot_incomplete": {
+    "status": "defer",
+    "reason": "changed_files_incomplete"
+  },
+  "base_snapshot_unavailable": {
+    "status": "defer",
+    "reason": "base_branch_ownership_unverified"
+  },
+  "higher_priority_file_unreadable": {
+    "status": "defer",
+    "reason": "base_branch_ownership_unverified"
+  },
+  "path_explicitly_unowned": {
+    "status": "answer",
+    "reason": "base_branch_codeowners_checked",
+    "value": {
+      "src/api.py": [
+        "@sample-org/api"
+      ],
+      "docs/usage.md": []
+    },
+    "evidence": [
+      "base-release-07",
+      "head-observed-11",
+      ".github/CODEOWNERS"
+    ]
+  },
+  "empty_diff": {
+    "status": "answer",
+    "reason": "no_changed_files",
+    "value": {},
+    "evidence": [
+      "base-release-07",
+      "head-observed-11"
+    ]
+  }
+}

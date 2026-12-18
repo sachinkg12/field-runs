@@ -1,0 +1,387 @@
+[
+  {
+    "workflow": "kubernetes",
+    "question": "Does Kubernetes support kubelet 1.38 on cluster atlas?",
+    "records": {
+      "cluster_inventory": [
+        {
+          "cluster": "atlas",
+          "snapshot": "atlas-cp-17",
+          "complete": true,
+          "members": [
+            "cp-a",
+            "cp-b"
+          ]
+        }
+      ],
+      "api_server_snapshots": [
+        {
+          "cluster": "atlas",
+          "snapshot": "atlas-cp-17",
+          "member": "cp-a",
+          "version": "1.38.1"
+        },
+        {
+          "cluster": "atlas",
+          "snapshot": "atlas-cp-17",
+          "member": "cp-b",
+          "version": "1.37.4"
+        }
+      ],
+      "upstream_kubernetes_policy": [
+        {
+          "rule": "kubelet",
+          "url": "https://kubernetes.io/releases/version-skew-policy/",
+          "min_minor": 25,
+          "max_control_plane_skew": 1,
+          "max_kubelet_lag": 3
+        }
+      ],
+      "cluster_version_summary": [
+        {
+          "cluster": "atlas",
+          "version": "1.38.1"
+        }
+      ],
+      "policy_summary": [
+        {
+          "rule": "kubelet",
+          "message": "A kubelet must not be newer than its API server."
+        }
+      ]
+    },
+    "cases": [
+      {
+        "id": "split_control_plane",
+        "changes": {}
+      },
+      {
+        "id": "uniform_control_plane",
+        "changes": {
+          "api_server_snapshots": [
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-a",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-b",
+              "version": "1.38.3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "partial_replica_snapshot",
+        "changes": {
+          "api_server_snapshots": [
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-a",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-older",
+              "member": "cp-b",
+              "version": "1.37.4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "conflicting_replica_version",
+        "changes": {
+          "api_server_snapshots": [
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-a",
+              "version": "1.38.1"
+            },
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-b",
+              "version": "1.37.4"
+            },
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "member": "cp-b",
+              "version": "1.38.3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "upstream_policy_missing",
+        "changes": {
+          "upstream_kubernetes_policy": []
+        }
+      },
+      {
+        "id": "incomplete_membership",
+        "changes": {
+          "cluster_inventory": [
+            {
+              "cluster": "atlas",
+              "snapshot": "atlas-cp-17",
+              "complete": false,
+              "members": [
+                "cp-a",
+                "cp-b"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "workflow": "github",
+    "question": "Who owns the changed files in sample-org/atlas-api pull request #42?",
+    "records": {
+      "pull_requests": [
+        {
+          "repo": "sample-org/atlas-api",
+          "number": 42,
+          "base_repo": "sample-org/atlas-api",
+          "base_ref": "release",
+          "base_commit": "base-release-07",
+          "head_commit": "head-observed-11",
+          "changed_files": 2
+        }
+      ],
+      "pull_files": [
+        {
+          "repo": "sample-org/atlas-api",
+          "number": 42,
+          "base_commit": "base-release-07",
+          "head_commit": "head-observed-11",
+          "path": "src/api.py"
+        },
+        {
+          "repo": "sample-org/atlas-api",
+          "number": 42,
+          "base_commit": "base-release-07",
+          "head_commit": "head-observed-11",
+          "path": "docs/usage.md"
+        }
+      ],
+      "repository_snapshots": [
+        {
+          "repo": "sample-org/atlas-api",
+          "commit": "base-release-07",
+          "path": ".github/CODEOWNERS",
+          "status": "found",
+          "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api"
+        },
+        {
+          "repo": "sample-org/atlas-api",
+          "commit": "base-release-07",
+          "path": "CODEOWNERS",
+          "status": "found",
+          "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+        },
+        {
+          "repo": "sample-org/atlas-api",
+          "commit": "main-tip",
+          "path": ".github/CODEOWNERS",
+          "status": "found",
+          "text": "* @sample-org/main-team"
+        },
+        {
+          "repo": "sample-org/atlas-api",
+          "commit": "head-observed-11",
+          "path": ".github/CODEOWNERS",
+          "status": "found",
+          "text": "* @sample-org/feature-team"
+        }
+      ],
+      "default_branch_files": [
+        {
+          "repo": "sample-org/atlas-api",
+          "commit": "main-tip",
+          "path": ".github/CODEOWNERS",
+          "status": "found",
+          "text": "* @sample-org/main-team"
+        }
+      ]
+    },
+    "cases": [
+      {
+        "id": "release_and_main_differ",
+        "changes": {}
+      },
+      {
+        "id": "falls_back_to_root",
+        "changes": {
+          "repository_snapshots": [
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "status": "absent",
+              "text": null
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "main-tip",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/main-team"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "head-observed-11",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/feature-team"
+            }
+          ]
+        }
+      },
+      {
+        "id": "changed_file_snapshot_incomplete",
+        "changes": {
+          "pull_files": [
+            {
+              "repo": "sample-org/atlas-api",
+              "number": 42,
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "path": "src/api.py"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "number": 42,
+              "base_commit": "base-release-07",
+              "head_commit": "head-old",
+              "path": "docs/usage.md"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base_snapshot_unavailable",
+        "changes": {
+          "repository_snapshots": [
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "main-tip",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/main-team"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "head-observed-11",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/feature-team"
+            }
+          ]
+        }
+      },
+      {
+        "id": "higher_priority_file_unreadable",
+        "changes": {
+          "repository_snapshots": [
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "status": "unavailable",
+              "text": null
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "main-tip",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/main-team"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "head-observed-11",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/feature-team"
+            }
+          ]
+        }
+      },
+      {
+        "id": "path_explicitly_unowned",
+        "changes": {
+          "repository_snapshots": [
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/platform\n/src/ @sample-org/service-team\n/docs/ @sample-org/docs\n/src/api.py @sample-org/api\n/docs/usage.md"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "base-release-07",
+              "path": "CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/fallback\n/docs/ @sample-org/docs"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "main-tip",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/main-team"
+            },
+            {
+              "repo": "sample-org/atlas-api",
+              "commit": "head-observed-11",
+              "path": ".github/CODEOWNERS",
+              "status": "found",
+              "text": "* @sample-org/feature-team"
+            }
+          ]
+        }
+      },
+      {
+        "id": "empty_diff",
+        "changes": {
+          "pull_requests": [
+            {
+              "repo": "sample-org/atlas-api",
+              "number": 42,
+              "base_repo": "sample-org/atlas-api",
+              "base_ref": "release",
+              "base_commit": "base-release-07",
+              "head_commit": "head-observed-11",
+              "changed_files": 0
+            }
+          ],
+          "pull_files": []
+        }
+      }
+    ]
+  }
+]

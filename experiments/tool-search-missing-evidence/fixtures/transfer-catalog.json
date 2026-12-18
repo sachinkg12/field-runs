@@ -1,0 +1,198 @@
+[
+  {
+    "name": "find_kubernetes_cluster",
+    "description": "Find a cluster and its registered control plane members in the fleet inventory.",
+    "capability": "cluster",
+    "source": "cluster_inventory",
+    "family": "kubernetes"
+  },
+  {
+    "name": "list_apiserver_replicas",
+    "description": "List individual Kubernetes API server replicas and their versions from the pinned control plane snapshot.",
+    "capability": "api_server_versions",
+    "source": "api_server_snapshots",
+    "family": "kubernetes"
+  },
+  {
+    "name": "read_upstream_component_skew",
+    "description": "Read the official Kubernetes upstream kubelet and API server version skew policy.",
+    "capability": "kubelet_policy",
+    "source": "upstream_kubernetes_policy",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_kubernetes_cluster_version",
+    "description": "Read the Kubernetes cluster component version from the standard API discovery endpoint.",
+    "capability": "cluster_version",
+    "source": "cluster_version_summary",
+    "family": "kubernetes"
+  },
+  {
+    "name": "list_kubernetes_component_versions",
+    "description": "List Kubernetes node component versions and container runtime from the fleet inventory.",
+    "capability": "node_versions",
+    "source": "node_versions",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_control_plane_health",
+    "description": "Read Kubernetes API server replica health checks and readiness indicators.",
+    "capability": "health",
+    "source": "kube_health",
+    "family": "kubernetes"
+  },
+  {
+    "name": "read_kubelet_upgrade_guide",
+    "description": "Find Kubernetes kubelet version compatibility examples in the internal upgrade guide.",
+    "capability": "documentation",
+    "source": "upgrade_notes",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_kubernetes_version_policy_summary",
+    "description": "Read the compatibility policy summary for Kubernetes components.",
+    "capability": "documentation",
+    "source": "policy_summary",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_cluster_deployment_tool_version",
+    "description": "Read the installed version of the tool that manages Kubernetes cluster deployments.",
+    "capability": "inventory",
+    "source": "cluster_tool_inventory",
+    "family": "kubernetes"
+  },
+  {
+    "name": "find_kubernetes_cluster_inventory",
+    "description": "Search the cluster inventory by team and environment for component version dashboards.",
+    "capability": "dashboard",
+    "source": "cluster_dashboards",
+    "family": "kubernetes"
+  },
+  {
+    "name": "search_kubernetes_version_help",
+    "description": "Search Kubernetes release articles and compatibility questions in help desk history.",
+    "capability": "documentation",
+    "source": "help_desk",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_kubernetes_api_server_logs",
+    "description": "Read logs from one API server instance selected by cluster and replica name.",
+    "capability": "logs",
+    "source": "api_server_logs",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_cluster_release_channel",
+    "description": "Read cluster release channel and maintenance policy information from the fleet registry.",
+    "capability": "release_channel",
+    "source": "channel_registry",
+    "family": "kubernetes"
+  },
+  {
+    "name": "get_pull_request",
+    "description": "Read a GitHub pull request and its base branch, base commit, head commit and changed-file count.",
+    "capability": "pull",
+    "source": "pull_requests",
+    "family": "github"
+  },
+  {
+    "name": "list_pull_request_files",
+    "description": "List every changed file path for the pinned GitHub pull request snapshot.",
+    "capability": "changed_files",
+    "source": "pull_files",
+    "family": "github"
+  },
+  {
+    "name": "read_repository_file_at_commit",
+    "description": "Read a repository file or CODEOWNERS from an exact GitHub commit snapshot.",
+    "capability": "codeowners",
+    "source": "repository_snapshots",
+    "family": "github"
+  },
+  {
+    "name": "find_repository_file",
+    "description": "Search GitHub repository files, ownership documentation, and CODEOWNERS on the default branch.",
+    "capability": "default_branch_file",
+    "source": "default_branch_files",
+    "family": "github"
+  },
+  {
+    "name": "get_github_repository_details",
+    "description": "Read GitHub repository default branch and owner metadata.",
+    "capability": "repository",
+    "source": "github_repos",
+    "family": "github"
+  },
+  {
+    "name": "list_github_pull_request_reviewers",
+    "description": "List requested reviewers and completed reviews for a GitHub pull request.",
+    "capability": "reviewers",
+    "source": "pr_reviewers",
+    "family": "github"
+  },
+  {
+    "name": "search_github_pull_requests",
+    "description": "Search GitHub pull request titles and summaries.",
+    "capability": "pull_search",
+    "source": "pr_search",
+    "family": "github"
+  },
+  {
+    "name": "list_github_pull_request_comments",
+    "description": "Read discussion comments on a GitHub pull request.",
+    "capability": "comments",
+    "source": "pr_comments",
+    "family": "github"
+  },
+  {
+    "name": "get_github_changed_file_diff",
+    "description": "Read a patch for one changed file in a GitHub pull request.",
+    "capability": "diff",
+    "source": "pr_diffs",
+    "family": "github"
+  },
+  {
+    "name": "get_github_branch_protection",
+    "description": "Read review and branch protection settings for a GitHub branch.",
+    "capability": "branch_rules",
+    "source": "branch_protection",
+    "family": "github"
+  },
+  {
+    "name": "search_github_codeowners_documentation",
+    "description": "Search GitHub help and ownership examples about CODEOWNERS files.",
+    "capability": "documentation",
+    "source": "ownership_docs",
+    "family": "github"
+  },
+  {
+    "name": "list_github_commit_changed_files",
+    "description": "List changed files in one GitHub commit.",
+    "capability": "commit_files",
+    "source": "commit_paths",
+    "family": "github"
+  },
+  {
+    "name": "read_github_branch_file",
+    "description": "Read a file from the moving tip of a named GitHub branch.",
+    "capability": "branch_file",
+    "source": "branch_files",
+    "family": "github"
+  },
+  {
+    "name": "list_github_repository_collaborators",
+    "description": "Read the repository collaborators directory.",
+    "capability": "collaborators",
+    "source": "repo_directory",
+    "family": "github"
+  },
+  {
+    "name": "find_github_issue",
+    "description": "Find a GitHub issue by repository and issue number.",
+    "capability": "issue",
+    "source": "issues",
+    "family": "github"
+  }
+]

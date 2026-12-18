@@ -21,6 +21,14 @@
     {
       "id": "workload-authorization-grant",
       "path": "experiments/workload-authorization-grant"
+    },
+    {
+      "id": "spring-ai-tool-search",
+      "path": "experiments/spring-ai-tool-search"
+    },
+    {
+      "id": "tool-search-missing-evidence",
+      "path": "experiments/tool-search-missing-evidence"
     }
   ]
 }
